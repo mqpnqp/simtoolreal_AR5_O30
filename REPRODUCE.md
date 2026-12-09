@@ -1,21 +1,23 @@
-# 第一阶段复现
+# v1.0 Reproduction
 
-## 准备第 71,950 轮权重
+Run the commands below from the repository root on Linux. If you are evaluating the released policy, prepare the checkpoint and environment, then go directly to [Evaluation and scoring](#evaluation-and-scoring). Training from scratch is optional.
 
-权重文件有 211,018,146 字节，超过 GitHub 普通 Git 文件的 100 MB 限制，由 [v1.0 Release](https://github.com/mqpnqp/simtoolreal_AR5_O30/releases/tag/v1.0) 单独托管。克隆仓库后，在仓库根目录任选下面一行。第一行会校验已有权重，哈希一致时跳过下载。第二行适用于尚未放入权重的目录。
+## Prepare the epoch 71,950 checkpoint
+
+The 211,018,146-byte checkpoint exceeds GitHub’s regular Git file limit and is hosted on the [v1.0 Release](https://github.com/mqpnqp/simtoolreal_AR5_O30/releases/tag/v1.0). If you cloned the repository, run either command below. The script verifies an existing checkpoint and skips the download if its SHA-256 matches. Use the direct download command in a fresh checkout. If you extracted the submission ZIP with the checkpoint included, skip the download and run `verify` after installing the environment.
 
 ```bash
 bash scripts/download_checkpoint.sh
 curl -fL 'https://github.com/mqpnqp/simtoolreal_AR5_O30/releases/download/v1.0/ar5_o30_epoch_071950_rank0.pth' -o checkpoints/ar5_o30_epoch_071950_rank0.pth && sha256sum -c checkpoints/SHA256SUMS
 ```
 
-下载脚本支持通过 `CHECKPOINT_URL` 指定镜像，仍使用仓库内冻结的 `checkpoints/SHA256SUMS` 校验。macOS 上脚本可自动使用 `shasum -a 256`。
+To download from a mirror, set `CHECKPOINT_URL`. The script still verifies the file against the [release checksum](checkpoints/SHA256SUMS). On macOS it can use `shasum -a 256`.
 
-## 环境
+## Environment
 
-已归档的 71,950 基线使用 Ubuntu 22.04.3、Python 3.8.20、Isaac Gym Preview 4、PyTorch 2.0.1+cu118 和 CUDA 11.8。训练使用四张 NVIDIA A100 40 GB，推理和评估使用一张空闲 CUDA GPU。版本记录见 `environment/runtime_versions.json`。
+The archived baseline ran on Ubuntu 22.04.3 with Python 3.8.20, Isaac Gym Preview 4, PyTorch 2.0.1+cu118 and CUDA 11.8. Training used four NVIDIA A100 40 GB GPUs. Replay and evaluation each use one available CUDA GPU. See the [recorded runtime versions](environment/runtime_versions.json).
 
-在 Linux x86-64 上准备 NVIDIA 驱动、CUDA 11.8 工具链、C++ 编译工具和单独下载的 [Isaac Gym Preview 4](https://developer.nvidia.com/isaac-gym)。安装脚本会用 `environment/requirements.txt` 安装依赖，注册 Isaac Gym SDK，随后编译 PyTorch3D 0.7.4。在根目录执行以下命令。
+On Linux x86-64, install a compatible NVIDIA driver, the CUDA 11.8 toolkit and a C++ toolchain. Download and unpack [Isaac Gym Preview 4](https://developer.nvidia.com/isaac-gym) separately. Set `ISAAC_GYM_ROOT` to the unpacked SDK directory that contains `python/setup.py`. The installer creates a virtual environment, installs the [locked dependencies](environment/requirements.txt) and the SDK, and builds PyTorch3D 0.7.4.
 
 ```bash
 export ISAAC_GYM_ROOT=/absolute/path/to/isaacgym
@@ -25,18 +27,22 @@ bash environment/install.sh
 bash scripts/reproduce.sh verify
 ```
 
-`verify` 校验发布权重的 SHA-256，并运行轨迹配准和航点评分的 CPU 测试。可以通过 `SIMTOOLREAL_PYTHON` 使用已安装依赖的 Python 3.8.20 环境。训练和评估所用资产随 `assets/` 交付，代表任务种子与回合清单位于 `evaluation/manifests/`。从第一阶段 ZIP 解压的实体权重可直接用 `verify` 校验。从 Git 检出时，先执行上方的权重下载命令。
+The `verify` command checks the checkpoint’s SHA-256 and runs the CPU tests for trajectory registration and waypoint scoring. To use an existing Python 3.8.20 environment with the dependencies installed, set `SIMTOOLREAL_PYTHON` to its Python executable. Packaged models are under [assets](assets/). The [evaluation manifests](evaluation/manifests/) list the representative tasks, seeds and episodes.
 
-## 训练与推理
+## Training and replay
 
 ```bash
 bash scripts/reproduce.sh train runs/ar5_o30_stage1 --epochs 71950 --save-every 25 --timeout 0
 CUDA_VISIBLE_DEVICES=0 bash scripts/reproduce.sh replay runs/native_preview --num-envs 4 --steps 600
 ```
 
-训练从随机初始化开始，使用四卡和每卡 6,144 环境。输出包含 resolved config、四卡逐轮日志、模型轮转及程序化资产清单。训练输出目录要求为新目录。训练与选品的参数变化见 [配置对照](configs/train_vs_eval.md)。重放入口默认读取 `configs/train_71950_resolved.yaml` 与 `checkpoints/checkpoint.json`，可选 `--video` 在 Vulkan 图形设备上导出定性示例。
+The first command trains from random initialization with 6,144 environments per GPU (24,576 total). Use a new training output directory. It will contain the resolved configuration, per-epoch logs for all four ranks, rotating checkpoints and the procedural asset manifest. See the [training and evaluation configuration comparison](configs/train_vs_eval.md).
 
-## 评估与统计
+The second command replays the policy using the archived [training configuration](configs/train_71950_resolved.yaml) and [checkpoint manifest](checkpoints/checkpoint.json) by default. Add `--video` to record an example on a Vulkan-capable graphics device.
+
+<a name="评估与统计"></a>
+
+## Evaluation and scoring
 
 ```bash
 CUDA_VISIBLE_DEVICES=0 bash scripts/reproduce.sh smoke runs/stage1_smoke
@@ -48,15 +54,19 @@ bash scripts/reproduce.sh score runs/formal_01 runs/formal_02 \
   --seeds evaluation/manifests/stage1_formal_30_rollouts.csv --output runs/formal_scored
 ```
 
-冒烟启动三类工具的全部 12 个对象–任务组合，各执行 12 个控制步。正式回合的 JSON 清单记载对象、任务、种子、初始位姿、航点数和资产/参考轨迹哈希。精简版按源批次的顺序选入锤子与马克笔 20 回合、橡皮 10 回合，通过 `source_index` 关联各自 30 环境的原批次。评估入口按清单顺序执行，写出 `cases.json`、`resolved_config.yaml`、`runtime_parity_gate.json`、`rollouts.jsonl`、`truth_trace.npz` 与 `render_states.npz`。选定工具模型位于 `assets/urdf/dextoolbench/`，参考轨迹位于 `assets/dextoolbench/trajectories/`。精简版的并行环境数与历史批次不同，报告结果时记录实际环境数。
+The smoke test runs each of the 12 object–task combinations across the three selected tool categories for 12 control steps. The two case manifests specify each episode’s object, task, seed, initial pose, waypoint count, and asset and reference-trajectory hashes. Together they select 20 hammer and marker episodes and 10 eraser episodes. Within each batch, cases follow the archived order. The `source_index` field maps each case to its original 30-environment batch. Record the actual number of parallel environments when reporting a rerun, since the packaged subsets have different batch sizes.
 
-`configs/selection_formal_0_30_resolved.yaml` 为 1.50 cm 几何评估的可移植配置。它与 `configs/initnoise.py` 一同生效，使用原生 PhysX 聚合、SAPG 0、0.01 rad/s 关节速度观测噪声与逐回合 ±0.01 rad / rad/s 位置及速度复位扰动。运行时门禁核对 AR5 增益、原生聚合、传感噪声、初始状态和航点计时。可用 `--group reorient --cases ...` 运行归档的大幅手内任务。
+The evaluator runs cases in manifest order and writes `cases.json`, `resolved_config.yaml`, `runtime_parity_gate.json`, `rollouts.jsonl`, `truth_trace.npz` and `render_states.npz`. The [selected tool models](assets/urdf/dextoolbench/) and [reference trajectories](assets/dextoolbench/trajectories/) are included in the repository.
 
-`score` 读取原始评估目录，用逐帧几何分离条件重评，并在新目录生成 `results.csv`、`failures.csv` 与 `per_episode.csv`。汇总同时给出原始几何和首次掉手终止口径。完成时间按 60 Hz 计算，仅统计整轨完成样本。整轨完成率区间采用 95% Wilson。用 `--seeds` 指向含 `seed` 列的 CSV 可从较大的归档批次复算所选回合。
+The [1.50 cm evaluation configuration](configs/selection_formal_0_30_resolved.yaml) and [reset code](configs/initnoise.py) enable native PhysX aggregation, set the SAPG condition to 0 and apply joint-velocity observation noise of 0.01 rad/s. Each episode seed determines uniform reset perturbations of ±0.01 rad in joint position and ±0.01 rad/s in joint velocity. Runtime checks verify the AR5 gains, native aggregation, sensor noise, initial state and waypoint timer. Use `--group reorient --cases ...` with the corresponding case manifest to run the archived large-angle in-hand reorientation tasks.
 
-包内三批 [initial_formal](evaluation/raw_logs/initial_formal/)、[screen_0](evaluation/raw_logs/screen_0/) 和 [screen_1](evaluation/raw_logs/screen_1/) 的 `truth_trace.npz` 与逐回合日志可直接验证六类 240 回合的几何判据。若要重新运行全部 240 回合的包络掉手算法，用 `--assets` 传入含全部模型的归档资产根目录，其中需额外提供刷子、铲子和螺丝刀的归档 URDF 及其碰撞网格。原评估使用的归档资产根目录为 `/home/ubuntu/eval_isolated/simtoolreal_ar5_o30_stress_test_1p5cm_20261207/release/assets`。
+The `score` command reads the raw evaluation directories and applies the geometric drop detector frame by frame. It writes `results.csv`, `failures.csv` and `per_episode.csv` to a new directory. The summaries report both the original geometric scores and scores truncated at the first detected drop. Completion time is computed from control steps at 60 Hz and averaged over completed trajectories only. Completion rates use 95% Wilson intervals. Pass a CSV with a `seed` column to `--seeds` to rescore selected episodes from larger archived batches.
 
-以下命令从解压根目录运行，`ARCHIVE_ASSETS` 指向上面标出的完整资产目录或其校验副本。
+### Reassess the 240 six-tool screening episodes
+
+The packaged [initial_formal](evaluation/raw_logs/initial_formal/), [screen_0](evaluation/raw_logs/screen_0/) and [screen_1](evaluation/raw_logs/screen_1/) batches contain the per-episode logs and `truth_trace.npz` needed to verify geometric waypoint attainment across all 240 episodes. Rerunning the collision-envelope drop detector also requires the archived URDFs and collision meshes for the brush, spatula and screwdriver.
+
+Set `ARCHIVE_ASSETS` to the complete asset root or a verified copy, then run the command below. The original evaluation used `/home/ubuntu/eval_isolated/simtoolreal_ar5_o30_stress_test_1p5cm_20261207/release/assets`.
 
 ```bash
 bash scripts/reproduce.sh score evaluation/raw_logs/initial_formal \
@@ -64,4 +74,4 @@ bash scripts/reproduce.sh score evaluation/raw_logs/initial_formal \
   --assets "$ARCHIVE_ASSETS" --output runs/screening240_drop_reassessment
 ```
 
-[首次掉手重评报告](evaluation/summary/drop_reassessment/reassessment.md)
+[First-drop reassessment report](evaluation/summary/drop_reassessment/reassessment.md)
