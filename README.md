@@ -4,6 +4,13 @@
 
 This repository adapts SimToolReal to the Linker dual-arm workbench for tabletop tool grasping, pose tracking and in-hand reorientation. One generalist policy controls the right AR5 arm and hand. The left arm and hand remain parked. O30 is the project name for the hand. The simulated right-hand asset is the LinkerHand O30i (`urdf_0803-right`).
 
+<p align="center">
+  <img src="assets/gifs/09_claw_hammer_swing_down.gif" alt="Claw hammer grasping and pose tracking" width="48%">
+  <img src="assets/gifs/21_flat_spatula_flip_over.gif" alt="Flat spatula grasping and flipping" width="48%">
+</p>
+
+Representative simulation rollouts of the released v1.0 policy: claw hammer grasping and pose tracking (left), and flat spatula grasping and flipping (right).
+
 ## Preparing the epoch 71,950 checkpoint
 
 The [v1.0 Release](https://github.com/mqpnqp/simtoolreal_AR5_O30/releases/tag/v1.0) hosts the 211,018,146-byte checkpoint, which exceeds GitHub’s regular Git file limit. From the repository root, run either command. The script checks an existing checkpoint and skips the download if its digest matches. The curl command is for a fresh checkout.
