@@ -142,6 +142,10 @@ curl -fL 'https://github.com/mqpnqp/simtoolreal_AR5_O30/releases/download/v1.0/a
 
 #### 2. 大幅手内重定向视频
 
+<p align="center">
+  <img src="assets/gifs/marker_120873963_inhand_reorientation_closeup.gif" alt="马克笔手内重定向近景" width="640">
+</p>
+
 - **现有重定向素材**　[马克笔重定向近景复现入口](docs/media_reproduction.md#马克笔重定向视频复现)，1600×1200、30 fps、0.5×、6.50 秒。
 - **对应回合**　`sharpie_marker/custom_reorient_90deg`，种子 `120873963`，回合 13，完整保存控制帧 1–195。第 131–191 帧对应成片 4.33–6.33 秒，工具相对掌心转动 77.00°、平移 1.33 cm，TCP 最大位移 2.25 cm。
 - **原始证据**　[马克笔专项批次](evaluation/raw_logs/marker_inhand/) 包含 `rollouts.jsonl`、`truth_trace.npz`、`render_states.npz` 与 `inhand_state_initnoise_0p01.npz`。另见[手内专项种子](evaluation/manifests/smoke_and_inhand_seeds.csv)及[运动学记录](evaluation/summary/inhand_summary.json)。
