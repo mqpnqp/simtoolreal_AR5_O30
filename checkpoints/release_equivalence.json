@@ -1,0 +1,10 @@
+{
+  "original_archive_sha256": "005060c170186266167d61c1dd9c10b5db415a70623953e7352b960660c0a863",
+  "release_sha256": "726e883c24fb3a2baeed72fd2207dede2b7d22260d96b4fd908e7a5eaf2b0609",
+  "epoch": 71950,
+  "changed_metadata_field": "resolved_config_yaml",
+  "paths_relocated": 3,
+  "other_zip_members_byte_identical": 214,
+  "model_state_tensor_entries_equal": 26,
+  "observation_normalizers_and_critic_storages_preserved": true
+}

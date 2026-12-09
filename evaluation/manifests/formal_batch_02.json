@@ -1,0 +1,312 @@
+[
+  {
+    "index": 0,
+    "seed": 128101000,
+    "tool": "eraser",
+    "object": "handle_eraser",
+    "task": "wipe_smile",
+    "replicate": 1,
+    "initial_pose": [
+      0.4311260020859352,
+      0.38002949887454485,
+      0.8467486061283188,
+      -0.0016798027675135633,
+      -0.0012295695563710298,
+      -0.6819183752222779,
+      0.731425318098558
+    ],
+    "waypoints": 29,
+    "registered_start_reference": "dextoolbench/trajectories/eraser/handle_eraser/wipe_smile.json",
+    "reference_sha256": "2cbb84c33ad47ef738b875c53501a113f4a20997a1d1860c7a986e1a8aa627ae",
+    "asset_sha256": "f1903a26af64c15e890da17f58ce61bf0c5503e6dfb90efe09436c2b5bc10413",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 0
+  },
+  {
+    "index": 3,
+    "seed": 128101003,
+    "tool": "eraser",
+    "object": "handle_eraser",
+    "task": "wipe_smile",
+    "replicate": 2,
+    "initial_pose": [
+      0.4311260020859352,
+      0.38002949887454485,
+      0.8467486061283188,
+      -0.0016798027675135633,
+      -0.0012295695563710298,
+      -0.6819183752222779,
+      0.731425318098558
+    ],
+    "waypoints": 29,
+    "registered_start_reference": "dextoolbench/trajectories/eraser/handle_eraser/wipe_smile.json",
+    "reference_sha256": "2cbb84c33ad47ef738b875c53501a113f4a20997a1d1860c7a986e1a8aa627ae",
+    "asset_sha256": "f1903a26af64c15e890da17f58ce61bf0c5503e6dfb90efe09436c2b5bc10413",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 3
+  },
+  {
+    "index": 6,
+    "seed": 128101006,
+    "tool": "eraser",
+    "object": "handle_eraser",
+    "task": "wipe_smile",
+    "replicate": 3,
+    "initial_pose": [
+      0.4311260020859352,
+      0.38002949887454485,
+      0.8467486061283188,
+      -0.0016798027675135633,
+      -0.0012295695563710298,
+      -0.6819183752222779,
+      0.731425318098558
+    ],
+    "waypoints": 29,
+    "registered_start_reference": "dextoolbench/trajectories/eraser/handle_eraser/wipe_smile.json",
+    "reference_sha256": "2cbb84c33ad47ef738b875c53501a113f4a20997a1d1860c7a986e1a8aa627ae",
+    "asset_sha256": "f1903a26af64c15e890da17f58ce61bf0c5503e6dfb90efe09436c2b5bc10413",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 6
+  },
+  {
+    "index": 9,
+    "seed": 128101009,
+    "tool": "eraser",
+    "object": "handle_eraser",
+    "task": "wipe_smile",
+    "replicate": 4,
+    "initial_pose": [
+      0.4311260020859352,
+      0.38002949887454485,
+      0.8467486061283188,
+      -0.0016798027675135633,
+      -0.0012295695563710298,
+      -0.6819183752222779,
+      0.731425318098558
+    ],
+    "waypoints": 29,
+    "registered_start_reference": "dextoolbench/trajectories/eraser/handle_eraser/wipe_smile.json",
+    "reference_sha256": "2cbb84c33ad47ef738b875c53501a113f4a20997a1d1860c7a986e1a8aa627ae",
+    "asset_sha256": "f1903a26af64c15e890da17f58ce61bf0c5503e6dfb90efe09436c2b5bc10413",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 9
+  },
+  {
+    "index": 12,
+    "seed": 128101012,
+    "tool": "eraser",
+    "object": "handle_eraser",
+    "task": "wipe_smile",
+    "replicate": 5,
+    "initial_pose": [
+      0.4311260020859352,
+      0.38002949887454485,
+      0.8467486061283188,
+      -0.0016798027675135633,
+      -0.0012295695563710298,
+      -0.6819183752222779,
+      0.731425318098558
+    ],
+    "waypoints": 29,
+    "registered_start_reference": "dextoolbench/trajectories/eraser/handle_eraser/wipe_smile.json",
+    "reference_sha256": "2cbb84c33ad47ef738b875c53501a113f4a20997a1d1860c7a986e1a8aa627ae",
+    "asset_sha256": "f1903a26af64c15e890da17f58ce61bf0c5503e6dfb90efe09436c2b5bc10413",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 12
+  },
+  {
+    "index": 15,
+    "seed": 128101015,
+    "tool": "eraser",
+    "object": "handle_eraser",
+    "task": "wipe_smile",
+    "replicate": 6,
+    "initial_pose": [
+      0.4311260020859352,
+      0.38002949887454485,
+      0.8467486061283188,
+      -0.0016798027675135633,
+      -0.0012295695563710298,
+      -0.6819183752222779,
+      0.731425318098558
+    ],
+    "waypoints": 29,
+    "registered_start_reference": "dextoolbench/trajectories/eraser/handle_eraser/wipe_smile.json",
+    "reference_sha256": "2cbb84c33ad47ef738b875c53501a113f4a20997a1d1860c7a986e1a8aa627ae",
+    "asset_sha256": "f1903a26af64c15e890da17f58ce61bf0c5503e6dfb90efe09436c2b5bc10413",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 15
+  },
+  {
+    "index": 18,
+    "seed": 128101018,
+    "tool": "eraser",
+    "object": "handle_eraser",
+    "task": "wipe_smile",
+    "replicate": 7,
+    "initial_pose": [
+      0.4311260020859352,
+      0.38002949887454485,
+      0.8467486061283188,
+      -0.0016798027675135633,
+      -0.0012295695563710298,
+      -0.6819183752222779,
+      0.731425318098558
+    ],
+    "waypoints": 29,
+    "registered_start_reference": "dextoolbench/trajectories/eraser/handle_eraser/wipe_smile.json",
+    "reference_sha256": "2cbb84c33ad47ef738b875c53501a113f4a20997a1d1860c7a986e1a8aa627ae",
+    "asset_sha256": "f1903a26af64c15e890da17f58ce61bf0c5503e6dfb90efe09436c2b5bc10413",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 18
+  },
+  {
+    "index": 21,
+    "seed": 128101021,
+    "tool": "eraser",
+    "object": "handle_eraser",
+    "task": "wipe_smile",
+    "replicate": 8,
+    "initial_pose": [
+      0.4311260020859352,
+      0.38002949887454485,
+      0.8467486061283188,
+      -0.0016798027675135633,
+      -0.0012295695563710298,
+      -0.6819183752222779,
+      0.731425318098558
+    ],
+    "waypoints": 29,
+    "registered_start_reference": "dextoolbench/trajectories/eraser/handle_eraser/wipe_smile.json",
+    "reference_sha256": "2cbb84c33ad47ef738b875c53501a113f4a20997a1d1860c7a986e1a8aa627ae",
+    "asset_sha256": "f1903a26af64c15e890da17f58ce61bf0c5503e6dfb90efe09436c2b5bc10413",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 21
+  },
+  {
+    "index": 24,
+    "seed": 128101024,
+    "tool": "eraser",
+    "object": "handle_eraser",
+    "task": "wipe_smile",
+    "replicate": 9,
+    "initial_pose": [
+      0.4311260020859352,
+      0.38002949887454485,
+      0.8467486061283188,
+      -0.0016798027675135633,
+      -0.0012295695563710298,
+      -0.6819183752222779,
+      0.731425318098558
+    ],
+    "waypoints": 29,
+    "registered_start_reference": "dextoolbench/trajectories/eraser/handle_eraser/wipe_smile.json",
+    "reference_sha256": "2cbb84c33ad47ef738b875c53501a113f4a20997a1d1860c7a986e1a8aa627ae",
+    "asset_sha256": "f1903a26af64c15e890da17f58ce61bf0c5503e6dfb90efe09436c2b5bc10413",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 24
+  },
+  {
+    "index": 27,
+    "seed": 128101027,
+    "tool": "eraser",
+    "object": "handle_eraser",
+    "task": "wipe_smile",
+    "replicate": 10,
+    "initial_pose": [
+      0.4311260020859352,
+      0.38002949887454485,
+      0.8467486061283188,
+      -0.0016798027675135633,
+      -0.0012295695563710298,
+      -0.6819183752222779,
+      0.731425318098558
+    ],
+    "waypoints": 29,
+    "registered_start_reference": "dextoolbench/trajectories/eraser/handle_eraser/wipe_smile.json",
+    "reference_sha256": "2cbb84c33ad47ef738b875c53501a113f4a20997a1d1860c7a986e1a8aa627ae",
+    "asset_sha256": "f1903a26af64c15e890da17f58ce61bf0c5503e6dfb90efe09436c2b5bc10413",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 27
+  }
+]

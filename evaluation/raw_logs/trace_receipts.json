@@ -1,0 +1,506 @@
+{
+  "hash_algorithm": "SHA-256",
+  "paths_relative_to": "stage1_submission/",
+  "files": [
+    {
+      "batch_id": "initial_formal_0_30",
+      "package_path": "evaluation/raw_logs/initial_formal/rollouts.jsonl",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_part1_71950_initnoise_0p01_20261208/batch_formal_0_30_initnoise_0p01/rollouts.jsonl",
+      "bytes": 136722,
+      "sha256": "f4b0869017b9bb5aa322ac58bffdbf941cd9e674b93f04046beed3f540d30c39",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "initial_formal_0_30",
+      "package_path": "evaluation/raw_logs/initial_formal/cases.json",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_part1_71950_initnoise_0p01_20261208/batch_formal_0_30_initnoise_0p01/cases.json",
+      "bytes": 25605,
+      "sha256": "9f42efde470fb5697acf32d7c493d9d7d78952c895cca2fbc69c6b5e9c3caeb0",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "initial_formal_0_30",
+      "package_path": "evaluation/raw_logs/initial_formal/protocol.json",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_part1_71950_initnoise_0p01_20261208/batch_formal_0_30_initnoise_0p01/protocol.json",
+      "bytes": 1646,
+      "sha256": "fc1dbe2764b3f184e2d9af4a923c09a09cb8843abb578d1cd36715bd86cceb20",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "initial_formal_0_30",
+      "package_path": "evaluation/raw_logs/initial_formal/resolved_config.yaml",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_part1_71950_initnoise_0p01_20261208/batch_formal_0_30_initnoise_0p01/resolved_config.yaml",
+      "bytes": 12705,
+      "sha256": "e9348e14195521d446c2b653dbf005da11d1c5c6002bf7c73520158e346ef801",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "initial_formal_0_30",
+      "package_path": "evaluation/raw_logs/initial_formal/capture_manifest.json",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_part1_71950_initnoise_0p01_20261208/batch_formal_0_30_initnoise_0p01/capture_manifest.json",
+      "bytes": 1653,
+      "sha256": "f9b1d8f89dc483be6438d0a806548a3842bb9e401c3d72a918f988334d2983a4",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "initial_formal_0_30",
+      "package_path": "evaluation/raw_logs/initial_formal/measured_initial_states.npy",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_part1_71950_initnoise_0p01_20261208/batch_formal_0_30_initnoise_0p01/measured_initial_states.npy",
+      "bytes": 9728,
+      "sha256": "ee3324aa809c6518b95e84cc67b9b60860b34156bedbec72f286065c607d4361",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "initial_formal_0_30",
+      "package_path": "evaluation/raw_logs/initial_formal/truth_trace.npz",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_part1_71950_initnoise_0p01_20261208/batch_formal_0_30_initnoise_0p01/truth_trace.npz",
+      "bytes": 4585701,
+      "sha256": "78de51b31296f26fc2c0321c4c8050811c9cd2d0a213f9b71f8bb8adbc600fd1",
+      "in_repository": false,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "initial_formal_0_30",
+      "package_path": "evaluation/raw_logs/initial_formal/render_states.npz",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_part1_71950_initnoise_0p01_20261208/batch_formal_0_30_initnoise_0p01/render_states.npz",
+      "bytes": 6697328,
+      "sha256": "8a5e9ec40ab8ce69fc5c5e0354ee09175339c22234244b37df806869485c4392",
+      "in_repository": false,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_screen0_0_110",
+      "package_path": "evaluation/raw_logs/screen_0/rollouts.jsonl",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_screen0_0_110_initnoise_0p01/rollouts.jsonl",
+      "bytes": 607041,
+      "sha256": "04c441f3888853887d34dffa2d65e129cea4b759d1bea169de1665f386c2f518",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_screen0_0_110",
+      "package_path": "evaluation/raw_logs/screen_0/cases.json",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_screen0_0_110_initnoise_0p01/cases.json",
+      "bytes": 94783,
+      "sha256": "05888afed7ef83a870e9e07b4ad0fda8a22642c84a1f2e84f5827642c9879914",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_screen0_0_110",
+      "package_path": "evaluation/raw_logs/screen_0/protocol.json",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_screen0_0_110_initnoise_0p01/protocol.json",
+      "bytes": 1624,
+      "sha256": "dbb67aeb4303e94e09377874728c1b880d39f843bc469408ded148c9ebb9bfec",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_screen0_0_110",
+      "package_path": "evaluation/raw_logs/screen_0/resolved_config.yaml",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_screen0_0_110_initnoise_0p01/resolved_config.yaml",
+      "bytes": 12738,
+      "sha256": "cb386cd33db38942d30c26b2c5bf2d193a0c4179c09bab1fa82f3b1ff688fc21",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_screen0_0_110",
+      "package_path": "evaluation/raw_logs/screen_0/capture_manifest.json",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_screen0_0_110_initnoise_0p01/capture_manifest.json",
+      "bytes": 3188,
+      "sha256": "8960ac1f107f4544e29dc192f733dfd91d2b706f2da633c47c923f19d31a116b",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_screen0_0_110",
+      "package_path": "evaluation/raw_logs/screen_0/measured_initial_states.npy",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_screen0_0_110_initnoise_0p01/measured_initial_states.npy",
+      "bytes": 35328,
+      "sha256": "3c5a0c6b06051325e35268cb0a4b1a8986f667ea9e7ffc6fa191be6f62b0574e",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_screen0_0_110",
+      "package_path": "evaluation/raw_logs/screen_0/truth_trace.npz",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_screen0_0_110_initnoise_0p01/truth_trace.npz",
+      "bytes": 27481704,
+      "sha256": "8bc2f1dc2b5f44f2221298ffd779d04ac99e294e24b773ec4bc00b48d4d4811a",
+      "in_repository": false,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_screen0_0_110",
+      "package_path": "evaluation/raw_logs/screen_0/render_states.npz",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_screen0_0_110_initnoise_0p01/render_states.npz",
+      "bytes": 40429047,
+      "sha256": "198e2cff1a63dcd8e2f9071eac4ddbc9b03ae093d117334c1e52ed4a5d72538a",
+      "in_repository": false,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_screen1_0_100",
+      "package_path": "evaluation/raw_logs/screen_1/rollouts.jsonl",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_screen1_0_100_initnoise_0p01/rollouts.jsonl",
+      "bytes": 452651,
+      "sha256": "cc6fbff45fdac0f65f6fba0e226305f59d1948c701fdebf5316f5e7a81de1513",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_screen1_0_100",
+      "package_path": "evaluation/raw_logs/screen_1/cases.json",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_screen1_0_100_initnoise_0p01/cases.json",
+      "bytes": 86002,
+      "sha256": "90a84aba798dc6504fb49c96e0b6201a457dc8369620a1188e05400b1d2ad389",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_screen1_0_100",
+      "package_path": "evaluation/raw_logs/screen_1/protocol.json",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_screen1_0_100_initnoise_0p01/protocol.json",
+      "bytes": 1624,
+      "sha256": "dbb67aeb4303e94e09377874728c1b880d39f843bc469408ded148c9ebb9bfec",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_screen1_0_100",
+      "package_path": "evaluation/raw_logs/screen_1/resolved_config.yaml",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_screen1_0_100_initnoise_0p01/resolved_config.yaml",
+      "bytes": 12738,
+      "sha256": "d54da02638f9c3345792e2233f250d2974ad46762fdf4b0269902a03195a7b69",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_screen1_0_100",
+      "package_path": "evaluation/raw_logs/screen_1/capture_manifest.json",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_screen1_0_100_initnoise_0p01/capture_manifest.json",
+      "bytes": 3010,
+      "sha256": "8f3501767ae6846875d0448e40b9419dabdd43dd0cd4b07f8ea3ef46271c5140",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_screen1_0_100",
+      "package_path": "evaluation/raw_logs/screen_1/measured_initial_states.npy",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_screen1_0_100_initnoise_0p01/measured_initial_states.npy",
+      "bytes": 32128,
+      "sha256": "865aea07698c368d3fcaf970ab7188fd19504f9b2c7fefb65f95d329bc1064cd",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_screen1_0_100",
+      "package_path": "evaluation/raw_logs/screen_1/truth_trace.npz",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_screen1_0_100_initnoise_0p01/truth_trace.npz",
+      "bytes": 19362505,
+      "sha256": "5c7d2e70069fb0ebe680a8072d197ea12802aa42286b54deb83975349dd4da92",
+      "in_repository": false,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_screen1_0_100",
+      "package_path": "evaluation/raw_logs/screen_1/render_states.npz",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_screen1_0_100_initnoise_0p01/render_states.npz",
+      "bytes": 28229876,
+      "sha256": "f4ae93c8144b2f7e58d352ff345e581b9fa6b3218cad21c12fa8fcc5139f7975",
+      "in_repository": false,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_confirm_old_0_30",
+      "package_path": "evaluation/raw_logs/confirm_old/rollouts.jsonl",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_confirm_old_0_30_initnoise_0p01/rollouts.jsonl",
+      "bytes": 124211,
+      "sha256": "8939e9afc891cca1e7816ad7c13a067873bfbc133f4d138e535d518cfad4bf38",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_confirm_old_0_30",
+      "package_path": "evaluation/raw_logs/confirm_old/cases.json",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_confirm_old_0_30_initnoise_0p01/cases.json",
+      "bytes": 25645,
+      "sha256": "d5c012bbd2e2679a6d93998b1ace959ddd1673f003367c52bf8b495dc0913c83",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_confirm_old_0_30",
+      "package_path": "evaluation/raw_logs/confirm_old/protocol.json",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_confirm_old_0_30_initnoise_0p01/protocol.json",
+      "bytes": 1624,
+      "sha256": "dbb67aeb4303e94e09377874728c1b880d39f843bc469408ded148c9ebb9bfec",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_confirm_old_0_30",
+      "package_path": "evaluation/raw_logs/confirm_old/resolved_config.yaml",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_confirm_old_0_30_initnoise_0p01/resolved_config.yaml",
+      "bytes": 12738,
+      "sha256": "b94aff9053bdae444a5fba4a18feda8d6a6a6e7d8bdebf05ade1a6e8ed704fca",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_confirm_old_0_30",
+      "package_path": "evaluation/raw_logs/confirm_old/capture_manifest.json",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_confirm_old_0_30_initnoise_0p01/capture_manifest.json",
+      "bytes": 1712,
+      "sha256": "2400e79f1f29942dea5e2a37007f2cb449f5edbe58aace1703435c7da32eba18",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_confirm_old_0_30",
+      "package_path": "evaluation/raw_logs/confirm_old/measured_initial_states.npy",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_confirm_old_0_30_initnoise_0p01/measured_initial_states.npy",
+      "bytes": 9728,
+      "sha256": "1346d0ea2df5f08ba95278aac1108b514fd3fefcacdb800852ce5ca01f6019fe",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_confirm_old_0_30",
+      "package_path": "evaluation/raw_logs/confirm_old/truth_trace.npz",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_confirm_old_0_30_initnoise_0p01/truth_trace.npz",
+      "bytes": 3635858,
+      "sha256": "24f9d02b9a050b93e16cb6b0b4463dd6aead89d778b1ef4fea5edcea5154980d",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_confirm_old_0_30",
+      "package_path": "evaluation/raw_logs/confirm_old/render_states.npz",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_confirm_old_0_30_initnoise_0p01/render_states.npz",
+      "bytes": 5366550,
+      "sha256": "8b40b8144084fd32eabb5d4d4cdfccb3e231ca2824dead50c940b8bcce998020",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_formal_0_30",
+      "package_path": "evaluation/raw_logs/selection_formal/rollouts.jsonl",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_formal_0_30_initnoise_0p01/rollouts.jsonl",
+      "bytes": 248033,
+      "sha256": "a8ad496b8fd7c2b2dd63450ea0543d0259ba8f3ffeee7c6e9c2bd74f4be093e1",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_formal_0_30",
+      "package_path": "evaluation/raw_logs/selection_formal/cases.json",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_formal_0_30_initnoise_0p01/cases.json",
+      "bytes": 26005,
+      "sha256": "c770e8ec339da852250849843b84902a3a97ebe132300acf68f4530cb75e5eb5",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_formal_0_30",
+      "package_path": "evaluation/raw_logs/selection_formal/protocol.json",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_formal_0_30_initnoise_0p01/protocol.json",
+      "bytes": 1624,
+      "sha256": "dbb67aeb4303e94e09377874728c1b880d39f843bc469408ded148c9ebb9bfec",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_formal_0_30",
+      "package_path": "evaluation/raw_logs/selection_formal/resolved_config.yaml",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_formal_0_30_initnoise_0p01/resolved_config.yaml",
+      "bytes": 12733,
+      "sha256": "c25da0691a8c575ee7fa6b11f2191ee17edf02e43d2ba1e3d54cfa35c92557c6",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_formal_0_30",
+      "package_path": "evaluation/raw_logs/selection_formal/capture_manifest.json",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_formal_0_30_initnoise_0p01/capture_manifest.json",
+      "bytes": 1740,
+      "sha256": "118f119610ab1afead3b62bbd7be18a4cb5ec6fb7369cf36d3a037770a080378",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_formal_0_30",
+      "package_path": "evaluation/raw_logs/selection_formal/measured_initial_states.npy",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_formal_0_30_initnoise_0p01/measured_initial_states.npy",
+      "bytes": 9728,
+      "sha256": "258d17544378c5b8f913bac86af58be215974e623cd5f7e6f76adf4b00e94efb",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_formal_0_30",
+      "package_path": "evaluation/raw_logs/selection_formal/truth_trace.npz",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_formal_0_30_initnoise_0p01/truth_trace.npz",
+      "bytes": 6865963,
+      "sha256": "e28bb31ad05c6d32758de012a9216c8aee48b73d7a425513fcf9349b11c07946",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_formal_0_30",
+      "package_path": "evaluation/raw_logs/selection_formal/render_states.npz",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_formal_0_30_initnoise_0p01/render_states.npz",
+      "bytes": 9905936,
+      "sha256": "652787750f0148a1d95fe704beb84a40a909141f9a9d027cef840542b0a9140c",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "initial_inhand_0_20",
+      "package_path": "evaluation/raw_logs/marker_inhand/rollouts.jsonl",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_part1_71950_initnoise_0p01_20261208/batch_inhand_0_20_initnoise_0p01/rollouts.jsonl",
+      "bytes": 43206,
+      "sha256": "be466b50c5542d4e9bf850070695e298fe5d8b4f4b6d49af2741b42d79c3f231",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "initial_inhand_0_20",
+      "package_path": "evaluation/raw_logs/marker_inhand/cases.json",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_part1_71950_initnoise_0p01_20261208/batch_inhand_0_20_initnoise_0p01/cases.json",
+      "bytes": 17324,
+      "sha256": "d90a0e528a2283377ea15d13666e3775c7aacd08f07ebdc0ae8ea96f9a30143e",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "initial_inhand_0_20",
+      "package_path": "evaluation/raw_logs/marker_inhand/protocol.json",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_part1_71950_initnoise_0p01_20261208/batch_inhand_0_20_initnoise_0p01/protocol.json",
+      "bytes": 23642,
+      "sha256": "a47dd4d8ef93ee147f1406633309e7b663e20b6c72ab3dbc2925bc60060bcf26",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "initial_inhand_0_20",
+      "package_path": "evaluation/raw_logs/marker_inhand/resolved_config.yaml",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_part1_71950_initnoise_0p01_20261208/batch_inhand_0_20_initnoise_0p01/resolved_config.yaml",
+      "bytes": 12705,
+      "sha256": "a9ae104735792308682eda6f97c968e1d9d905e6b3063e99cac38ee4c8d29cfe",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "initial_inhand_0_20",
+      "package_path": "evaluation/raw_logs/marker_inhand/capture_manifest.json",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_part1_71950_initnoise_0p01_20261208/batch_inhand_0_20_initnoise_0p01/capture_manifest.json",
+      "bytes": 1484,
+      "sha256": "cf70ca230116184be9a9aa7c739cb3fb656c9403cb6993e3dc953de3c42cb04b",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "initial_inhand_0_20",
+      "package_path": "evaluation/raw_logs/marker_inhand/measured_initial_states.npy",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_part1_71950_initnoise_0p01_20261208/batch_inhand_0_20_initnoise_0p01/measured_initial_states.npy",
+      "bytes": 6528,
+      "sha256": "7a44bf7864abdd99c5751ebe5cf1e17f8f66e8c6b5dd4e1832ef73bfd982e85f",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "initial_inhand_0_20",
+      "package_path": "evaluation/raw_logs/marker_inhand/truth_trace.npz",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_part1_71950_initnoise_0p01_20261208/batch_inhand_0_20_initnoise_0p01/truth_trace.npz",
+      "bytes": 288466,
+      "sha256": "b5bf62ff09e4f244efd7bb1c739f5043d56ae7717ed8873b30c653512aadc654",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "initial_inhand_0_20",
+      "package_path": "evaluation/raw_logs/marker_inhand/render_states.npz",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_part1_71950_initnoise_0p01_20261208/batch_inhand_0_20_initnoise_0p01/render_states.npz",
+      "bytes": 448619,
+      "sha256": "280272d8196d9cceedd0c7c062f3d900e132ba9d9b5dda1dc1e81e8e065e38ab",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "initial_inhand_0_20",
+      "package_path": "evaluation/raw_logs/marker_inhand/inhand_state_initnoise_0p01.npz",
+      "server_path": "/home/ubuntu/eval_isolated/stage1_part1_71950_initnoise_0p01_20261208/batch_inhand_0_20_initnoise_0p01/inhand_state_initnoise_0p01.npz",
+      "bytes": 950883,
+      "sha256": "3fd126824c9fe359a4e9c3e396c4f73951bf14100cfc0af3810824480204884c",
+      "in_repository": true,
+      "in_submission_zip": true,
+      "verification": "local_bytes_verified"
+    },
+    {
+      "batch_id": "selection_inhand_0_40",
+      "package_path": null,
+      "server_path": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_inhand_0_40_initnoise_0p01/rollouts.jsonl",
+      "bytes": null,
+      "sha256": "2dd186515e0419db6b1fdb1f68e8ab7eece3485f85bc371d450e6e72f87cecdc",
+      "in_repository": false,
+      "in_submission_zip": false,
+      "verification": "archived_receipt_only"
+    }
+  ]
+}

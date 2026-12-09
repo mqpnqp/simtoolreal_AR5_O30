@@ -1,0 +1,2701 @@
+{
+  "initial_smoke_0_120": {
+    "status": "PENDING",
+    "checks": {
+      "SAPG_coefficient": {
+        "readback": [
+          0.0
+        ],
+        "expected": [
+          0.0
+        ],
+        "pass": true
+      },
+      "native_aggregation": {
+        "readback": {
+          "begin_calls": 120,
+          "end_calls": 120,
+          "self_collision": true,
+          "gym_proxy": false
+        },
+        "expected": {
+          "begin_calls": 120,
+          "end_calls": 120,
+          "self_collision": true,
+          "gym_proxy": false
+        },
+        "pass": true
+      },
+      "all_actors": {
+        "readback": 120,
+        "expected": 120,
+        "pass": true
+      },
+      "PhysX_J1_to_J4_Kp_Kd": {
+        "readback": [
+          [
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ]
+          ]
+        ],
+        "pass": true
+      },
+      "useObsDelay": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "useActionDelay": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "useObjectStateDelayNoise": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "jointVelocityObsNoiseStd": {
+        "readback": 0.01,
+        "expected": 0.01,
+        "pass": true
+      },
+      "objectStateXyzNoiseStd": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "objectStateRotationNoiseDegrees": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "tableResetZRange": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetWhenDropped": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "forceConsecutiveNearGoalSteps": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "evalSuccessTolerance": {
+        "readback": 0.01,
+        "expected": 0.01,
+        "pass": true
+      },
+      "useFixedInitObjectPose": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "randomizeObjectRotation": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "resetDofPosRandomIntervalArm": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetDofPosRandomIntervalFingers": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetDofVelRandomInterval": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetPositionNoiseX": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetPositionNoiseY": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetPositionNoiseZ": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "object_scale_range": {
+        "readback": [
+          1.0,
+          1.0
+        ],
+        "expected": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "randomize": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "active_generic_noise": {
+        "readback": [],
+        "expected": [],
+        "pass": true
+      },
+      "loaded_paper_or_continuation_modules": {
+        "readback": [],
+        "expected": [],
+        "pass": true
+      },
+      "has_whole_episode_counter": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "force_torque_linear_angular_impulses": {
+        "readback": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pass": true
+      },
+      "native_waypoint_horizon_steps": {
+        "readback": 600,
+        "expected": 600,
+        "pass": true
+      },
+      "success_steps": {
+        "readback": 1,
+        "expected": 1,
+        "pass": true
+      },
+      "keypoint_scale": {
+        "readback": 1.5,
+        "expected": 1.5,
+        "pass": true
+      },
+      "parked_left_table_asset": {
+        "readback": "pad99r4/bench_parked_left.urdf",
+        "expected": "pad99r4/bench_parked_left.urdf",
+        "pass": true
+      },
+      "parked_left_table_dof_counts": {
+        "readback": [
+          0
+        ],
+        "expected": [
+          0
+        ],
+        "pass": true
+      },
+      "arm_nominal_matches_requested_rounding": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "hand_nominal_zero": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "frame0_max_abs_q_minus_nominal_rad": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "frame0_max_abs_velocity_rad_s": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "requested_vs_measured_q_max_rad": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "requested_vs_measured_qdot_max_rad_s": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "actual_table_root_minus_nominal_max_m": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      }
+    },
+    "phase": "batch_smoke_0_120_initnoise_0p01",
+    "source_file": "/home/ubuntu/eval_isolated/stage1_part1_71950_initnoise_0p01_20261208/batch_smoke_0_120_initnoise_0p01/runtime_parity_gate.json",
+    "capture": {
+      "smoke_control_steps": 12,
+      "envs": 120,
+      "completed": false,
+      "wall_seconds": 19.908255744725466,
+      "strict_truth_gate_audited": true,
+      "policy_parameters_unchanged": true
+    }
+  },
+  "initial_formal_0_30": {
+    "status": "PASS",
+    "checks": {
+      "SAPG_coefficient": {
+        "readback": [
+          0.0
+        ],
+        "expected": [
+          0.0
+        ],
+        "pass": true
+      },
+      "native_aggregation": {
+        "readback": {
+          "begin_calls": 30,
+          "end_calls": 30,
+          "self_collision": true,
+          "gym_proxy": false
+        },
+        "expected": {
+          "begin_calls": 30,
+          "end_calls": 30,
+          "self_collision": true,
+          "gym_proxy": false
+        },
+        "pass": true
+      },
+      "all_actors": {
+        "readback": 30,
+        "expected": 30,
+        "pass": true
+      },
+      "PhysX_J1_to_J4_Kp_Kd": {
+        "readback": [
+          [
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ]
+          ]
+        ],
+        "pass": true
+      },
+      "useObsDelay": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "useActionDelay": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "useObjectStateDelayNoise": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "jointVelocityObsNoiseStd": {
+        "readback": 0.01,
+        "expected": 0.01,
+        "pass": true
+      },
+      "objectStateXyzNoiseStd": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "objectStateRotationNoiseDegrees": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "tableResetZRange": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetWhenDropped": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "forceConsecutiveNearGoalSteps": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "evalSuccessTolerance": {
+        "readback": 0.01,
+        "expected": 0.01,
+        "pass": true
+      },
+      "useFixedInitObjectPose": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "randomizeObjectRotation": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "resetDofPosRandomIntervalArm": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetDofPosRandomIntervalFingers": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetDofVelRandomInterval": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetPositionNoiseX": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetPositionNoiseY": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetPositionNoiseZ": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "object_scale_range": {
+        "readback": [
+          1.0,
+          1.0
+        ],
+        "expected": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "randomize": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "active_generic_noise": {
+        "readback": [],
+        "expected": [],
+        "pass": true
+      },
+      "loaded_paper_or_continuation_modules": {
+        "readback": [],
+        "expected": [],
+        "pass": true
+      },
+      "has_whole_episode_counter": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "force_torque_linear_angular_impulses": {
+        "readback": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pass": true
+      },
+      "native_waypoint_horizon_steps": {
+        "readback": 600,
+        "expected": 600,
+        "pass": true
+      },
+      "success_steps": {
+        "readback": 1,
+        "expected": 1,
+        "pass": true
+      },
+      "keypoint_scale": {
+        "readback": 1.5,
+        "expected": 1.5,
+        "pass": true
+      },
+      "parked_left_table_asset": {
+        "readback": "pad99r4/bench_parked_left.urdf",
+        "expected": "pad99r4/bench_parked_left.urdf",
+        "pass": true
+      },
+      "parked_left_table_dof_counts": {
+        "readback": [
+          0
+        ],
+        "expected": [
+          0
+        ],
+        "pass": true
+      },
+      "arm_nominal_matches_requested_rounding": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "hand_nominal_zero": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "frame0_max_abs_q_minus_nominal_rad": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "frame0_max_abs_velocity_rad_s": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "requested_vs_measured_q_max_rad": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "requested_vs_measured_qdot_max_rad_s": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "actual_table_root_minus_nominal_max_m": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "timer_after_real_waypoint": {
+        "readback": [
+          0
+        ],
+        "expected": [
+          0
+        ],
+        "pass": true
+      },
+      "effective_success_m": {
+        "readback": 0.015,
+        "expected": 0.015,
+        "pass": true
+      }
+    },
+    "phase": "batch_formal_0_30_initnoise_0p01",
+    "source_file": "/home/ubuntu/eval_isolated/stage1_part1_71950_initnoise_0p01_20261208/batch_formal_0_30_initnoise_0p01/runtime_parity_gate.json",
+    "capture": {
+      "envs": 30,
+      "completed": true,
+      "verified_arrivals": 807,
+      "maximum_arrival_error_m": 0.01499961782246828,
+      "tcp_source": "AR5_5_08R_W4C4A6_tcp",
+      "wall_seconds": 353.5247458256781,
+      "strict_truth_gate_audited": true,
+      "policy_parameters_unchanged": true
+    }
+  },
+  "initial_inhand_0_20": {
+    "status": "PASS",
+    "checks": {
+      "SAPG_coefficient": {
+        "readback": [
+          0.0
+        ],
+        "expected": [
+          0.0
+        ],
+        "pass": true
+      },
+      "native_aggregation": {
+        "readback": {
+          "begin_calls": 20,
+          "end_calls": 20,
+          "self_collision": true,
+          "gym_proxy": false
+        },
+        "expected": {
+          "begin_calls": 20,
+          "end_calls": 20,
+          "self_collision": true,
+          "gym_proxy": false
+        },
+        "pass": true
+      },
+      "all_actors": {
+        "readback": 20,
+        "expected": 20,
+        "pass": true
+      },
+      "PhysX_J1_to_J4_Kp_Kd": {
+        "readback": [
+          [
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ]
+          ]
+        ],
+        "pass": true
+      },
+      "useObsDelay": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "useActionDelay": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "useObjectStateDelayNoise": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "jointVelocityObsNoiseStd": {
+        "readback": 0.01,
+        "expected": 0.01,
+        "pass": true
+      },
+      "objectStateXyzNoiseStd": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "objectStateRotationNoiseDegrees": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "tableResetZRange": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetWhenDropped": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "forceConsecutiveNearGoalSteps": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "evalSuccessTolerance": {
+        "readback": 0.01,
+        "expected": 0.01,
+        "pass": true
+      },
+      "useFixedInitObjectPose": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "randomizeObjectRotation": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "resetDofPosRandomIntervalArm": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetDofPosRandomIntervalFingers": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetDofVelRandomInterval": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetPositionNoiseX": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetPositionNoiseY": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetPositionNoiseZ": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "object_scale_range": {
+        "readback": [
+          1.0,
+          1.0
+        ],
+        "expected": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "randomize": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "active_generic_noise": {
+        "readback": [],
+        "expected": [],
+        "pass": true
+      },
+      "loaded_paper_or_continuation_modules": {
+        "readback": [],
+        "expected": [],
+        "pass": true
+      },
+      "has_whole_episode_counter": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "force_torque_linear_angular_impulses": {
+        "readback": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pass": true
+      },
+      "native_waypoint_horizon_steps": {
+        "readback": 600,
+        "expected": 600,
+        "pass": true
+      },
+      "success_steps": {
+        "readback": 1,
+        "expected": 1,
+        "pass": true
+      },
+      "keypoint_scale": {
+        "readback": 1.5,
+        "expected": 1.5,
+        "pass": true
+      },
+      "parked_left_table_asset": {
+        "readback": "pad99r4/bench_parked_left.urdf",
+        "expected": "pad99r4/bench_parked_left.urdf",
+        "pass": true
+      },
+      "parked_left_table_dof_counts": {
+        "readback": [
+          0
+        ],
+        "expected": [
+          0
+        ],
+        "pass": true
+      },
+      "arm_nominal_matches_requested_rounding": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "hand_nominal_zero": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "frame0_max_abs_q_minus_nominal_rad": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "frame0_max_abs_velocity_rad_s": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "requested_vs_measured_q_max_rad": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "requested_vs_measured_qdot_max_rad_s": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "actual_table_root_minus_nominal_max_m": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "timer_after_real_waypoint": {
+        "readback": [
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0
+        ],
+        "pass": true
+      },
+      "effective_success_m": {
+        "readback": 0.015,
+        "expected": 0.015,
+        "pass": true
+      }
+    },
+    "phase": "batch_inhand_0_20_initnoise_0p01",
+    "source_file": "/home/ubuntu/eval_isolated/stage1_part1_71950_initnoise_0p01_20261208/batch_inhand_0_20_initnoise_0p01/runtime_parity_gate.json",
+    "capture": {
+      "envs": 20,
+      "completed": true,
+      "verified_arrivals": 100,
+      "maximum_arrival_error_m": 0.014983411878347397,
+      "tcp_source": "AR5_5_08R_W4C4A6_tcp",
+      "wall_seconds": 34.95338554400951,
+      "strict_truth_gate_audited": true,
+      "policy_parameters_unchanged": true
+    }
+  },
+  "selection_smoke_0_120": {
+    "status": "PENDING",
+    "checks": {
+      "SAPG_coefficient": {
+        "readback": [
+          0.0
+        ],
+        "expected": [
+          0.0
+        ],
+        "pass": true
+      },
+      "native_aggregation": {
+        "readback": {
+          "begin_calls": 120,
+          "end_calls": 120,
+          "self_collision": true,
+          "gym_proxy": false
+        },
+        "expected": {
+          "begin_calls": 120,
+          "end_calls": 120,
+          "self_collision": true,
+          "gym_proxy": false
+        },
+        "pass": true
+      },
+      "all_actors": {
+        "readback": 120,
+        "expected": 120,
+        "pass": true
+      },
+      "PhysX_J1_to_J4_Kp_Kd": {
+        "readback": [
+          [
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ]
+          ]
+        ],
+        "pass": true
+      },
+      "useObsDelay": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "useActionDelay": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "useObjectStateDelayNoise": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "jointVelocityObsNoiseStd": {
+        "readback": 0.01,
+        "expected": 0.01,
+        "pass": true
+      },
+      "objectStateXyzNoiseStd": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "objectStateRotationNoiseDegrees": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "tableResetZRange": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetWhenDropped": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "forceConsecutiveNearGoalSteps": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "evalSuccessTolerance": {
+        "readback": 0.01,
+        "expected": 0.01,
+        "pass": true
+      },
+      "useFixedInitObjectPose": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "randomizeObjectRotation": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "resetDofPosRandomIntervalArm": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetDofPosRandomIntervalFingers": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetDofVelRandomInterval": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetPositionNoiseX": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetPositionNoiseY": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetPositionNoiseZ": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "object_scale_range": {
+        "readback": [
+          1.0,
+          1.0
+        ],
+        "expected": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "randomize": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "active_generic_noise": {
+        "readback": [],
+        "expected": [],
+        "pass": true
+      },
+      "loaded_paper_or_continuation_modules": {
+        "readback": [],
+        "expected": [],
+        "pass": true
+      },
+      "has_whole_episode_counter": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "force_torque_linear_angular_impulses": {
+        "readback": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pass": true
+      },
+      "native_waypoint_horizon_steps": {
+        "readback": 600,
+        "expected": 600,
+        "pass": true
+      },
+      "success_steps": {
+        "readback": 1,
+        "expected": 1,
+        "pass": true
+      },
+      "keypoint_scale": {
+        "readback": 1.5,
+        "expected": 1.5,
+        "pass": true
+      },
+      "parked_left_table_asset": {
+        "readback": "pad99r4/bench_parked_left.urdf",
+        "expected": "pad99r4/bench_parked_left.urdf",
+        "pass": true
+      },
+      "parked_left_table_dof_counts": {
+        "readback": [
+          0
+        ],
+        "expected": [
+          0
+        ],
+        "pass": true
+      },
+      "arm_nominal_matches_requested_rounding": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "hand_nominal_zero": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "frame0_max_abs_q_minus_nominal_rad": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "frame0_max_abs_velocity_rad_s": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "requested_vs_measured_q_max_rad": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "requested_vs_measured_qdot_max_rad_s": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "actual_table_root_minus_nominal_max_m": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      }
+    },
+    "phase": "batch_smoke_0_120_initnoise_0p01",
+    "source_file": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_smoke_0_120_initnoise_0p01/runtime_parity_gate.json",
+    "capture": {
+      "smoke_control_steps": 12,
+      "envs": 120,
+      "completed": false,
+      "wall_seconds": 19.407485553994775,
+      "strict_truth_gate_audited": true,
+      "policy_parameters_unchanged": true
+    }
+  },
+  "selection_screen0_0_110": {
+    "status": "PASS",
+    "checks": {
+      "SAPG_coefficient": {
+        "readback": [
+          0.0
+        ],
+        "expected": [
+          0.0
+        ],
+        "pass": true
+      },
+      "native_aggregation": {
+        "readback": {
+          "begin_calls": 110,
+          "end_calls": 110,
+          "self_collision": true,
+          "gym_proxy": false
+        },
+        "expected": {
+          "begin_calls": 110,
+          "end_calls": 110,
+          "self_collision": true,
+          "gym_proxy": false
+        },
+        "pass": true
+      },
+      "all_actors": {
+        "readback": 110,
+        "expected": 110,
+        "pass": true
+      },
+      "PhysX_J1_to_J4_Kp_Kd": {
+        "readback": [
+          [
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ]
+          ]
+        ],
+        "pass": true
+      },
+      "useObsDelay": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "useActionDelay": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "useObjectStateDelayNoise": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "jointVelocityObsNoiseStd": {
+        "readback": 0.01,
+        "expected": 0.01,
+        "pass": true
+      },
+      "objectStateXyzNoiseStd": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "objectStateRotationNoiseDegrees": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "tableResetZRange": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetWhenDropped": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "forceConsecutiveNearGoalSteps": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "evalSuccessTolerance": {
+        "readback": 0.01,
+        "expected": 0.01,
+        "pass": true
+      },
+      "useFixedInitObjectPose": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "randomizeObjectRotation": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "resetDofPosRandomIntervalArm": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetDofPosRandomIntervalFingers": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetDofVelRandomInterval": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetPositionNoiseX": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetPositionNoiseY": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetPositionNoiseZ": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "object_scale_range": {
+        "readback": [
+          1.0,
+          1.0
+        ],
+        "expected": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "randomize": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "active_generic_noise": {
+        "readback": [],
+        "expected": [],
+        "pass": true
+      },
+      "loaded_paper_or_continuation_modules": {
+        "readback": [],
+        "expected": [],
+        "pass": true
+      },
+      "has_whole_episode_counter": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "force_torque_linear_angular_impulses": {
+        "readback": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pass": true
+      },
+      "native_waypoint_horizon_steps": {
+        "readback": 600,
+        "expected": 600,
+        "pass": true
+      },
+      "success_steps": {
+        "readback": 1,
+        "expected": 1,
+        "pass": true
+      },
+      "keypoint_scale": {
+        "readback": 1.5,
+        "expected": 1.5,
+        "pass": true
+      },
+      "parked_left_table_asset": {
+        "readback": "pad99r4/bench_parked_left.urdf",
+        "expected": "pad99r4/bench_parked_left.urdf",
+        "pass": true
+      },
+      "parked_left_table_dof_counts": {
+        "readback": [
+          0
+        ],
+        "expected": [
+          0
+        ],
+        "pass": true
+      },
+      "arm_nominal_matches_requested_rounding": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "hand_nominal_zero": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "frame0_max_abs_q_minus_nominal_rad": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "frame0_max_abs_velocity_rad_s": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "requested_vs_measured_q_max_rad": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "requested_vs_measured_qdot_max_rad_s": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "actual_table_root_minus_nominal_max_m": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "timer_after_real_waypoint": {
+        "readback": [
+          0
+        ],
+        "expected": [
+          0
+        ],
+        "pass": true
+      },
+      "effective_success_m": {
+        "readback": 0.015,
+        "expected": 0.015,
+        "pass": true
+      }
+    },
+    "phase": "batch_screen0_0_110_initnoise_0p01",
+    "source_file": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_screen0_0_110_initnoise_0p01/runtime_parity_gate.json",
+    "capture": {
+      "envs": 110,
+      "completed": true,
+      "verified_arrivals": 3801,
+      "maximum_arrival_error_m": 0.01499985996633768,
+      "tcp_source": "AR5_5_08R_W4C4A6_tcp",
+      "wall_seconds": 449.8450784794986,
+      "strict_truth_gate_audited": true,
+      "policy_parameters_unchanged": true
+    }
+  },
+  "selection_screen1_0_100": {
+    "status": "PASS",
+    "checks": {
+      "SAPG_coefficient": {
+        "readback": [
+          0.0
+        ],
+        "expected": [
+          0.0
+        ],
+        "pass": true
+      },
+      "native_aggregation": {
+        "readback": {
+          "begin_calls": 100,
+          "end_calls": 100,
+          "self_collision": true,
+          "gym_proxy": false
+        },
+        "expected": {
+          "begin_calls": 100,
+          "end_calls": 100,
+          "self_collision": true,
+          "gym_proxy": false
+        },
+        "pass": true
+      },
+      "all_actors": {
+        "readback": 100,
+        "expected": 100,
+        "pass": true
+      },
+      "PhysX_J1_to_J4_Kp_Kd": {
+        "readback": [
+          [
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ]
+          ]
+        ],
+        "pass": true
+      },
+      "useObsDelay": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "useActionDelay": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "useObjectStateDelayNoise": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "jointVelocityObsNoiseStd": {
+        "readback": 0.01,
+        "expected": 0.01,
+        "pass": true
+      },
+      "objectStateXyzNoiseStd": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "objectStateRotationNoiseDegrees": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "tableResetZRange": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetWhenDropped": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "forceConsecutiveNearGoalSteps": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "evalSuccessTolerance": {
+        "readback": 0.01,
+        "expected": 0.01,
+        "pass": true
+      },
+      "useFixedInitObjectPose": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "randomizeObjectRotation": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "resetDofPosRandomIntervalArm": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetDofPosRandomIntervalFingers": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetDofVelRandomInterval": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetPositionNoiseX": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetPositionNoiseY": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetPositionNoiseZ": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "object_scale_range": {
+        "readback": [
+          1.0,
+          1.0
+        ],
+        "expected": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "randomize": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "active_generic_noise": {
+        "readback": [],
+        "expected": [],
+        "pass": true
+      },
+      "loaded_paper_or_continuation_modules": {
+        "readback": [],
+        "expected": [],
+        "pass": true
+      },
+      "has_whole_episode_counter": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "force_torque_linear_angular_impulses": {
+        "readback": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pass": true
+      },
+      "native_waypoint_horizon_steps": {
+        "readback": 600,
+        "expected": 600,
+        "pass": true
+      },
+      "success_steps": {
+        "readback": 1,
+        "expected": 1,
+        "pass": true
+      },
+      "keypoint_scale": {
+        "readback": 1.5,
+        "expected": 1.5,
+        "pass": true
+      },
+      "parked_left_table_asset": {
+        "readback": "pad99r4/bench_parked_left.urdf",
+        "expected": "pad99r4/bench_parked_left.urdf",
+        "pass": true
+      },
+      "parked_left_table_dof_counts": {
+        "readback": [
+          0
+        ],
+        "expected": [
+          0
+        ],
+        "pass": true
+      },
+      "arm_nominal_matches_requested_rounding": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "hand_nominal_zero": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "frame0_max_abs_q_minus_nominal_rad": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "frame0_max_abs_velocity_rad_s": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "requested_vs_measured_q_max_rad": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "requested_vs_measured_qdot_max_rad_s": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "actual_table_root_minus_nominal_max_m": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "timer_after_real_waypoint": {
+        "readback": [
+          0
+        ],
+        "expected": [
+          0
+        ],
+        "pass": true
+      },
+      "effective_success_m": {
+        "readback": 0.015,
+        "expected": 0.015,
+        "pass": true
+      }
+    },
+    "phase": "batch_screen1_0_100_initnoise_0p01",
+    "source_file": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_screen1_0_100_initnoise_0p01/runtime_parity_gate.json",
+    "capture": {
+      "envs": 100,
+      "completed": true,
+      "verified_arrivals": 2655,
+      "maximum_arrival_error_m": 0.014999917708337307,
+      "tcp_source": "AR5_5_08R_W4C4A6_tcp",
+      "wall_seconds": 320.1217645853758,
+      "strict_truth_gate_audited": true,
+      "policy_parameters_unchanged": true
+    }
+  },
+  "selection_formal_0_30": {
+    "status": "PASS",
+    "checks": {
+      "SAPG_coefficient": {
+        "readback": [
+          0.0
+        ],
+        "expected": [
+          0.0
+        ],
+        "pass": true
+      },
+      "native_aggregation": {
+        "readback": {
+          "begin_calls": 30,
+          "end_calls": 30,
+          "self_collision": true,
+          "gym_proxy": false
+        },
+        "expected": {
+          "begin_calls": 30,
+          "end_calls": 30,
+          "self_collision": true,
+          "gym_proxy": false
+        },
+        "pass": true
+      },
+      "all_actors": {
+        "readback": 30,
+        "expected": 30,
+        "pass": true
+      },
+      "PhysX_J1_to_J4_Kp_Kd": {
+        "readback": [
+          [
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ]
+          ]
+        ],
+        "pass": true
+      },
+      "useObsDelay": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "useActionDelay": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "useObjectStateDelayNoise": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "jointVelocityObsNoiseStd": {
+        "readback": 0.01,
+        "expected": 0.01,
+        "pass": true
+      },
+      "objectStateXyzNoiseStd": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "objectStateRotationNoiseDegrees": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "tableResetZRange": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetWhenDropped": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "forceConsecutiveNearGoalSteps": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "evalSuccessTolerance": {
+        "readback": 0.01,
+        "expected": 0.01,
+        "pass": true
+      },
+      "useFixedInitObjectPose": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "randomizeObjectRotation": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "resetDofPosRandomIntervalArm": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetDofPosRandomIntervalFingers": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetDofVelRandomInterval": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetPositionNoiseX": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetPositionNoiseY": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetPositionNoiseZ": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "object_scale_range": {
+        "readback": [
+          1.0,
+          1.0
+        ],
+        "expected": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "randomize": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "active_generic_noise": {
+        "readback": [],
+        "expected": [],
+        "pass": true
+      },
+      "loaded_paper_or_continuation_modules": {
+        "readback": [],
+        "expected": [],
+        "pass": true
+      },
+      "has_whole_episode_counter": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "force_torque_linear_angular_impulses": {
+        "readback": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pass": true
+      },
+      "native_waypoint_horizon_steps": {
+        "readback": 600,
+        "expected": 600,
+        "pass": true
+      },
+      "success_steps": {
+        "readback": 1,
+        "expected": 1,
+        "pass": true
+      },
+      "keypoint_scale": {
+        "readback": 1.5,
+        "expected": 1.5,
+        "pass": true
+      },
+      "parked_left_table_asset": {
+        "readback": "pad99r4/bench_parked_left.urdf",
+        "expected": "pad99r4/bench_parked_left.urdf",
+        "pass": true
+      },
+      "parked_left_table_dof_counts": {
+        "readback": [
+          0
+        ],
+        "expected": [
+          0
+        ],
+        "pass": true
+      },
+      "arm_nominal_matches_requested_rounding": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "hand_nominal_zero": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "frame0_max_abs_q_minus_nominal_rad": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "frame0_max_abs_velocity_rad_s": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "requested_vs_measured_q_max_rad": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "requested_vs_measured_qdot_max_rad_s": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "actual_table_root_minus_nominal_max_m": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "timer_after_real_waypoint": {
+        "readback": [
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0
+        ],
+        "pass": true
+      },
+      "effective_success_m": {
+        "readback": 0.015,
+        "expected": 0.015,
+        "pass": true
+      }
+    },
+    "phase": "batch_formal_0_30_initnoise_0p01",
+    "source_file": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_formal_0_30_initnoise_0p01/runtime_parity_gate.json",
+    "capture": {
+      "envs": 30,
+      "completed": true,
+      "verified_arrivals": 1705,
+      "maximum_arrival_error_m": 0.014999864622950554,
+      "tcp_source": "AR5_5_08R_W4C4A6_tcp",
+      "wall_seconds": 345.92378230020404,
+      "strict_truth_gate_audited": true,
+      "policy_parameters_unchanged": true
+    }
+  },
+  "selection_confirm_old_0_30": {
+    "status": "PASS",
+    "checks": {
+      "SAPG_coefficient": {
+        "readback": [
+          0.0
+        ],
+        "expected": [
+          0.0
+        ],
+        "pass": true
+      },
+      "native_aggregation": {
+        "readback": {
+          "begin_calls": 30,
+          "end_calls": 30,
+          "self_collision": true,
+          "gym_proxy": false
+        },
+        "expected": {
+          "begin_calls": 30,
+          "end_calls": 30,
+          "self_collision": true,
+          "gym_proxy": false
+        },
+        "pass": true
+      },
+      "all_actors": {
+        "readback": 30,
+        "expected": 30,
+        "pass": true
+      },
+      "PhysX_J1_to_J4_Kp_Kd": {
+        "readback": [
+          [
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ]
+          ]
+        ],
+        "pass": true
+      },
+      "useObsDelay": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "useActionDelay": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "useObjectStateDelayNoise": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "jointVelocityObsNoiseStd": {
+        "readback": 0.01,
+        "expected": 0.01,
+        "pass": true
+      },
+      "objectStateXyzNoiseStd": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "objectStateRotationNoiseDegrees": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "tableResetZRange": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetWhenDropped": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "forceConsecutiveNearGoalSteps": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "evalSuccessTolerance": {
+        "readback": 0.01,
+        "expected": 0.01,
+        "pass": true
+      },
+      "useFixedInitObjectPose": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "randomizeObjectRotation": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "resetDofPosRandomIntervalArm": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetDofPosRandomIntervalFingers": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetDofVelRandomInterval": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetPositionNoiseX": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetPositionNoiseY": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetPositionNoiseZ": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "object_scale_range": {
+        "readback": [
+          1.0,
+          1.0
+        ],
+        "expected": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "randomize": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "active_generic_noise": {
+        "readback": [],
+        "expected": [],
+        "pass": true
+      },
+      "loaded_paper_or_continuation_modules": {
+        "readback": [],
+        "expected": [],
+        "pass": true
+      },
+      "has_whole_episode_counter": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "force_torque_linear_angular_impulses": {
+        "readback": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pass": true
+      },
+      "native_waypoint_horizon_steps": {
+        "readback": 600,
+        "expected": 600,
+        "pass": true
+      },
+      "success_steps": {
+        "readback": 1,
+        "expected": 1,
+        "pass": true
+      },
+      "keypoint_scale": {
+        "readback": 1.5,
+        "expected": 1.5,
+        "pass": true
+      },
+      "parked_left_table_asset": {
+        "readback": "pad99r4/bench_parked_left.urdf",
+        "expected": "pad99r4/bench_parked_left.urdf",
+        "pass": true
+      },
+      "parked_left_table_dof_counts": {
+        "readback": [
+          0
+        ],
+        "expected": [
+          0
+        ],
+        "pass": true
+      },
+      "arm_nominal_matches_requested_rounding": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "hand_nominal_zero": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "frame0_max_abs_q_minus_nominal_rad": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "frame0_max_abs_velocity_rad_s": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "requested_vs_measured_q_max_rad": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "requested_vs_measured_qdot_max_rad_s": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "actual_table_root_minus_nominal_max_m": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "timer_after_real_waypoint": {
+        "readback": [
+          0
+        ],
+        "expected": [
+          0
+        ],
+        "pass": true
+      },
+      "effective_success_m": {
+        "readback": 0.015,
+        "expected": 0.015,
+        "pass": true
+      }
+    },
+    "phase": "batch_confirm_old_0_30_initnoise_0p01",
+    "source_file": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_confirm_old_0_30_initnoise_0p01/runtime_parity_gate.json",
+    "capture": {
+      "envs": 30,
+      "completed": true,
+      "verified_arrivals": 706,
+      "maximum_arrival_error_m": 0.014995565637946129,
+      "tcp_source": "AR5_5_08R_W4C4A6_tcp",
+      "wall_seconds": 128.09214327670634,
+      "strict_truth_gate_audited": true,
+      "policy_parameters_unchanged": true
+    }
+  },
+  "selection_inhand_0_40": {
+    "status": "PASS",
+    "checks": {
+      "SAPG_coefficient": {
+        "readback": [
+          0.0
+        ],
+        "expected": [
+          0.0
+        ],
+        "pass": true
+      },
+      "native_aggregation": {
+        "readback": {
+          "begin_calls": 40,
+          "end_calls": 40,
+          "self_collision": true,
+          "gym_proxy": false
+        },
+        "expected": {
+          "begin_calls": 40,
+          "end_calls": 40,
+          "self_collision": true,
+          "gym_proxy": false
+        },
+        "pass": true
+      },
+      "all_actors": {
+        "readback": 40,
+        "expected": 40,
+        "pass": true
+      },
+      "PhysX_J1_to_J4_Kp_Kd": {
+        "readback": [
+          [
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ],
+            [
+              600.0,
+              40.0
+            ]
+          ]
+        ],
+        "pass": true
+      },
+      "useObsDelay": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "useActionDelay": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "useObjectStateDelayNoise": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "jointVelocityObsNoiseStd": {
+        "readback": 0.01,
+        "expected": 0.01,
+        "pass": true
+      },
+      "objectStateXyzNoiseStd": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "objectStateRotationNoiseDegrees": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "tableResetZRange": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetWhenDropped": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "forceConsecutiveNearGoalSteps": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "evalSuccessTolerance": {
+        "readback": 0.01,
+        "expected": 0.01,
+        "pass": true
+      },
+      "useFixedInitObjectPose": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "randomizeObjectRotation": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "resetDofPosRandomIntervalArm": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetDofPosRandomIntervalFingers": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetDofVelRandomInterval": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetPositionNoiseX": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetPositionNoiseY": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "resetPositionNoiseZ": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "object_scale_range": {
+        "readback": [
+          1.0,
+          1.0
+        ],
+        "expected": [
+          1.0,
+          1.0
+        ],
+        "pass": true
+      },
+      "randomize": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "active_generic_noise": {
+        "readback": [],
+        "expected": [],
+        "pass": true
+      },
+      "loaded_paper_or_continuation_modules": {
+        "readback": [],
+        "expected": [],
+        "pass": true
+      },
+      "has_whole_episode_counter": {
+        "readback": false,
+        "expected": false,
+        "pass": true
+      },
+      "force_torque_linear_angular_impulses": {
+        "readback": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pass": true
+      },
+      "native_waypoint_horizon_steps": {
+        "readback": 600,
+        "expected": 600,
+        "pass": true
+      },
+      "success_steps": {
+        "readback": 1,
+        "expected": 1,
+        "pass": true
+      },
+      "keypoint_scale": {
+        "readback": 1.5,
+        "expected": 1.5,
+        "pass": true
+      },
+      "parked_left_table_asset": {
+        "readback": "pad99r4/bench_parked_left.urdf",
+        "expected": "pad99r4/bench_parked_left.urdf",
+        "pass": true
+      },
+      "parked_left_table_dof_counts": {
+        "readback": [
+          0
+        ],
+        "expected": [
+          0
+        ],
+        "pass": true
+      },
+      "arm_nominal_matches_requested_rounding": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "hand_nominal_zero": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "frame0_max_abs_q_minus_nominal_rad": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "frame0_max_abs_velocity_rad_s": {
+        "readback": true,
+        "expected": true,
+        "pass": true
+      },
+      "requested_vs_measured_q_max_rad": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "requested_vs_measured_qdot_max_rad_s": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "actual_table_root_minus_nominal_max_m": {
+        "readback": 0.0,
+        "expected": 0.0,
+        "pass": true
+      },
+      "timer_after_real_waypoint": {
+        "readback": [
+          0
+        ],
+        "expected": [
+          0
+        ],
+        "pass": true
+      },
+      "effective_success_m": {
+        "readback": 0.015,
+        "expected": 0.015,
+        "pass": true
+      }
+    },
+    "phase": "batch_inhand_0_40_initnoise_0p01",
+    "source_file": "/home/ubuntu/eval_isolated/stage1_six_tool_selection_initnoise_0p01_20261208/71950_initnoise_0p01/batch_inhand_0_40_initnoise_0p01/runtime_parity_gate.json",
+    "capture": {
+      "envs": 40,
+      "completed": true,
+      "verified_arrivals": 177,
+      "maximum_arrival_error_m": 0.014974095858633518,
+      "tcp_source": "AR5_5_08R_W4C4A6_tcp",
+      "wall_seconds": 100.62613701354712,
+      "strict_truth_gate_audited": true,
+      "policy_parameters_unchanged": true
+    }
+  }
+}

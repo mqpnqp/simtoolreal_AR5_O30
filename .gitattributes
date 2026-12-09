@@ -1,0 +1,4 @@
+# Keep archived evidence and assets byte-for-byte.
+* -text
+*.sh text eol=lf
+

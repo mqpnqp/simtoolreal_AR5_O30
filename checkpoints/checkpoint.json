@@ -1,0 +1,19 @@
+{
+  "epoch": 71950,
+  "frame": 28291891200,
+  "ranks": [
+    {
+      "rank": 0,
+      "checkpoint": {
+        "path": "checkpoints/ar5_o30_epoch_071950_rank0.pth",
+        "epoch": 71950,
+        "frame": 28291891200,
+        "size_bytes": 211018146,
+        "sha256": "726e883c24fb3a2baeed72fd2207dede2b7d22260d96b4fd908e7a5eaf2b0609",
+        "cpu_validation": "PASS",
+        "original_archive_sha256": "005060c170186266167d61c1dd9c10b5db415a70623953e7352b960660c0a863",
+        "metadata_redaction": "resolved_config_yaml path strings only"
+      }
+    }
+  ]
+}

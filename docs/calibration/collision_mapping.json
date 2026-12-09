@@ -1,0 +1,202 @@
+{
+  "body_names": [
+    "AR5_5_08R_W4C4A6_base",
+    "AR5_5_08R_W4C4A6_link1",
+    "AR5_5_08R_W4C4A6_link2",
+    "AR5_5_08R_W4C4A6_link3",
+    "AR5_5_08R_W4C4A6_link4",
+    "AR5_5_08R_W4C4A6_link5",
+    "AR5_5_08R_W4C4A6_link6",
+    "AR5_5_08R_W4C4A6_link7",
+    "AR5_5_08R_W4C4A6_tcp",
+    "o30_hand_base_link",
+    "o30_index_metacarpals",
+    "o30_index_proximal",
+    "o30_index_middle",
+    "o30_index_distal",
+    "o30_middle_metacarpals",
+    "o30_middle_proximal",
+    "o30_middle_middle",
+    "o30_middle_distal",
+    "o30_pinky_metacarpals",
+    "o30_pinky_proximal",
+    "o30_pinky_middle",
+    "o30_pinky_distal",
+    "o30_ring_metacarpals",
+    "o30_ring_proximal",
+    "o30_ring_middle",
+    "o30_ring_distal",
+    "o30_thumb_metacarpals_base1",
+    "o30_thumb_metacarpals_base2",
+    "o30_thumb_proximal",
+    "o30_thumb_distal"
+  ],
+  "masks": {
+    "AR5_5_08R_W4C4A6_base": 16,
+    "AR5_5_08R_W4C4A6_link1": 48,
+    "AR5_5_08R_W4C4A6_link2": 96,
+    "AR5_5_08R_W4C4A6_link3": 192,
+    "AR5_5_08R_W4C4A6_link4": 384,
+    "AR5_5_08R_W4C4A6_link5": 768,
+    "AR5_5_08R_W4C4A6_link6": 1536,
+    "AR5_5_08R_W4C4A6_link7": 3072,
+    "AR5_5_08R_W4C4A6_tcp": 6144,
+    "o30_hand_base_link": 12303,
+    "o30_index_metacarpals": 1,
+    "o30_index_proximal": 32769,
+    "o30_index_middle": 49152,
+    "o30_index_distal": 16384,
+    "o30_middle_metacarpals": 2,
+    "o30_middle_proximal": 131074,
+    "o30_middle_middle": 196608,
+    "o30_middle_distal": 65536,
+    "o30_pinky_metacarpals": 4,
+    "o30_pinky_proximal": 524292,
+    "o30_pinky_middle": 786432,
+    "o30_pinky_distal": 262144,
+    "o30_ring_metacarpals": 8,
+    "o30_ring_proximal": 2097160,
+    "o30_ring_middle": 3145728,
+    "o30_ring_distal": 1048576,
+    "o30_thumb_metacarpals_base1": 8396800,
+    "o30_thumb_metacarpals_base2": 25165824,
+    "o30_thumb_proximal": 20971520,
+    "o30_thumb_distal": 4194304
+  },
+  "exclusions": [
+    [
+      "AR5_5_08R_W4C4A6_base",
+      "AR5_5_08R_W4C4A6_link1"
+    ],
+    [
+      "AR5_5_08R_W4C4A6_link1",
+      "AR5_5_08R_W4C4A6_link2"
+    ],
+    [
+      "AR5_5_08R_W4C4A6_link2",
+      "AR5_5_08R_W4C4A6_link3"
+    ],
+    [
+      "AR5_5_08R_W4C4A6_link3",
+      "AR5_5_08R_W4C4A6_link4"
+    ],
+    [
+      "AR5_5_08R_W4C4A6_link4",
+      "AR5_5_08R_W4C4A6_link5"
+    ],
+    [
+      "AR5_5_08R_W4C4A6_link5",
+      "AR5_5_08R_W4C4A6_link6"
+    ],
+    [
+      "AR5_5_08R_W4C4A6_link6",
+      "AR5_5_08R_W4C4A6_link7"
+    ],
+    [
+      "AR5_5_08R_W4C4A6_link7",
+      "AR5_5_08R_W4C4A6_tcp"
+    ],
+    [
+      "o30_hand_base_link",
+      "o30_thumb_metacarpals_base1"
+    ],
+    [
+      "o30_thumb_metacarpals_base1",
+      "o30_thumb_metacarpals_base2"
+    ],
+    [
+      "o30_thumb_metacarpals_base2",
+      "o30_thumb_proximal"
+    ],
+    [
+      "o30_thumb_proximal",
+      "o30_thumb_distal"
+    ],
+    [
+      "o30_hand_base_link",
+      "o30_index_metacarpals"
+    ],
+    [
+      "o30_index_metacarpals",
+      "o30_index_proximal"
+    ],
+    [
+      "o30_index_proximal",
+      "o30_index_middle"
+    ],
+    [
+      "o30_index_middle",
+      "o30_index_distal"
+    ],
+    [
+      "o30_hand_base_link",
+      "o30_middle_metacarpals"
+    ],
+    [
+      "o30_middle_metacarpals",
+      "o30_middle_proximal"
+    ],
+    [
+      "o30_middle_proximal",
+      "o30_middle_middle"
+    ],
+    [
+      "o30_middle_middle",
+      "o30_middle_distal"
+    ],
+    [
+      "o30_hand_base_link",
+      "o30_ring_metacarpals"
+    ],
+    [
+      "o30_ring_metacarpals",
+      "o30_ring_proximal"
+    ],
+    [
+      "o30_ring_proximal",
+      "o30_ring_middle"
+    ],
+    [
+      "o30_ring_middle",
+      "o30_ring_distal"
+    ],
+    [
+      "o30_hand_base_link",
+      "o30_pinky_metacarpals"
+    ],
+    [
+      "o30_pinky_metacarpals",
+      "o30_pinky_proximal"
+    ],
+    [
+      "o30_pinky_proximal",
+      "o30_pinky_middle"
+    ],
+    [
+      "o30_pinky_middle",
+      "o30_pinky_distal"
+    ],
+    [
+      "AR5_5_08R_W4C4A6_tcp",
+      "o30_hand_base_link"
+    ],
+    [
+      "o30_hand_base_link",
+      "o30_index_proximal"
+    ],
+    [
+      "o30_hand_base_link",
+      "o30_middle_proximal"
+    ],
+    [
+      "o30_hand_base_link",
+      "o30_ring_proximal"
+    ],
+    [
+      "o30_hand_base_link",
+      "o30_pinky_proximal"
+    ]
+  ],
+  "active_collision_shapes": 252,
+  "self_collision": "enabled_except_exact_list"
+}

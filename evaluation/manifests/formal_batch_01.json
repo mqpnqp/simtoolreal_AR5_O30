@@ -1,0 +1,622 @@
+[
+  {
+    "index": 0,
+    "seed": 128105000,
+    "tool": "hammer",
+    "object": "claw_hammer",
+    "task": "swing_down",
+    "replicate": 1,
+    "initial_pose": [
+      0.3583188520336992,
+      0.47877012291105714,
+      0.7832931102010628,
+      0.7596084417848692,
+      -0.6495646580025166,
+      -0.004188704817547372,
+      0.032298993717889635
+    ],
+    "waypoints": 37,
+    "registered_start_reference": "dextoolbench/trajectories/hammer/claw_hammer/swing_down.json",
+    "reference_sha256": "2e111660e6de31d27c31590b2e1db436486a061646eedc010b8310a494af8550",
+    "asset_sha256": "6716d7fc5a8817f1d8bb60c618f63970b076e5d02ee4b6870aed36daa3475d8a",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 0
+  },
+  {
+    "index": 1,
+    "seed": 128105001,
+    "tool": "marker",
+    "object": "sharpie_marker",
+    "task": "write_c",
+    "replicate": 1,
+    "initial_pose": [
+      0.3955928506843128,
+      0.35753780325969375,
+      0.7836567841056203,
+      -0.006626539308921478,
+      -0.00813051152002717,
+      0.735251614821484,
+      0.6777131005533316
+    ],
+    "waypoints": 25,
+    "registered_start_reference": "dextoolbench/trajectories/marker/sharpie_marker/write_c.json",
+    "reference_sha256": "ce3a31ff2bea8c70b37a3d892acfb4558b7dc23fcb45c1c2cd173c6de121ddd9",
+    "asset_sha256": "7441e1dc7f5aa84dbb2bb25d8d23b8cafd43b0dca6fa337386284f4f29f11390",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 1
+  },
+  {
+    "index": 3,
+    "seed": 128105003,
+    "tool": "hammer",
+    "object": "claw_hammer",
+    "task": "swing_down",
+    "replicate": 2,
+    "initial_pose": [
+      0.3583188520336992,
+      0.47877012291105714,
+      0.7832931102010628,
+      0.7596084417848692,
+      -0.6495646580025166,
+      -0.004188704817547372,
+      0.032298993717889635
+    ],
+    "waypoints": 37,
+    "registered_start_reference": "dextoolbench/trajectories/hammer/claw_hammer/swing_down.json",
+    "reference_sha256": "2e111660e6de31d27c31590b2e1db436486a061646eedc010b8310a494af8550",
+    "asset_sha256": "6716d7fc5a8817f1d8bb60c618f63970b076e5d02ee4b6870aed36daa3475d8a",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 3
+  },
+  {
+    "index": 4,
+    "seed": 128105004,
+    "tool": "marker",
+    "object": "sharpie_marker",
+    "task": "write_c",
+    "replicate": 2,
+    "initial_pose": [
+      0.3955928506843128,
+      0.35753780325969375,
+      0.7836567841056203,
+      -0.006626539308921478,
+      -0.00813051152002717,
+      0.735251614821484,
+      0.6777131005533316
+    ],
+    "waypoints": 25,
+    "registered_start_reference": "dextoolbench/trajectories/marker/sharpie_marker/write_c.json",
+    "reference_sha256": "ce3a31ff2bea8c70b37a3d892acfb4558b7dc23fcb45c1c2cd173c6de121ddd9",
+    "asset_sha256": "7441e1dc7f5aa84dbb2bb25d8d23b8cafd43b0dca6fa337386284f4f29f11390",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 4
+  },
+  {
+    "index": 6,
+    "seed": 128105006,
+    "tool": "hammer",
+    "object": "claw_hammer",
+    "task": "swing_down",
+    "replicate": 3,
+    "initial_pose": [
+      0.3583188520336992,
+      0.47877012291105714,
+      0.7832931102010628,
+      0.7596084417848692,
+      -0.6495646580025166,
+      -0.004188704817547372,
+      0.032298993717889635
+    ],
+    "waypoints": 37,
+    "registered_start_reference": "dextoolbench/trajectories/hammer/claw_hammer/swing_down.json",
+    "reference_sha256": "2e111660e6de31d27c31590b2e1db436486a061646eedc010b8310a494af8550",
+    "asset_sha256": "6716d7fc5a8817f1d8bb60c618f63970b076e5d02ee4b6870aed36daa3475d8a",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 6
+  },
+  {
+    "index": 7,
+    "seed": 128105007,
+    "tool": "marker",
+    "object": "sharpie_marker",
+    "task": "write_c",
+    "replicate": 3,
+    "initial_pose": [
+      0.3955928506843128,
+      0.35753780325969375,
+      0.7836567841056203,
+      -0.006626539308921478,
+      -0.00813051152002717,
+      0.735251614821484,
+      0.6777131005533316
+    ],
+    "waypoints": 25,
+    "registered_start_reference": "dextoolbench/trajectories/marker/sharpie_marker/write_c.json",
+    "reference_sha256": "ce3a31ff2bea8c70b37a3d892acfb4558b7dc23fcb45c1c2cd173c6de121ddd9",
+    "asset_sha256": "7441e1dc7f5aa84dbb2bb25d8d23b8cafd43b0dca6fa337386284f4f29f11390",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 7
+  },
+  {
+    "index": 9,
+    "seed": 128105009,
+    "tool": "hammer",
+    "object": "claw_hammer",
+    "task": "swing_down",
+    "replicate": 4,
+    "initial_pose": [
+      0.3583188520336992,
+      0.47877012291105714,
+      0.7832931102010628,
+      0.7596084417848692,
+      -0.6495646580025166,
+      -0.004188704817547372,
+      0.032298993717889635
+    ],
+    "waypoints": 37,
+    "registered_start_reference": "dextoolbench/trajectories/hammer/claw_hammer/swing_down.json",
+    "reference_sha256": "2e111660e6de31d27c31590b2e1db436486a061646eedc010b8310a494af8550",
+    "asset_sha256": "6716d7fc5a8817f1d8bb60c618f63970b076e5d02ee4b6870aed36daa3475d8a",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 9
+  },
+  {
+    "index": 10,
+    "seed": 128105010,
+    "tool": "marker",
+    "object": "sharpie_marker",
+    "task": "write_c",
+    "replicate": 4,
+    "initial_pose": [
+      0.3955928506843128,
+      0.35753780325969375,
+      0.7836567841056203,
+      -0.006626539308921478,
+      -0.00813051152002717,
+      0.735251614821484,
+      0.6777131005533316
+    ],
+    "waypoints": 25,
+    "registered_start_reference": "dextoolbench/trajectories/marker/sharpie_marker/write_c.json",
+    "reference_sha256": "ce3a31ff2bea8c70b37a3d892acfb4558b7dc23fcb45c1c2cd173c6de121ddd9",
+    "asset_sha256": "7441e1dc7f5aa84dbb2bb25d8d23b8cafd43b0dca6fa337386284f4f29f11390",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 10
+  },
+  {
+    "index": 12,
+    "seed": 128105012,
+    "tool": "hammer",
+    "object": "claw_hammer",
+    "task": "swing_down",
+    "replicate": 5,
+    "initial_pose": [
+      0.3583188520336992,
+      0.47877012291105714,
+      0.7832931102010628,
+      0.7596084417848692,
+      -0.6495646580025166,
+      -0.004188704817547372,
+      0.032298993717889635
+    ],
+    "waypoints": 37,
+    "registered_start_reference": "dextoolbench/trajectories/hammer/claw_hammer/swing_down.json",
+    "reference_sha256": "2e111660e6de31d27c31590b2e1db436486a061646eedc010b8310a494af8550",
+    "asset_sha256": "6716d7fc5a8817f1d8bb60c618f63970b076e5d02ee4b6870aed36daa3475d8a",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 12
+  },
+  {
+    "index": 13,
+    "seed": 128105013,
+    "tool": "marker",
+    "object": "sharpie_marker",
+    "task": "write_c",
+    "replicate": 5,
+    "initial_pose": [
+      0.3955928506843128,
+      0.35753780325969375,
+      0.7836567841056203,
+      -0.006626539308921478,
+      -0.00813051152002717,
+      0.735251614821484,
+      0.6777131005533316
+    ],
+    "waypoints": 25,
+    "registered_start_reference": "dextoolbench/trajectories/marker/sharpie_marker/write_c.json",
+    "reference_sha256": "ce3a31ff2bea8c70b37a3d892acfb4558b7dc23fcb45c1c2cd173c6de121ddd9",
+    "asset_sha256": "7441e1dc7f5aa84dbb2bb25d8d23b8cafd43b0dca6fa337386284f4f29f11390",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 13
+  },
+  {
+    "index": 15,
+    "seed": 128105015,
+    "tool": "hammer",
+    "object": "claw_hammer",
+    "task": "swing_down",
+    "replicate": 6,
+    "initial_pose": [
+      0.3583188520336992,
+      0.47877012291105714,
+      0.7832931102010628,
+      0.7596084417848692,
+      -0.6495646580025166,
+      -0.004188704817547372,
+      0.032298993717889635
+    ],
+    "waypoints": 37,
+    "registered_start_reference": "dextoolbench/trajectories/hammer/claw_hammer/swing_down.json",
+    "reference_sha256": "2e111660e6de31d27c31590b2e1db436486a061646eedc010b8310a494af8550",
+    "asset_sha256": "6716d7fc5a8817f1d8bb60c618f63970b076e5d02ee4b6870aed36daa3475d8a",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 15
+  },
+  {
+    "index": 16,
+    "seed": 128105016,
+    "tool": "marker",
+    "object": "sharpie_marker",
+    "task": "write_c",
+    "replicate": 6,
+    "initial_pose": [
+      0.3955928506843128,
+      0.35753780325969375,
+      0.7836567841056203,
+      -0.006626539308921478,
+      -0.00813051152002717,
+      0.735251614821484,
+      0.6777131005533316
+    ],
+    "waypoints": 25,
+    "registered_start_reference": "dextoolbench/trajectories/marker/sharpie_marker/write_c.json",
+    "reference_sha256": "ce3a31ff2bea8c70b37a3d892acfb4558b7dc23fcb45c1c2cd173c6de121ddd9",
+    "asset_sha256": "7441e1dc7f5aa84dbb2bb25d8d23b8cafd43b0dca6fa337386284f4f29f11390",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 16
+  },
+  {
+    "index": 18,
+    "seed": 128105018,
+    "tool": "hammer",
+    "object": "claw_hammer",
+    "task": "swing_down",
+    "replicate": 7,
+    "initial_pose": [
+      0.3583188520336992,
+      0.47877012291105714,
+      0.7832931102010628,
+      0.7596084417848692,
+      -0.6495646580025166,
+      -0.004188704817547372,
+      0.032298993717889635
+    ],
+    "waypoints": 37,
+    "registered_start_reference": "dextoolbench/trajectories/hammer/claw_hammer/swing_down.json",
+    "reference_sha256": "2e111660e6de31d27c31590b2e1db436486a061646eedc010b8310a494af8550",
+    "asset_sha256": "6716d7fc5a8817f1d8bb60c618f63970b076e5d02ee4b6870aed36daa3475d8a",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 18
+  },
+  {
+    "index": 19,
+    "seed": 128105019,
+    "tool": "marker",
+    "object": "sharpie_marker",
+    "task": "write_c",
+    "replicate": 7,
+    "initial_pose": [
+      0.3955928506843128,
+      0.35753780325969375,
+      0.7836567841056203,
+      -0.006626539308921478,
+      -0.00813051152002717,
+      0.735251614821484,
+      0.6777131005533316
+    ],
+    "waypoints": 25,
+    "registered_start_reference": "dextoolbench/trajectories/marker/sharpie_marker/write_c.json",
+    "reference_sha256": "ce3a31ff2bea8c70b37a3d892acfb4558b7dc23fcb45c1c2cd173c6de121ddd9",
+    "asset_sha256": "7441e1dc7f5aa84dbb2bb25d8d23b8cafd43b0dca6fa337386284f4f29f11390",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 19
+  },
+  {
+    "index": 21,
+    "seed": 128105021,
+    "tool": "hammer",
+    "object": "claw_hammer",
+    "task": "swing_down",
+    "replicate": 8,
+    "initial_pose": [
+      0.3583188520336992,
+      0.47877012291105714,
+      0.7832931102010628,
+      0.7596084417848692,
+      -0.6495646580025166,
+      -0.004188704817547372,
+      0.032298993717889635
+    ],
+    "waypoints": 37,
+    "registered_start_reference": "dextoolbench/trajectories/hammer/claw_hammer/swing_down.json",
+    "reference_sha256": "2e111660e6de31d27c31590b2e1db436486a061646eedc010b8310a494af8550",
+    "asset_sha256": "6716d7fc5a8817f1d8bb60c618f63970b076e5d02ee4b6870aed36daa3475d8a",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 21
+  },
+  {
+    "index": 22,
+    "seed": 128105022,
+    "tool": "marker",
+    "object": "sharpie_marker",
+    "task": "write_c",
+    "replicate": 8,
+    "initial_pose": [
+      0.3955928506843128,
+      0.35753780325969375,
+      0.7836567841056203,
+      -0.006626539308921478,
+      -0.00813051152002717,
+      0.735251614821484,
+      0.6777131005533316
+    ],
+    "waypoints": 25,
+    "registered_start_reference": "dextoolbench/trajectories/marker/sharpie_marker/write_c.json",
+    "reference_sha256": "ce3a31ff2bea8c70b37a3d892acfb4558b7dc23fcb45c1c2cd173c6de121ddd9",
+    "asset_sha256": "7441e1dc7f5aa84dbb2bb25d8d23b8cafd43b0dca6fa337386284f4f29f11390",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 22
+  },
+  {
+    "index": 24,
+    "seed": 128105024,
+    "tool": "hammer",
+    "object": "claw_hammer",
+    "task": "swing_down",
+    "replicate": 9,
+    "initial_pose": [
+      0.3583188520336992,
+      0.47877012291105714,
+      0.7832931102010628,
+      0.7596084417848692,
+      -0.6495646580025166,
+      -0.004188704817547372,
+      0.032298993717889635
+    ],
+    "waypoints": 37,
+    "registered_start_reference": "dextoolbench/trajectories/hammer/claw_hammer/swing_down.json",
+    "reference_sha256": "2e111660e6de31d27c31590b2e1db436486a061646eedc010b8310a494af8550",
+    "asset_sha256": "6716d7fc5a8817f1d8bb60c618f63970b076e5d02ee4b6870aed36daa3475d8a",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 24
+  },
+  {
+    "index": 25,
+    "seed": 128105025,
+    "tool": "marker",
+    "object": "sharpie_marker",
+    "task": "write_c",
+    "replicate": 9,
+    "initial_pose": [
+      0.3955928506843128,
+      0.35753780325969375,
+      0.7836567841056203,
+      -0.006626539308921478,
+      -0.00813051152002717,
+      0.735251614821484,
+      0.6777131005533316
+    ],
+    "waypoints": 25,
+    "registered_start_reference": "dextoolbench/trajectories/marker/sharpie_marker/write_c.json",
+    "reference_sha256": "ce3a31ff2bea8c70b37a3d892acfb4558b7dc23fcb45c1c2cd173c6de121ddd9",
+    "asset_sha256": "7441e1dc7f5aa84dbb2bb25d8d23b8cafd43b0dca6fa337386284f4f29f11390",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 25
+  },
+  {
+    "index": 27,
+    "seed": 128105027,
+    "tool": "hammer",
+    "object": "claw_hammer",
+    "task": "swing_down",
+    "replicate": 10,
+    "initial_pose": [
+      0.3583188520336992,
+      0.47877012291105714,
+      0.7832931102010628,
+      0.7596084417848692,
+      -0.6495646580025166,
+      -0.004188704817547372,
+      0.032298993717889635
+    ],
+    "waypoints": 37,
+    "registered_start_reference": "dextoolbench/trajectories/hammer/claw_hammer/swing_down.json",
+    "reference_sha256": "2e111660e6de31d27c31590b2e1db436486a061646eedc010b8310a494af8550",
+    "asset_sha256": "6716d7fc5a8817f1d8bb60c618f63970b076e5d02ee4b6870aed36daa3475d8a",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 27
+  },
+  {
+    "index": 28,
+    "seed": 128105028,
+    "tool": "marker",
+    "object": "sharpie_marker",
+    "task": "write_c",
+    "replicate": 10,
+    "initial_pose": [
+      0.3955928506843128,
+      0.35753780325969375,
+      0.7836567841056203,
+      -0.006626539308921478,
+      -0.00813051152002717,
+      0.735251614821484,
+      0.6777131005533316
+    ],
+    "waypoints": 25,
+    "registered_start_reference": "dextoolbench/trajectories/marker/sharpie_marker/write_c.json",
+    "reference_sha256": "ce3a31ff2bea8c70b37a3d892acfb4558b7dc23fcb45c1c2cd173c6de121ddd9",
+    "asset_sha256": "7441e1dc7f5aa84dbb2bb25d8d23b8cafd43b0dca6fa337386284f4f29f11390",
+    "lift_gate": false,
+    "table_shift_m": 0.0,
+    "pulse_direction": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pulse_delay_steps": 0,
+    "pulse_delta_v_m_s": 0.0,
+    "source_index": 28
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "asset": "ar5_o30_wrist_contact_patch_06mm/ar5_o30_right.urdf",
+  "asset_sha256": "1735ce6a18006f3f4fae0da2e1329dd63b7eb906d52471bd0848d68651b6289e",
+  "robot_profile": "experiments/qualified_wrist_full_scale_20261129/robot_profile.json",
+  "wrist_kp": 175.0,
+  "wrist_kd": 10.0,
+  "wrist_effort": 19.0,
+  "hand_effort": 1.0,
+  "fingertip_friction": 1.5,
+  "hand_armature": 0.0001,
+  "armature_policy": "retain frozen D values",
+  "target_volume_mins": [
+    0.38,
+    0.2,
+    0.9187900066375733
+  ],
+  "target_volume_maxs": [
+    0.65,
+    0.6,
+    1.2
+  ],
+  "nominal_arm_q_rad": [
+    1.1345441074408977,
+    0.5080194490077377,
+    -0.29103904265953395,
+    1.564469452091767,
+    -1.3581806958278875,
+    -0.5585053606381855,
+    0.0
+  ],
+  "octagon_deg": [
+    [
+      -23,
+      90
+    ],
+    [
+      23,
+      90
+    ],
+    [
+      60,
+      49
+    ],
+    [
+      60,
+      -49
+    ],
+    [
+      23,
+      -90
+    ],
+    [
+      -23,
+      -90
+    ],
+    [
+      -60,
+      -49
+    ],
+    [
+      -60,
+      49
+    ]
+  ],
+  "manufacturer_joint_limit_source": "https://github.com/linker-bot/linker-sim-assets/blob/main/arms/ar5_08/controller.yaml",
+  "application": "target and reset joint positions; independent PhysX limits remain a separate constraint",
+  "acceptance_file": "evidence/reachability/summary.json"
+}

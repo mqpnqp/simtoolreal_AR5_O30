@@ -1,0 +1,543 @@
+{
+  "selected_marker_1s": {
+    "seed": 120873963,
+    "tool": "marker",
+    "end_step": 195,
+    "geometric_waypoints_completed": true,
+    "large_reorientation_geometry_verified": true,
+    "window_start_frame": 131,
+    "window_end_frame": 191,
+    "elapsed_s": 1.0,
+    "relative_turn_deg_at_window_end": 76.99677544082384,
+    "relative_translation_cm_at_window_end": 1.3290463008688633,
+    "tcp_max_cm": 2.246063437396804,
+    "min_tool_clearance_cm": 9.421716501247646,
+    "worst_nearest_fingertip_mm": 8.42038790516672,
+    "active_finger_joint_count": 19
+  },
+  "trials": [
+    {
+      "seed": 120873950,
+      "tool": "hammer",
+      "end_step": 216,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": true,
+      "window_start_frame": 140,
+      "window_end_frame": 200,
+      "elapsed_s": 1.0,
+      "relative_turn_deg_at_window_end": 46.24743646600165,
+      "relative_translation_cm_at_window_end": 1.4267438510653143,
+      "tcp_max_cm": 1.2891351965565154,
+      "min_tool_clearance_cm": 6.762724856898017,
+      "worst_nearest_fingertip_mm": 9.918328312091035,
+      "active_finger_joint_count": 16
+    },
+    {
+      "seed": 120873951,
+      "tool": "marker",
+      "end_step": 200,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": true,
+      "window_start_frame": 134,
+      "window_end_frame": 194,
+      "elapsed_s": 1.0,
+      "relative_turn_deg_at_window_end": 75.84009279406916,
+      "relative_translation_cm_at_window_end": 1.3970460286770037,
+      "tcp_max_cm": 1.9529578778738903,
+      "min_tool_clearance_cm": 9.559859315352902,
+      "worst_nearest_fingertip_mm": 8.549665761061384,
+      "active_finger_joint_count": 19
+    },
+    {
+      "seed": 120873952,
+      "tool": "hammer",
+      "end_step": 213,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": true,
+      "window_start_frame": 141,
+      "window_end_frame": 201,
+      "elapsed_s": 1.0,
+      "relative_turn_deg_at_window_end": 56.920811331854516,
+      "relative_translation_cm_at_window_end": 2.1336206388467316,
+      "tcp_max_cm": 1.2770284384519304,
+      "min_tool_clearance_cm": 5.893273610181648,
+      "worst_nearest_fingertip_mm": 9.886766449479893,
+      "active_finger_joint_count": 16
+    },
+    {
+      "seed": 120873953,
+      "tool": "marker",
+      "end_step": 199,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": true,
+      "window_start_frame": 135,
+      "window_end_frame": 195,
+      "elapsed_s": 1.0,
+      "relative_turn_deg_at_window_end": 77.62429172703884,
+      "relative_translation_cm_at_window_end": 1.2568950795226372,
+      "tcp_max_cm": 2.0096386548435503,
+      "min_tool_clearance_cm": 9.555679888891078,
+      "worst_nearest_fingertip_mm": 9.095648892790615,
+      "active_finger_joint_count": 19
+    },
+    {
+      "seed": 120873954,
+      "tool": "hammer",
+      "end_step": 210,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": true,
+      "window_start_frame": 133,
+      "window_end_frame": 193,
+      "elapsed_s": 1.0,
+      "relative_turn_deg_at_window_end": 50.917109034524685,
+      "relative_translation_cm_at_window_end": 1.68555589198488,
+      "tcp_max_cm": 1.0311312626281146,
+      "min_tool_clearance_cm": 5.283344286571101,
+      "worst_nearest_fingertip_mm": 10.18098161835817,
+      "active_finger_joint_count": 18
+    },
+    {
+      "seed": 120873955,
+      "tool": "marker",
+      "end_step": 185,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 120873956,
+      "tool": "hammer",
+      "end_step": 214,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 120873957,
+      "tool": "marker",
+      "end_step": 193,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 120873958,
+      "tool": "hammer",
+      "end_step": 221,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": true,
+      "window_start_frame": 142,
+      "window_end_frame": 202,
+      "elapsed_s": 1.0,
+      "relative_turn_deg_at_window_end": 53.12752322589661,
+      "relative_translation_cm_at_window_end": 2.043756194818267,
+      "tcp_max_cm": 1.1152842468968855,
+      "min_tool_clearance_cm": 6.374769911646528,
+      "worst_nearest_fingertip_mm": 9.729504416536441,
+      "active_finger_joint_count": 16
+    },
+    {
+      "seed": 120873959,
+      "tool": "marker",
+      "end_step": 192,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 120873960,
+      "tool": "hammer",
+      "end_step": 195,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 120873961,
+      "tool": "marker",
+      "end_step": 227,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 120873962,
+      "tool": "hammer",
+      "end_step": 214,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": true,
+      "window_start_frame": 139,
+      "window_end_frame": 199,
+      "elapsed_s": 1.0,
+      "relative_turn_deg_at_window_end": 51.27313531075378,
+      "relative_translation_cm_at_window_end": 2.0982493082799483,
+      "tcp_max_cm": 1.1137241501422495,
+      "min_tool_clearance_cm": 6.378610033940402,
+      "worst_nearest_fingertip_mm": 9.649399606096726,
+      "active_finger_joint_count": 16
+    },
+    {
+      "seed": 120873963,
+      "tool": "marker",
+      "end_step": 195,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": true,
+      "window_start_frame": 131,
+      "window_end_frame": 191,
+      "elapsed_s": 1.0,
+      "relative_turn_deg_at_window_end": 76.99677544082384,
+      "relative_translation_cm_at_window_end": 1.3290463008688633,
+      "tcp_max_cm": 2.246063437396804,
+      "min_tool_clearance_cm": 9.421716501247646,
+      "worst_nearest_fingertip_mm": 8.42038790516672,
+      "active_finger_joint_count": 19
+    },
+    {
+      "seed": 120873964,
+      "tool": "hammer",
+      "end_step": 228,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": true,
+      "window_start_frame": 144,
+      "window_end_frame": 204,
+      "elapsed_s": 1.0,
+      "relative_turn_deg_at_window_end": 69.39173990016536,
+      "relative_translation_cm_at_window_end": 2.1946263302787736,
+      "tcp_max_cm": 1.0115933878373733,
+      "min_tool_clearance_cm": 6.34943214254946,
+      "worst_nearest_fingertip_mm": 9.634270072483101,
+      "active_finger_joint_count": 16
+    },
+    {
+      "seed": 120873965,
+      "tool": "marker",
+      "end_step": 189,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 120873966,
+      "tool": "hammer",
+      "end_step": 221,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": true,
+      "window_start_frame": 146,
+      "window_end_frame": 206,
+      "elapsed_s": 1.0,
+      "relative_turn_deg_at_window_end": 48.02524960874173,
+      "relative_translation_cm_at_window_end": 2.070522615557176,
+      "tcp_max_cm": 1.159323187587724,
+      "min_tool_clearance_cm": 6.910432421392199,
+      "worst_nearest_fingertip_mm": 10.00110258039921,
+      "active_finger_joint_count": 17
+    },
+    {
+      "seed": 120873967,
+      "tool": "marker",
+      "end_step": 195,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 120873968,
+      "tool": "hammer",
+      "end_step": 190,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 120873969,
+      "tool": "marker",
+      "end_step": 201,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": true,
+      "window_start_frame": 133,
+      "window_end_frame": 193,
+      "elapsed_s": 1.0,
+      "relative_turn_deg_at_window_end": 73.80102012550704,
+      "relative_translation_cm_at_window_end": 1.0381342343945903,
+      "tcp_max_cm": 1.958789766500881,
+      "min_tool_clearance_cm": 9.466899497845816,
+      "worst_nearest_fingertip_mm": 8.45031848725643,
+      "active_finger_joint_count": 19
+    }
+  ],
+  "limitation": "No opposed-contact force measurement. Geometry-only evaluation.",
+  "supplemental_trials": [
+    {
+      "seed": 128102000,
+      "tool": "eraser",
+      "end_step": 192,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102001,
+      "tool": "spatula",
+      "end_step": 811,
+      "geometric_waypoints_completed": false,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102002,
+      "tool": "screwdriver",
+      "end_step": 174,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102003,
+      "tool": "brush",
+      "end_step": 316,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102004,
+      "tool": "eraser",
+      "end_step": 177,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102005,
+      "tool": "spatula",
+      "end_step": 800,
+      "geometric_waypoints_completed": false,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102006,
+      "tool": "screwdriver",
+      "end_step": 180,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102007,
+      "tool": "brush",
+      "end_step": 599,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102008,
+      "tool": "eraser",
+      "end_step": 195,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102009,
+      "tool": "spatula",
+      "end_step": 882,
+      "geometric_waypoints_completed": false,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102010,
+      "tool": "screwdriver",
+      "end_step": 182,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102011,
+      "tool": "brush",
+      "end_step": 510,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102012,
+      "tool": "eraser",
+      "end_step": 181,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102013,
+      "tool": "spatula",
+      "end_step": 1074,
+      "geometric_waypoints_completed": false,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102014,
+      "tool": "screwdriver",
+      "end_step": 177,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102015,
+      "tool": "brush",
+      "end_step": 882,
+      "geometric_waypoints_completed": false,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102016,
+      "tool": "eraser",
+      "end_step": 259,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102017,
+      "tool": "spatula",
+      "end_step": 806,
+      "geometric_waypoints_completed": false,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102018,
+      "tool": "screwdriver",
+      "end_step": 176,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102019,
+      "tool": "brush",
+      "end_step": 448,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102020,
+      "tool": "eraser",
+      "end_step": 176,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102021,
+      "tool": "spatula",
+      "end_step": 1073,
+      "geometric_waypoints_completed": false,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102022,
+      "tool": "screwdriver",
+      "end_step": 181,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102023,
+      "tool": "brush",
+      "end_step": 520,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102024,
+      "tool": "eraser",
+      "end_step": 171,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102025,
+      "tool": "spatula",
+      "end_step": 1246,
+      "geometric_waypoints_completed": false,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102026,
+      "tool": "screwdriver",
+      "end_step": 170,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102027,
+      "tool": "brush",
+      "end_step": 389,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102028,
+      "tool": "eraser",
+      "end_step": 159,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102029,
+      "tool": "spatula",
+      "end_step": 792,
+      "geometric_waypoints_completed": false,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102030,
+      "tool": "screwdriver",
+      "end_step": 178,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102031,
+      "tool": "brush",
+      "end_step": 1282,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102032,
+      "tool": "eraser",
+      "end_step": 189,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102033,
+      "tool": "spatula",
+      "end_step": 1271,
+      "geometric_waypoints_completed": false,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102034,
+      "tool": "screwdriver",
+      "end_step": 170,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102035,
+      "tool": "brush",
+      "end_step": 554,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102036,
+      "tool": "eraser",
+      "end_step": 173,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102037,
+      "tool": "spatula",
+      "end_step": 793,
+      "geometric_waypoints_completed": false,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102038,
+      "tool": "screwdriver",
+      "end_step": 182,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    },
+    {
+      "seed": 128102039,
+      "tool": "brush",
+      "end_step": 865,
+      "geometric_waypoints_completed": true,
+      "large_reorientation_geometry_verified": false
+    }
+  ],
+  "supplemental_evidence_status": "Existing seeds, summary and server JSONL receipt retained."
+}

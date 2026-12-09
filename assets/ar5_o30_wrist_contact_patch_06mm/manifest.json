@@ -1,0 +1,11 @@
+{
+  "witness_j6_j7_deg": [
+    -35,
+    -75
+  ],
+  "clip_margin_m": 0.0006,
+  "source_original_convex": 1,
+  "patch_vertices": 8,
+  "volume_m3": 1.6046055207577836e-08,
+  "sha256": "1735ce6a18006f3f4fae0da2e1329dd63b7eb906d52471bd0848d68651b6289e"
+}

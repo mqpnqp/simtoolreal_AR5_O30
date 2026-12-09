@@ -1,0 +1,1050 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="workstation">
+  <link name="workstation_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/0ce80472ea5cbd9593d034bad53c44f8c4527149f0a0a1936c2d64dc27ec745a.stl" />
+      </geometry>
+      <material name="workstation_gray">
+        <color rgba="0.6 0.6 0.6 1.0" />
+      </material>
+    </visual>
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="50.0" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <collision name="bench_table_arm_column"><origin xyz="0.0634150058031082 0.625199973583221 0.69715504348278" rpy="0 0 0" /><geometry><box size="0.059999942779541 0.120000123977661 1.08000007271767" /></geometry></collision>
+    <collision name="bench_table_front_upper_rail"><origin xyz="0.663414984941483 0.625200004316866 0.722155004739761" rpy="0 0 0" /><geometry><box size="0.0600000023841858 1.20000010542572 0.0600000023841858" /></geometry></collision>
+    <collision name="bench_table_rear_upper_rail"><origin xyz="0.123414978384972 0.625200004316866 0.722155004739761" rpy="0 0 0" /><geometry><box size="0.0600000023841858 1.20000010542572 0.0600000023841858" /></geometry></collision>
+    <collision name="bench_table_rear_lower_rail"><origin xyz="0.123414978384972 0.625199977308512 0.187154993414879" rpy="0 0 0" /><geometry><box size="0.0600000023841858 1.08000003546476 0.0600000023841858" /></geometry></collision>
+    <collision name="bench_table_front_lower_rail"><origin xyz="0.663414984941483 0.625199977308512 0.187154993414879" rpy="0 0 0" /><geometry><box size="0.0600000023841858 1.08000003546476 0.0600000023841858" /></geometry></collision>
+    <collision name="bench_table_front_left_leg_01"><origin xyz="0.663414984941483 1.19520002603531 0.373905001208186" rpy="0 0 0" /><geometry><box size="0.0600000023841858 0.0600000619888306 0.636500004678965" /></geometry></collision>
+    <collision name="bench_table_rear_left_leg_01"><origin xyz="0.123414978384972 1.19520002603531 0.373905001208186" rpy="0 0 0" /><geometry><box size="0.0600000023841858 0.0600000619888306 0.636500004678965" /></geometry></collision>
+    <collision name="bench_table_front_right_leg_01"><origin xyz="0.663414984941483 0.0551999974995852 0.373905001208186" rpy="0 0 0" /><geometry><box size="0.0600000023841858 0.0599999986588955 0.636500004678965" /></geometry></collision>
+    <collision name="bench_table_rear_right_leg_01"><origin xyz="0.123414978384972 0.0551999974995852 0.373905001208186" rpy="0 0 0" /><geometry><box size="0.0600000023841858 0.0599999986588955 0.636500004678965" /></geometry></collision>
+    <collision name="bench_table_upper_rail_left"><origin xyz="0.393414989113808 1.19520002603531 0.722155004739761" rpy="0 0 0" /><geometry><box size="0.479999989271164 0.0600000619888306 0.0600000023841858" /></geometry></collision>
+    <collision name="bench_table_lower_rail_left"><origin xyz="0.393414989113808 1.19520002603531 0.187154993414879" rpy="0 0 0" /><geometry><box size="0.479999989271164 0.0600000619888306 0.0600000023841858" /></geometry></collision>
+    <collision name="bench_table_upper_rail_right"><origin xyz="0.393414989113808 0.0551999984309077 0.722155004739761" rpy="0 0 0" /><geometry><box size="0.479999989271164 0.0599999967962503 0.0600000023841858" /></geometry></collision>
+    <collision name="bench_table_lower_rail_right"><origin xyz="0.393414989113808 0.0551999984309077 0.187154993414879" rpy="0 0 0" /><geometry><box size="0.479999989271164 0.0599999967962503 0.0600000023841858" /></geometry></collision>
+    <collision name="bench_table_shelf_rail_left"><origin xyz="0.393414989113808 0.795200020074844 0.202154994010925" rpy="0 0 0" /><geometry><box size="0.479999989271164 0.0600000023841858 0.0300000011920929" /></geometry></collision>
+    <collision name="bench_table_shelf_rail_right"><origin xyz="0.393414989113808 0.455199986696243 0.202154994010925" rpy="0 0 0" /><geometry><box size="0.479999989271164 0.0600000023841858 0.0300000011920929" /></geometry></collision>
+    <collision name="bench_table_caster_rear_left_05"><origin xyz="0.123414982110262 0.985200017690659 0.15140500664711" rpy="0 0 0" /><geometry><box size="0.0599999949336052 0.0600000023841858 0.0115000009536743" /></geometry></collision>
+    <collision name="bench_table_caster_rear_right_05"><origin xyz="0.123414982110262 0.26519999653101 0.15140500664711" rpy="0 0 0" /><geometry><box size="0.0599999949336052 0.0599999874830246 0.0115000009536743" /></geometry></collision>
+    <collision name="bench_table_caster_front_right_05"><origin xyz="0.663414984941483 0.26519999653101 0.15140500664711" rpy="0 0 0" /><geometry><box size="0.0600000023841858 0.0599999874830246 0.0115000009536743" /></geometry></collision>
+    <collision name="bench_table_caster_front_left_05"><origin xyz="0.663414984941483 0.985200017690659 0.15140500664711" rpy="0 0 0" /><geometry><box size="0.0600000023841858 0.0600000023841858 0.0115000009536743" /></geometry></collision>
+  <collision name="bench_table_tabletop"><geometry><mesh filename="meshes/c1a9e78628ea568c49dae18c953c461d1776a95d74df291c6a5cd53e0d61b4fc.obj" scale="1 1 1" /></geometry></collision>
+    <collision name="bench_table_front_panel"><geometry><mesh filename="meshes/52391c197ab7642939460f5a727b7c5016d1c5c0d4c66ccd2500e437eff73bef.obj" scale="1 1 1" /></geometry></collision>
+    <collision name="bench_table_front_left_leg_02"><geometry><mesh filename="meshes/0da074a5a170efcad9527833a58ab63168ebbe459e471235b45d4620b23cf6af.obj" scale="1 1 1" /></geometry></collision>
+    <collision name="bench_table_rear_left_leg_02"><geometry><mesh filename="meshes/e2268514320eba203c689e362922daf5f3ebefdcebee2f13059fb64fd0e2e4a1.obj" scale="1 1 1" /></geometry></collision>
+    <collision name="bench_table_front_right_leg_02"><geometry><mesh filename="meshes/57a5cff4126e733c549acbbc80a862e9de05480707293f9706ce85d91c05e83d.obj" scale="1 1 1" /></geometry></collision>
+    <collision name="bench_table_rear_right_leg_02"><geometry><mesh filename="meshes/c328d6cc90e73709a85fb6143f12085ad1886e362b40b3bf757a5f65a0230176.obj" scale="1 1 1" /></geometry></collision>
+    <collision name="bench_table_shelf_left"><geometry><mesh filename="meshes/47e54782a961ff4d7bbbd5f2da0b355f616dcd5ad7e9638ff87a8a08f0d1332b.obj" scale="1 1 1" /></geometry></collision>
+    <collision name="bench_table_shelf_right"><geometry><mesh filename="meshes/64ee9f54b71317694b1036b23f431d3d21f6ad6ffdf1a336b3c3c6bcf7276fe8.obj" scale="1 1 1" /></geometry></collision>
+    <collision name="bench_table_side_panel_right"><geometry><mesh filename="meshes/e1558095cbda2227e51a2ed9c4d19e9f13138e00c82365c115b8736149b5e91f.obj" scale="1 1 1" /></geometry></collision>
+    <collision name="bench_table_side_panel_left"><geometry><mesh filename="meshes/0d18c7c55e969f21585d938d6aab31484f140ff9f55be14a04cd873a991d65a4.obj" scale="1 1 1" /></geometry></collision>
+    <collision name="bench_table_mount_crossbar"><geometry><mesh filename="meshes/26a084fbd1b79cc45c6f35fbd296fffb44cf13206e314841996905f46d3c0877.obj" scale="1 1 1" /></geometry></collision>
+    <collision name="bench_table_mount_right"><geometry><mesh filename="meshes/2e9cdf90a0e0ceb2b0f773fbea897fcf8340ce21aa44600e78726e15fcdf2e54.obj" scale="1 1 1" /></geometry></collision>
+    <collision name="bench_table_mount_left"><geometry><mesh filename="meshes/8a632ecfab1f4319572caf4ba25cac1b34ee251e93e744ac29ac7391b8b96571.obj" scale="1 1 1" /></geometry></collision>
+    <collision name="bench_table_caster_rear_left_01"><geometry><mesh filename="meshes/9852abebda82bec84178bd63199b784844c21e70bf39f92ccd76dbc2e5dab586.obj" scale="1 1 1" /></geometry></collision>
+    <collision name="bench_table_caster_rear_left_02"><geometry><mesh filename="meshes/753e9d8d5c02b4666758b34cb9ac1dd9647300bb4a96941bce4c4f4c42c3260f.obj" scale="1 1 1" /></geometry></collision>
+    <collision name="bench_table_caster_rear_left_03"><geometry><mesh filename="meshes/7009ea7c191fb732837cbcc5bca86176ff12fe5a42480053a845e6bc2ca561dc.obj" scale="1 1 1" /></geometry></collision>
+    <collision name="bench_table_caster_rear_left_04"><geometry><mesh filename="meshes/285677f115afde6320ced8695e7f2c53178b13c9a039265f89b5106e1827ef77.obj" scale="1 1 1" /></geometry></collision>
+    <collision name="bench_table_caster_rear_right_01"><geometry><mesh filename="meshes/2dbebc23ee7679af23e8e62cfa17a760b8ff3b63e2e9ac1dd61db15508cea598.obj" scale="1 1 1" /></geometry></collision>
+    <collision name="bench_table_caster_rear_right_02"><geometry><mesh filename="meshes/833c8809d1bff66adbf8d7cca5612216237bab164a03421ea9ced65f2ec20de0.obj" scale="1 1 1" /></geometry></collision>
+    <collision name="bench_table_caster_rear_right_03"><geometry><mesh filename="meshes/4b6b8d0eafd43dedd620c352de81d7bda8646d97d84ed4a2643b6834098ce0e3.obj" scale="1 1 1" /></geometry></collision>
+    <collision name="bench_table_caster_rear_right_04"><geometry><mesh filename="meshes/cb4b7edecf8b05544269da6e47ef44dbbd31ea1c8323c2ddbdbcb4e97db10a47.obj" scale="1 1 1" /></geometry></collision>
+    <collision name="bench_table_caster_front_right_01"><geometry><mesh filename="meshes/4c201c2037f9135499f45505862d17d433e96fe11c74bbd2b35f88a1ebd8c1a4.obj" scale="1 1 1" /></geometry></collision>
+    <collision name="bench_table_caster_front_right_02"><geometry><mesh filename="meshes/1ba34acc06e1bb5afd7ce76b0ebee22e1b7758a56abb1e4d89d8a609336766a8.obj" scale="1 1 1" /></geometry></collision>
+    <collision name="bench_table_caster_front_right_03"><geometry><mesh filename="meshes/1bd916246e5cdf198520d735ec5f21dfb3686bb3d8d93383706fa6f3a9364c96.obj" scale="1 1 1" /></geometry></collision>
+    <collision name="bench_table_caster_front_right_04"><geometry><mesh filename="meshes/eb9305a11b52d7049ed3f56d2f1d6d493630782673ab22e1fed620a2f6467c4a.obj" scale="1 1 1" /></geometry></collision>
+    <collision name="bench_table_caster_front_left_01"><geometry><mesh filename="meshes/ee58f037e321ccfcbf4b7873512f251b34bed6e61220c8f4ed43dac3e71bb387.obj" scale="1 1 1" /></geometry></collision>
+    <collision name="bench_table_caster_front_left_02"><geometry><mesh filename="meshes/f4315ae6402b71f1fa88c400c5fa27ba698120a9def792929bdea183a4008350.obj" scale="1 1 1" /></geometry></collision>
+    <collision name="bench_table_caster_front_left_03"><geometry><mesh filename="meshes/eec9193ccaf57a1e60716ca1e97e50565dc4a07b9c748bcab462085e6ed42b7b.obj" scale="1 1 1" /></geometry></collision>
+    <collision name="bench_table_caster_front_left_04"><geometry><mesh filename="meshes/03614be0c094ea39a9e9abc66d9562f0eafa20d649555a43f446a143396a3897.obj" scale="1 1 1" /></geometry></collision>
+    </link>
+  <link name="workstation_arm_left_mount" />
+  <joint name="weld_workstation_arm_left_mount" type="fixed">
+    <origin xyz="0.0637 0.719 1.267" rpy="0 1.57079633 1.57079633" />
+    <parent link="workstation_link" />
+    <child link="workstation_arm_left_mount" />
+  </joint>
+  <link name="workstation_arm_right_mount" />
+  <joint name="weld_workstation_arm_right_mount" type="fixed">
+    <origin xyz="0.0637 0.536 1.267" rpy="0 1.57079633 -1.57079633" />
+    <parent link="workstation_link" />
+    <child link="workstation_arm_right_mount" />
+  </joint>
+  <link name="workstation_camera_mount" />
+  <joint name="weld_workstation_camera_mount" type="fixed">
+    <origin xyz="0.0335 0.67 1.2974" rpy="-1.5708 0 -1.5708" />
+    <parent link="workstation_link" />
+    <child link="workstation_camera_mount" />
+  </joint>
+<material name="parked_white">
+    <color rgba="1.0 1.0 1.0 1.0" />
+  </material>
+  <link name="parked_AR5_5_08L_W4C4A6_base">
+    <visual>
+      <geometry>
+        <mesh filename="meshes/4bbc32045fe84b14e460875dfd2741288e3cc7c33257f411d8e6cb7633660a5c.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+      <material name="parked_white" />
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/a694f2f5bc78e1dfc0a7828b118d38de047895113ffca6099fcea75dcabede89.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/bde72147c83e2a82a869949b3bbffdf2b1eb7d2e4a5c06f1c904decc2dcbdc91.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/16d6e291bdac8cd39947c405be1c0b37aed7220841c56d72efca1d255841747f.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/947d22ad1ba419f26123b789379fe79f290d6d7e085d19fcae1929371986bccd.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/011ca1b89ec936026e26bcff18c3c10827fa91798522f0a92509e4f8caf5e2b9.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/c3f68173a873aea20232fd7c2875148a8ed20ad05ffdaeed8cb352761d0d7adb.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/2602011da51887dce3b605d1cfe8edb891df955756ab051d07306672499cd3eb.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/53a43cfa28eff4c010f84dcbe63cb500e2f5a288b4ed4ad242f0097aa3bfabe5.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+    </collision>
+  </link>
+  <link name="parked_AR5_5_08L_W4C4A6_link1">
+    <visual>
+      <geometry>
+        <mesh filename="meshes/fdb3ee7308f8e5e0db4013408a7203b0158da17b946ce9401f0369a507d20ffb.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <material name="parked_white" />
+    </visual>
+    <inertial>
+      <mass value="2.166" />
+      <inertia ixx="0.00332249" ixy="0.00000032" ixz="-0.00000048" iyy="0.00260904" iyz="-0.00001486" izz="0.00317691" />
+      <origin rpy="0 0 0" xyz="-0.000184 0.001568 0.172804" />
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/373c6566859463f98b2decef63db093c3ca09c63389ffc6f48e4575ab90749fb.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/3ef9f2fc8dcac49ad6e81b4d8e6459021d97ca71bf0eb64a3560ecd99540a180.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  </link>
+  <link name="parked_AR5_5_08L_W4C4A6_link2">
+    <visual>
+      <geometry>
+        <mesh filename="meshes/183d4e17efd76881812f53c255cfb98e9e40205a36a9ba5642b3b0d1eb3309cd.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <material name="parked_white" />
+    </visual>
+    <inertial>
+      <mass value="1.903" />
+      <inertia ixx="0.00779803" ixy="0.00000248" ixz="-0.00000226" iyy="0.00674819" iyz="-0.00049283" izz="0.00305507" />
+      <origin rpy="0 0 0" xyz="-0.000017 0.001795 0.106689" />
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/6897052b00a68271df044ef42e1fc830d9af8b1236aa6d9a03fc0873eac81604.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/05d4dc54ad3bdc9c5fa0721dd0b9c0e0f6275d9277588e6708c79dd711f35ae9.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/80049cc382cab391bc1667f98bc6384cb768339f861dbf54661ff0b3f4339aa0.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/3d6e3b2173f8acbfc654ca4ec18b52d0b6f6a140aaaab89455f7cf325e566ba1.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/fe63b0c1e1eda8b26a84e3a36d4687f4471b618da985769490e8614b70c4427a.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/33f4f87085d2c6717f8b3c3a5c0ac73147808db86899a5019c10e531e4ca8c13.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/ad82a75eab3f03333e77a36933de1bf65746068c5eaf39a013acb8764945a9fb.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/b57f60d555564eee052c68cc409b62233deed88fc63158d6aed0192a952e340b.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/14c3a74ef79e358fd57c67134c4abb6ad0551ee4a47927dfd5baf832089ab37c.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/d3964e78088704cbb4830130bb5fd019b21c050294d6654955ed11b5bbc0a0cc.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  </link>
+  <link name="parked_AR5_5_08L_W4C4A6_link3">
+    <visual>
+      <geometry>
+        <mesh filename="meshes/85ceba87b6e18580d6b69be2d0ce37f44314ca32ca56386e28c2026c9a838f9d.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <material name="parked_white" />
+    </visual>
+    <inertial>
+      <mass value="1.845" />
+      <inertia ixx="0.00641285" ixy="0.00000909" ixz="0.00034765" iyy="0.00591595" iyz="-0.00002314" izz="0.00276583" />
+      <origin rpy="0 0 0" xyz="0.008227 -0.001273 -0.020611" />
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/2aa33982dcda97c4172e978ae1c29cbeffd2062dcf0acd128e92faf8eece3b0f.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/214e4963ce959ab0379bd8a650b4ecfc6159e5eeacace2e352bb928a4358234a.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/a96bfe5eeaba4fa4463c44a945d13fb8fd87b6367fac92258250c4b918c0565b.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  </link>
+  <link name="parked_AR5_5_08L_W4C4A6_link4">
+    <visual>
+      <geometry>
+        <mesh filename="meshes/68e13a43dccbfb70d030c3426b8c87bd9d2aaac0ebdde0c6c92375950fe5c776.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <material name="parked_white" />
+    </visual>
+    <inertial>
+      <mass value="1.037" />
+      <inertia ixx="0.00294639" ixy="-0.00002418" ixz="-0.00012203" iyy="0.00244447" iyz="0.00022029" izz="0.00140961" />
+      <origin rpy="0 0 0" xyz="-0.009242 -0.002172 0.084042" />
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/39d778c643824fc8bf8da72afb8a22e27c9390299057a483b35ab4140532ec5d.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/7b6a8cd6ccf2c7d1ff7af4036fd9fe0ee54687653b03d3f157f0a094514be17d.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/a45ccf1f00c786584c697625438985a97e3e2fae7773a651c044153459922a4e.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/4a52d7a109c0da5097443bb143b6a1aab7c8b85cae4bf79d1629cb223864a122.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/fbeed031011c494f519ad0235fbbeb0df52c021518d2364c0244794e709acb7a.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/be4da48c769333691d511e9da35978804803ebb5e84eb865ca0bcfbd8fa78335.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/5ae6c40659b454fb8713801760f99536b565f964c51e9f218606603eaeb01614.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/df4a7f28ab2414f98a1f6b581325d432f31b366e8996e07194baeb6143980aca.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/c0dc15dd9b401b75321d6c347a8567a2832b5ee5f518b5323d12f0bb5bf80ede.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/d23689922dbfef0918bdc3d0a4d456bda7e7159d1a0163d1d04cbe06cfbe62ec.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/837c4f1298f3a36adc3dd976f4cd39a71f869e14191c29ce7365d4200126d1c2.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/e6dc2a5b7012a5b178a83e67f008b547c2069adb8a7d00d9b39adc5045f0118c.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/ab5d32340ced3807c8ba35e311a37a1ed1430f0eb20b72732b09af618be3ef80.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/6f119501327cde7e8333753c29d66c9241009f5d8f0e67940ea5094f990dd3c3.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  </link>
+  <link name="parked_AR5_5_08L_W4C4A6_link5">
+    <visual>
+      <geometry>
+        <mesh filename="meshes/0125e5bf7c7738bdbc2a62e55400aea27ce786839078ddc3d622a60cf4182b1c.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <material name="parked_white" />
+    </visual>
+    <inertial>
+      <mass value="1.279" />
+      <inertia ixx="0.00241349" ixy="-0.00003807" ixz="-0.00004536" iyy="0.00200246" iyz="0.00006623" izz="0.00158693" />
+      <origin rpy="0 0 0" xyz="-0.000756 0.000723 -0.086764" />
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/fd0aca84bb08e773d81d64898d73599065ecbd4f56db464899d4dfbb61803762.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/11fbfad6b38000d67374b7a207c275cb47dbd5b698e09077c54f0ab6872e0629.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/2b0082b216e1d2eac89900e6da4e9e94fc233e405c6964ecfa567c840751af7d.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/7e1ebf0d26c3ce46e09f730ded57e54ec7b0edaeabc145a2d64319e438614a76.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/2a30a85e86881631f0c19f1a260f17ca38dfdb01a43dfeb614d2615428e63f00.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/857151eb24c550b8f5465d884a89f0e82270acefb00b3f0229e971e04a246d80.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/3da36d3f082498a342bb88131bbc3bfc77e313dfc2e8f3281fa11fc1ccfa2d47.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/bbb1c763740d9f186a4ad4e01f5a0f839b2f25e67578b165b6c499f3fefada72.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  </link>
+  <link name="parked_AR5_5_08L_W4C4A6_link6">
+    <visual>
+      <geometry>
+        <mesh filename="meshes/e6120969880a60e984e9ac1e1ad57b09ff27c76f159393554f7eb939b1a90b98.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <material name="parked_white" />
+    </visual>
+    <inertial>
+      <mass value="0.906" />
+      <inertia ixx="0.00061429" ixy="-0.00000088" ixz="0.00000104" iyy="0.00074781" iyz="-0.00000047" izz="0.00075897" />
+      <origin rpy="0 0 0" xyz="-0.005104 0.000251 0.000056" />
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/4babe6dbe228477e6f7f3cbf2a798582d215208ff429b37c6ccf48e14cd1cb09.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  </link>
+  <link name="parked_AR5_5_08L_W4C4A6_link7">
+    <visual>
+      <geometry>
+        <mesh filename="meshes/ff61bfc769d0256477c7d04edca37ce843b7664af5aef68d776ff38a73fe3adb.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <material name="parked_white" />
+    </visual>
+    <inertial>
+      <mass value="0.33" />
+      <inertia ixx="0.00046062" ixy="0.00000269" ixz="0.00003859" iyy="0.00068652" iyz="-0.00000095" izz="0.00043943" />
+      <origin rpy="0 0 0" xyz="-0.001562 -0.000366 0.05392" />
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/791a8f11f3b3c4d30c70097bea5cd452558c81a558a85752bce2285389faa036.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/a267b214a7f8ce7fa71e08c55c70d32e9af60933083c94a65f20798fea120be5.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/1716fc6efa03ff53ce08cb2a3f342ba22e1bc5a627c3228e8b2d340eec936a81.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/9525a0b4a2a60c975dae1cdc37a65c1051a7f571f58e655af2140e67e014b154.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/db0b41b217085cc3b85edb0c48977c45b7bb19e8385b1e863a29440a9559529f.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/5426f5b68209a2e1e5abe518143d9e9a49a99e4c9b950eb6f62546d6fa3c0428.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/ebbef35b367c181845cf861a898b705c5c3d829c440fb234abc909ceea3936ee.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/7d734ea735b65eb013619a2638aa770db2b2a141a82548648f8feba0598ada5b.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/5309118fb3e8c169f8adc5c6405ea6a04124e778dd4ea909f8bb56e9dd49a6a0.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  </link>
+  <link name="parked_AR5_5_08L_W4C4A6_tcp">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0001 0.0001 0.0001" />
+      </geometry>
+      <material name="parked_white" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0001 0.0001 0.0001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.0" />
+      <inertia ixx="1e-6" ixy="0" ixz="0" iyy="1e-6" iyz="0" izz="1e-6" />
+    </inertial>
+  </link>
+  <joint name="parked_AR5_5_08L_W4C4A6_joint_1" type="fixed">
+    <parent link="parked_AR5_5_08L_W4C4A6_base" />
+    <child link="parked_AR5_5_08L_W4C4A6_link1" />
+    <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+  </joint>
+  <joint name="parked_AR5_5_08L_W4C4A6_joint_2" type="fixed">
+    <parent link="parked_AR5_5_08L_W4C4A6_link1" />
+    <child link="parked_AR5_5_08L_W4C4A6_link2" />
+    <origin rpy="0 0 0" xyz="0.0 0.0 0.1745" />
+  </joint>
+  <joint name="parked_AR5_5_08L_W4C4A6_joint_3" type="fixed">
+    <parent link="parked_AR5_5_08L_W4C4A6_link2" />
+    <child link="parked_AR5_5_08L_W4C4A6_link3" />
+    <origin rpy="0 0 0" xyz="0.0 0.0 0.332" />
+  </joint>
+  <joint name="parked_AR5_5_08L_W4C4A6_joint_4" type="fixed">
+    <parent link="parked_AR5_5_08L_W4C4A6_link3" />
+    <child link="parked_AR5_5_08L_W4C4A6_link4" />
+    <origin rpy="0 0 0" xyz="0.0105 0.0 0.0" />
+  </joint>
+  <joint name="parked_AR5_5_08L_W4C4A6_joint_5" type="fixed">
+    <parent link="parked_AR5_5_08L_W4C4A6_link4" />
+    <child link="parked_AR5_5_08L_W4C4A6_link5" />
+    <origin rpy="0 0 0" xyz="-0.0105 0.0 0.278" />
+  </joint>
+  <joint name="parked_AR5_5_08L_W4C4A6_joint_6" type="fixed">
+    <parent link="parked_AR5_5_08L_W4C4A6_link5" />
+    <child link="parked_AR5_5_08L_W4C4A6_link6" />
+    <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+  </joint>
+  <joint name="parked_AR5_5_08L_W4C4A6_joint_7" type="fixed">
+    <parent link="parked_AR5_5_08L_W4C4A6_link6" />
+    <child link="parked_AR5_5_08L_W4C4A6_link7" />
+    <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+  </joint>
+  <joint name="parked_AR5_5_08L_W4C4A6_tcp_joint" type="fixed">
+    <parent link="parked_AR5_5_08L_W4C4A6_link7" />
+    <child link="parked_AR5_5_08L_W4C4A6_tcp" />
+    <origin rpy="0 0 0" xyz="0.0 0.0 0.09" />
+  </joint>
+<link name="parked_o30_hand_base_link">
+    <inertial>
+      <origin xyz="-0.00146451938108689 0.00151888155879073 0.0427990524649812" rpy="0.0 0.0 -0.0" />
+      <mass value="0.0570701007302751" />
+      <inertia ixx="6.41476396285827e-05" ixy="4.13588892205773e-07" ixz="2.93582919010314e-06" iyy="3.34589534848391e-05" iyz="2.49418020553825e-06" izz="3.60802311069806e-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0 -0.0 0.0" rpy="0.0 0.0 -0.0" />
+      <geometry>
+        <mesh filename="meshes/a3e510145222b290c8f5822e4acc542f1bfe1cadf284da7ddd67d28cd9bb6828.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <material name="">
+        <color rgba="0.0 0.6 0.0 1.0" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/d8665c172c332fe847a7444ee8091ea589efa5fef536d0cb2c3096427c55f751.obj" /></geometry></collision><collision><geometry><mesh filename="meshes/2ee3c7789818a8d1d08a3ad27b39891aa67088b03840edd8f18ed2e1d5b0cbff.obj" /></geometry></collision><collision><geometry><mesh filename="meshes/3681b9cba528d105a1d1b70531d48ec00460060caf5bd1a68fe2010a8b7ec1aa.obj" /></geometry></collision><collision><geometry><mesh filename="meshes/fe2b775ece23216f80c4c46f27e2813b60f7e2501358cd23ac2b084ffb1d015d.obj" /></geometry></collision><collision><geometry><mesh filename="meshes/92043f830a04a55b64063c4875dc6a672db6cdf6ad3cf9e34ba16a14c60e8e95.obj" /></geometry></collision></link>
+  <link name="parked_o30_thumb_metacarpals_base1">
+    <inertial>
+      <origin xyz="-0.0105118326494666 -0.000531037250757874 0.000201233410709316" rpy="0.0 0.0 -0.0" />
+      <mass value="0.00628309017011841" />
+      <inertia ixx="4.40315685893602e-07" ixy="-1.47599709046314e-08" ixz="-8.54509113883151e-09" iyy="2.23456411184308e-07" iyz="2.25125857386092e-09" izz="5.23701836165457e-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0 -0.0 0.0" rpy="0.0 0.0 -0.0" />
+      <geometry>
+        <mesh filename="meshes/1252bb6fe45e3a2bc1ea2c31b4c48137a85326b3989bb82a16a91b6ecd13a38b.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <material name="">
+        <color rgba="0.584313725490196 1.0 0.270588235294118 1.0" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/71ec831226391884f01e37292882714ae46541f2dceca166566ef502a39533e8.obj" /></geometry></collision></link>
+  <joint name="parked_o30_thumb_cmc_roll" type="fixed">
+    <origin xyz="0.018722 -0.016674 0.024272" rpy="0.0 -0.0 -0.0" />
+    <parent link="parked_o30_hand_base_link" />
+    <child link="parked_o30_thumb_metacarpals_base1" />
+    </joint>
+  <link name="parked_o30_thumb_metacarpals_base2">
+    <inertial>
+      <origin xyz="3.50793983951991e-05 -0.0307325068539125 0.000377698493481092" rpy="0.0 0.0 -0.0" />
+      <mass value="0.0124355946309777" />
+      <inertia ixx="1.85557953127413e-06" ixy="-1.34202004276246e-08" ixz="3.40784805164981e-10" iyy="7.3232007789305e-07" iyz="-1.04440143780077e-07" izz="1.79341397866876e-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0 -0.0 0.0" rpy="0.0 0.0 -0.0" />
+      <geometry>
+        <mesh filename="meshes/a0a15b70b46eaf1c9bc492ed67627f88b89ed0f09cc9b294bdf6b409ea7958ea.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <material name="">
+        <color rgba="0.6 0.4 0.2 1.0" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/27f8464f217e8dce926531cc1a200c18dbfd945fbf9150c6bc6fb42d0b323e28.obj" /></geometry></collision></link>
+  <joint name="parked_o30_thumb_cmc_yaw" type="fixed">
+    <origin xyz="-0.00475 -0.016238 -0.00059587" rpy="-0.0 0.0 0.0" />
+    <parent link="parked_o30_thumb_metacarpals_base1" />
+    <child link="parked_o30_thumb_metacarpals_base2" />
+    </joint>
+  <link name="parked_o30_thumb_proximal">
+    <inertial>
+      <origin xyz="0.000105705672182835 -0.0206142627358541 -0.00506839782178824" rpy="0.0 0.0 -0.0" />
+      <mass value="0.00973720424636687" />
+      <inertia ixx="1.01074814614493e-06" ixy="2.50764613880781e-09" ixz="-1.74226307591624e-10" iyy="5.24186920744717e-07" iyz="1.68407924898363e-08" izz="1.02072874531995e-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0 -0.0 0.0" rpy="0.0 0.0 -0.0" />
+      <geometry>
+        <mesh filename="meshes/3dd8a1f9ed184b914d19784883932e238e487c2b60bccaae4bef850d779c3891.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <material name="">
+        <color rgba="0.6 0.4 0.2 1.0" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/63b702c24be06d2883da0d7149762c9136702c167b3f244d5465487065b5cb15.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision><collision><geometry><mesh filename="meshes/43ce7909b6d73a53d3ac3327b2f2a21607e61dde0f8bd6dfe84b855b63136392.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision></link>
+  <joint name="parked_o30_thumb_mcp" type="fixed">
+    <origin xyz="-5.4077e-05 -0.052039 0.0059395" rpy="0.0 -0.0 -0.0" />
+    <parent link="parked_o30_thumb_metacarpals_base2" />
+    <child link="parked_o30_thumb_proximal" />
+    </joint>
+  <link name="parked_o30_thumb_distal">
+    <inertial>
+      <origin xyz="-4.60564973558085e-05 -0.0112290094697628 -0.00403269076475772" rpy="0.0 0.0 -0.0" />
+      <mass value="0.0033703198194942" />
+      <inertia ixx="1.76894970099447e-07" ixy="-1.29532349747695e-10" ixz="5.66062141751448e-11" iyy="1.15948905078769e-07" iyz="-1.03138565159848e-08" izz="1.66156539801434e-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0 -0.0 0.0" rpy="0.0 0.0 -0.0" />
+      <geometry>
+        <mesh filename="meshes/42135044b720f20d694f3e7093c7c105f848898c3c00ce74ba97795fbb69944e.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <material name="">
+        <color rgba="0.690196078431373 0.690196078431373 0.690196078431373 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 -0.0 0.0" rpy="0.0 0.0 -0.0" />
+      <geometry>
+        <mesh filename="meshes/8884af5294e525aafdc4cc783e5fb9ef2dc3f68ca0126b38ac84e48ee29c5f65.obj" scale="1 1 1" />
+      </geometry>
+    </collision>
+  <collision><geometry><mesh filename="meshes/1649781bec3866ea315bcab97da9ad93cfea3ea1e1417aeda6920c2b52df99b1.obj" /></geometry></collision></link>
+  <joint name="parked_o30_thumb_ip" type="fixed">
+    <origin xyz="4.8488e-05 -0.040032 -0.0005" rpy="0.0 -0.0 -0.0" />
+    <parent link="parked_o30_thumb_proximal" />
+    <child link="parked_o30_thumb_distal" />
+    </joint>
+  <link name="parked_o30_index_metacarpals">
+    <inertial>
+      <origin xyz="-0.0106040258094052 5.13953894481882e-05 -0.00136151819442749" rpy="0.0 0.0 -0.0" />
+      <mass value="0.00661261244742178" />
+      <inertia ixx="4.53652866123246e-07" ixy="1.66679020586885e-08" ixz="-1.26712149811549e-08" iyy="5.30500427518365e-07" iyz="4.56960905410225e-10" izz="2.56538210441828e-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0 -0.0 0.0" rpy="0.0 0.0 -0.0" />
+      <geometry>
+        <mesh filename="meshes/91a34cf5391c14c570eab72eee027df32eee72e37511931d7e739447fa257e42.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <material name="">
+        <color rgba="0.286274509803922 1.0 0.196078431372549 1.0" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/bff57389c62b5a4c71ee05af82fa9abc9b609d2b59be98ba2ef8c624d0777ccc.obj" /></geometry></collision></link>
+  <joint name="parked_o30_index_mcp_roll" type="fixed">
+    <origin xyz="0.018722 -0.029679 0.075158" rpy="0.0 0.0 -0.0" />
+    <parent link="parked_o30_hand_base_link" />
+    <child link="parked_o30_index_metacarpals" />
+    </joint>
+  <link name="parked_o30_index_proximal">
+    <inertial>
+      <origin xyz="-0.0043709621275504 -2.16385333159826e-05 0.0216063163265681" rpy="0.0 0.0 -0.0" />
+      <mass value="0.00727256326100808" />
+      <inertia ixx="6.59424988535241e-07" ixy="1.15369816881374e-10" ixz="-2.43455022025729e-08" iyy="7.06690330759988e-07" iyz="-1.75709839767273e-10" izz="3.18019337389962e-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0 -0.0 0.0" rpy="0.0 0.0 -0.0" />
+      <geometry>
+        <mesh filename="meshes/431d2fe1d5c4325bb41f013c11cf795a4412a46d6d0f1ea0a91a9c237d20f774.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <material name="">
+        <color rgba="0.690196078431373 0.690196078431373 0.690196078431373 1.0" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/6beb0dd42a50e2cc9768b39eefe4be466bd0613041ca236713362e9c0edaf52b.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision><collision><geometry><mesh filename="meshes/6304574fa176357b2d9030ccd48628bd927b1c46c9f2118902c98571001248d6.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision><collision><geometry><mesh filename="meshes/33ae59d32ceddda63ec7df727ddd85db89e9900d4adce3dd97b67ef5e4b20fa9.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision><collision><geometry><mesh filename="meshes/acb3d510cfdf2f213948e56c963b6bf988cdec5ff8e6d2b98b8ce648bb6604db.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision><collision><geometry><mesh filename="meshes/9d4295ca6976c40f210f9503715e86bdebfa29c47f0a04ac373168b3ba44552a.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision><collision><geometry><mesh filename="meshes/3ab193560fe698beb24b0f54b4aefe87dba70ae03b2c30c0d2975435ff1eac14.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision></link>
+  <joint name="parked_o30_index_mcp_pitch" type="fixed">
+    <origin xyz="-0.00475 -0.00059587 0.016238" rpy="0.0 0.0 -0.0" />
+    <parent link="parked_o30_index_metacarpals" />
+    <child link="parked_o30_index_proximal" />
+    </joint>
+  <link name="parked_o30_index_middle">
+    <inertial>
+      <origin xyz="-0.00412829489374895 -4.33935129848899e-05 0.0217078554898162" rpy="0.0 0.0 -0.0" />
+      <mass value="0.00678023137976301" />
+      <inertia ixx="6.77930682969668e-07" ixy="1.0022443161073e-10" ixz="-7.34914379088131e-09" iyy="7.24200285246171e-07" iyz="6.8455968172179e-11" izz="2.95854297824364e-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0 -0.0 0.0" rpy="0.0 0.0 -0.0" />
+      <geometry>
+        <mesh filename="meshes/531fa60b10b4348611bb74fa613ca0b52b51d9f4c8ce30a257f318c0b508030e.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <material name="">
+        <color rgba="0.690196078431373 0.690196078431373 0.690196078431373 1.0" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/72ed7f11e658c2381aa5ae190ea005ccde115b4bcb5fcab88372c5f922e821bd.obj" /></geometry><origin xyz="-0.000293141910945335 0 0" /></collision></link>
+  <joint name="parked_o30_index_pip" type="fixed">
+    <origin xyz="0.0 -0.0 0.039681" rpy="0.0 0.0 -0.0" />
+    <parent link="parked_o30_index_proximal" />
+    <child link="parked_o30_index_middle" />
+    </joint>
+  <link name="parked_o30_index_distal">
+    <inertial>
+      <origin xyz="-0.00405260592933677 -2.92010642392003e-05 0.0113571507781909" rpy="0.0 0.0 -0.0" />
+      <mass value="0.0033098791304967" />
+      <inertia ixx="1.64002168413707e-07" ixy="-3.45038659319342e-12" ixz="-9.24432368435003e-09" iyy="1.74779055176355e-07" iyz="3.79661625368079e-12" izz="1.1460476210935e-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0 -0.0 0.0" rpy="0.0 0.0 -0.0" />
+      <geometry>
+        <mesh filename="meshes/ea2a65c9fe21fe8bf02cc0c0c097e625c2c33036af4545846ef04764147b95c9.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <material name="">
+        <color rgba="0.6 0.4 0.2 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 -0.0 0.0" rpy="0.0 0.0 -0.0" />
+      <geometry>
+        <mesh filename="meshes/38b5241eb5429cfb4bb8e4e6420cd7437dcd08939c8012842a293e8e10138a49.obj" scale="1 1 1" />
+      </geometry>
+    </collision>
+  <collision><geometry><mesh filename="meshes/c111ea313f22d3f842ab19030d36899ad0351306106b5b0afeccab400111df53.obj" /></geometry></collision></link>
+  <joint name="parked_o30_index_dip" type="fixed">
+    <origin xyz="0.0 -0.0 0.040244" rpy="0.0 0.0 -0.0" />
+    <parent link="parked_o30_index_middle" />
+    <child link="parked_o30_index_distal" />
+    </joint>
+  <link name="parked_o30_middle_metacarpals">
+    <inertial>
+      <origin xyz="-0.0106040258093801 5.13953895135309e-05 -0.00136151819462214" rpy="0.0 0.0 -0.0" />
+      <mass value="0.00661261244742176" />
+      <inertia ixx="4.53652866122421e-07" ixy="1.6667902059155e-08" ixz="-1.26712149847738e-08" iyy="5.30500427517202e-07" iyz="4.5696090563867e-10" izz="2.56538210441734e-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0 -0.0 0.0" rpy="0.0 0.0 -0.0" />
+      <geometry>
+        <mesh filename="meshes/62658b6c3cd42c6c90c79f076a4c438de2d707664534b697cc88f7af0da82260.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <material name="">
+        <color rgba="0.4 0.2 0.8 1.0" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/bff57389c62b5a4c71ee05af82fa9abc9b609d2b59be98ba2ef8c624d0777ccc.obj" /></geometry></collision></link>
+  <joint name="parked_o30_middle_mcp_roll" type="fixed">
+    <origin xyz="0.018722 -0.0086937 0.081586" rpy="0.0 0.0 -0.0" />
+    <parent link="parked_o30_hand_base_link" />
+    <child link="parked_o30_middle_metacarpals" />
+    </joint>
+  <link name="parked_o30_middle_proximal">
+    <inertial>
+      <origin xyz="-0.00437096211453991 -2.16385377681651e-05 0.021606316263903" rpy="0.0 0.0 -0.0" />
+      <mass value="0.00727256322379252" />
+      <inertia ixx="6.59424984533755e-07" ixy="1.15369786907248e-10" ixz="-2.43455017911397e-08" iyy="7.06690325324724e-07" iyz="-1.75709424177874e-10" izz="3.18019338775399e-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0 -0.0 0.0" rpy="0.0 0.0 -0.0" />
+      <geometry>
+        <mesh filename="meshes/263228548981ce824f0a4d4c10e67933a22b0a1b2347fd445af0561d4c2dd45f.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <material name="">
+        <color rgba="0.690196078431373 0.690196078431373 0.690196078431373 1.0" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/6beb0dd42a50e2cc9768b39eefe4be466bd0613041ca236713362e9c0edaf52b.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision><collision><geometry><mesh filename="meshes/6304574fa176357b2d9030ccd48628bd927b1c46c9f2118902c98571001248d6.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision><collision><geometry><mesh filename="meshes/33ae59d32ceddda63ec7df727ddd85db89e9900d4adce3dd97b67ef5e4b20fa9.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision><collision><geometry><mesh filename="meshes/acb3d510cfdf2f213948e56c963b6bf988cdec5ff8e6d2b98b8ce648bb6604db.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision><collision><geometry><mesh filename="meshes/9d4295ca6976c40f210f9503715e86bdebfa29c47f0a04ac373168b3ba44552a.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision><collision><geometry><mesh filename="meshes/3ab193560fe698beb24b0f54b4aefe87dba70ae03b2c30c0d2975435ff1eac14.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision></link>
+  <joint name="parked_o30_middle_mcp_pitch" type="fixed">
+    <origin xyz="-0.00475 -0.00059587 0.016238" rpy="0.0 0.0 -0.0" />
+    <parent link="parked_o30_middle_metacarpals" />
+    <child link="parked_o30_middle_proximal" />
+    </joint>
+  <link name="parked_o30_middle_middle">
+    <inertial>
+      <origin xyz="-0.00416491190892752 -4.53802720945468e-05 0.0183968023027694" rpy="0.0 0.0 -0.0" />
+      <mass value="0.00558395826725584" />
+      <inertia ixx="6.23566979572116e-07" ixy="1.48661311147268e-12" ixz="9.71608105955063e-09" iyy="6.62874748143871e-07" iyz="-1.95417713888735e-11" izz="2.52254263414512e-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0 -0.0 0.0" rpy="0.0 0.0 -0.0" />
+      <geometry>
+        <mesh filename="meshes/c414f9fac1d11f1637b3cf3073f46360c8f61ec8a4dc8449ae1ff20476ec45a5.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <material name="">
+        <color rgba="0.690196078431373 0.690196078431373 0.690196078431373 1.0" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/72ed7f11e658c2381aa5ae190ea005ccde115b4bcb5fcab88372c5f922e821bd.obj" /></geometry><origin xyz="-0.000293141910945335 0 0" /></collision></link>
+  <joint name="parked_o30_middle_pip" type="fixed">
+    <origin xyz="0.0 -0.0 0.039681" rpy="0.0 0.0 -0.0" />
+    <parent link="parked_o30_middle_proximal" />
+    <child link="parked_o30_middle_middle" />
+    </joint>
+  <link name="parked_o30_middle_distal">
+    <inertial>
+      <origin xyz="-0.0040526080066767 -2.92015397774141e-05 0.0113571741521581" rpy="0.0 0.0 -0.0" />
+      <mass value="0.00330988759550385" />
+      <inertia ixx="1.64003148791956e-07" ixy="-3.39806839680505e-12" ixz="-9.24426389673421e-09" iyy="1.74779889123667e-07" iyz="3.85472238306036e-12" izz="1.1460470796913e-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0 -0.0 0.0" rpy="0.0 0.0 -0.0" />
+      <geometry>
+        <mesh filename="meshes/622c9ede83a5f7987de063cf9c07296d1bbfa23c66d2789f685aa83c129e2514.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <material name="">
+        <color rgba="0.6 0.4 0.2 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 -0.0 0.0" rpy="0.0 0.0 -0.0" />
+      <geometry>
+        <mesh filename="meshes/38b5241eb5429cfb4bb8e4e6420cd7437dcd08939c8012842a293e8e10138a49.obj" scale="1 1 1" />
+      </geometry>
+    </collision>
+  <collision><geometry><mesh filename="meshes/c111ea313f22d3f842ab19030d36899ad0351306106b5b0afeccab400111df53.obj" /></geometry></collision></link>
+  <joint name="parked_o30_middle_dip" type="fixed">
+    <origin xyz="0.0 -0.0 0.040244" rpy="0.0 0.0 -0.0" />
+    <parent link="parked_o30_middle_middle" />
+    <child link="parked_o30_middle_distal" />
+    </joint>
+  <link name="parked_o30_ring_metacarpals">
+    <inertial>
+      <origin xyz="-0.0106040258039409 5.13953875669396e-05 -0.00136151819474453" rpy="0.0 0.0 -0.0" />
+      <mass value="0.00661261244414956" />
+      <inertia ixx="4.53652866086209e-07" ixy="1.66679020186835e-08" ixz="-1.26712150849033e-08" iyy="5.30500427139748e-07" iyz="4.56960893200256e-10" izz="2.56538210088551e-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0 -0.0 0.0" rpy="0.0 0.0 -0.0" />
+      <geometry>
+        <mesh filename="meshes/094f2df7a9b48e331bbe161cc7baa8b55b6037720464d3fba532fa57c8a4226a.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <material name="">
+        <color rgba="0.286274509803922 1.0 0.196078431372549 1.0" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/bff57389c62b5a4c71ee05af82fa9abc9b609d2b59be98ba2ef8c624d0777ccc.obj" /></geometry></collision></link>
+  <joint name="parked_o30_ring_mcp_roll" type="fixed">
+    <origin xyz="0.018722 0.012188 0.079218" rpy="0.0 0.0 -0.0" />
+    <parent link="parked_o30_hand_base_link" />
+    <child link="parked_o30_ring_metacarpals" />
+    </joint>
+  <link name="parked_o30_ring_proximal">
+    <inertial>
+      <origin xyz="-0.00437096212848108 -2.16385332126728e-05 0.0216063163327438" rpy="0.0 0.0 -0.0" />
+      <mass value="0.00727256326396366" />
+      <inertia ixx="6.5942498771819e-07" ixy="1.15369820837761e-10" ixz="-2.43455022245408e-08" iyy="7.06690331454756e-07" iyz="-1.75709860575411e-10" izz="3.18019335895501e-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0 -0.0 0.0" rpy="0.0 0.0 -0.0" />
+      <geometry>
+        <mesh filename="meshes/96dc048e5dffaace683414d0bb14665d146f37297efffd95db3ae393c5092084.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <material name="">
+        <color rgba="0.690196078431373 0.690196078431373 0.690196078431373 1.0" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/6beb0dd42a50e2cc9768b39eefe4be466bd0613041ca236713362e9c0edaf52b.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision><collision><geometry><mesh filename="meshes/6304574fa176357b2d9030ccd48628bd927b1c46c9f2118902c98571001248d6.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision><collision><geometry><mesh filename="meshes/33ae59d32ceddda63ec7df727ddd85db89e9900d4adce3dd97b67ef5e4b20fa9.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision><collision><geometry><mesh filename="meshes/acb3d510cfdf2f213948e56c963b6bf988cdec5ff8e6d2b98b8ce648bb6604db.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision><collision><geometry><mesh filename="meshes/9d4295ca6976c40f210f9503715e86bdebfa29c47f0a04ac373168b3ba44552a.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision><collision><geometry><mesh filename="meshes/3ab193560fe698beb24b0f54b4aefe87dba70ae03b2c30c0d2975435ff1eac14.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision></link>
+  <joint name="parked_o30_ring_mcp_pitch" type="fixed">
+    <origin xyz="-0.00475 -0.00059587 0.016238" rpy="0.0 0.0 -0.0" />
+    <parent link="parked_o30_ring_metacarpals" />
+    <child link="parked_o30_ring_proximal" />
+    </joint>
+  <link name="parked_o30_ring_middle">
+    <inertial>
+      <origin xyz="-0.00416491192838481 -4.53802663086568e-05 0.0183968024169422" rpy="0.0 0.0 -0.0" />
+      <mass value="0.00558395830757745" />
+      <inertia ixx="6.23566985916703e-07" ixy="1.48664397100439e-12" ixz="9.71608067536211e-09" iyy="6.62874753776221e-07" iyz="-1.95421758625405e-11" izz="2.52254264189611e-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0 -0.0 0.0" rpy="0.0 0.0 -0.0" />
+      <geometry>
+        <mesh filename="meshes/21c4e14ba964d7387f447e3fa13033bfbf6816bb2a650650839bd0839054f127.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <material name="">
+        <color rgba="0.690196078431373 0.690196078431373 0.690196078431373 1.0" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/72ed7f11e658c2381aa5ae190ea005ccde115b4bcb5fcab88372c5f922e821bd.obj" /></geometry><origin xyz="-0.000293141910945335 0 0" /></collision></link>
+  <joint name="parked_o30_ring_pip" type="fixed">
+    <origin xyz="0.0 -0.0 0.039681" rpy="0.0 0.0 -0.0" />
+    <parent link="parked_o30_ring_proximal" />
+    <child link="parked_o30_ring_middle" />
+    </joint>
+  <link name="parked_o30_ring_distal">
+    <inertial>
+      <origin xyz="-0.00405260742568393 -2.91984265882485e-05 0.0113571618103905" rpy="0.0 0.0 -0.0" />
+      <mass value="0.00330988375961977" />
+      <inertia ixx="1.64002482967217e-07" ixy="-3.51093191735502e-12" ixz="-9.24429621268036e-09" iyy="1.74779331899762e-07" iyz="3.79763524146384e-12" izz="1.14604618112137e-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0 -0.0 0.0" rpy="0.0 0.0 -0.0" />
+      <geometry>
+        <mesh filename="meshes/d48533fb7d6c794a9cabb069cbe6519103134f384180708e3c9daf6e9f25c9e4.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <material name="">
+        <color rgba="0.6 0.4 0.2 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 -0.0 0.0" rpy="0.0 0.0 -0.0" />
+      <geometry>
+        <mesh filename="meshes/38b5241eb5429cfb4bb8e4e6420cd7437dcd08939c8012842a293e8e10138a49.obj" scale="1 1 1" />
+      </geometry>
+    </collision>
+  <collision><geometry><mesh filename="meshes/c111ea313f22d3f842ab19030d36899ad0351306106b5b0afeccab400111df53.obj" /></geometry></collision></link>
+  <joint name="parked_o30_ring_dip" type="fixed">
+    <origin xyz="0.0 -0.0 0.040244" rpy="0.0 0.0 -0.0" />
+    <parent link="parked_o30_ring_middle" />
+    <child link="parked_o30_ring_distal" />
+    </joint>
+  <link name="parked_o30_pinky_metacarpals">
+    <inertial>
+      <origin xyz="-0.0106040258039376 5.13953875944106e-05 -0.00136151819476814" rpy="0.0 0.0 -0.0" />
+      <mass value="0.00661261244414956" />
+      <inertia ixx="4.53652866086213e-07" ixy="1.66679020188784e-08" ixz="-1.26712150853475e-08" iyy="5.30500427140437e-07" iyz="4.56960893204398e-10" izz="2.56538210089087e-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0 -0.0 0.0" rpy="0.0 0.0 -0.0" />
+      <geometry>
+        <mesh filename="meshes/ab30923a3595e31d243f32d510738aedc2646c64a2ba59bc8bf6985e4b1c4b17.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <material name="">
+        <color rgba="0.4 0.2 0.8 1.0" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/bff57389c62b5a4c71ee05af82fa9abc9b609d2b59be98ba2ef8c624d0777ccc.obj" /></geometry></collision></link>
+  <joint name="parked_o30_pinky_mcp_roll" type="fixed">
+    <origin xyz="0.018722 0.030927 0.067761" rpy="0.0 0.0 -0.0" />
+    <parent link="parked_o30_hand_base_link" />
+    <child link="parked_o30_pinky_metacarpals" />
+    </joint>
+  <link name="parked_o30_pinky_proximal">
+    <inertial>
+      <origin xyz="-0.00437096211497169 -2.16385374772129e-05 0.0216063162659534" rpy="0.0 0.0 -0.0" />
+      <mass value="0.00727256322451616" />
+      <inertia ixx="6.59424984467403e-07" ixy="1.15369789522493e-10" ixz="-2.43455018407703e-08" iyy="7.06690325599736e-07" iyz="-1.75709453609034e-10" izz="3.1801933843565e-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0 -0.0 0.0" rpy="0.0 0.0 -0.0" />
+      <geometry>
+        <mesh filename="meshes/c0e559dc955cbb41c6050462ef24bfa6daba0558433f40881917daeab6ba0fcf.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <material name="">
+        <color rgba="0.690196078431373 0.690196078431373 0.690196078431373 1.0" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/6beb0dd42a50e2cc9768b39eefe4be466bd0613041ca236713362e9c0edaf52b.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision><collision><geometry><mesh filename="meshes/6304574fa176357b2d9030ccd48628bd927b1c46c9f2118902c98571001248d6.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision><collision><geometry><mesh filename="meshes/33ae59d32ceddda63ec7df727ddd85db89e9900d4adce3dd97b67ef5e4b20fa9.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision><collision><geometry><mesh filename="meshes/acb3d510cfdf2f213948e56c963b6bf988cdec5ff8e6d2b98b8ce648bb6604db.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision><collision><geometry><mesh filename="meshes/9d4295ca6976c40f210f9503715e86bdebfa29c47f0a04ac373168b3ba44552a.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision><collision><geometry><mesh filename="meshes/3ab193560fe698beb24b0f54b4aefe87dba70ae03b2c30c0d2975435ff1eac14.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision></link>
+  <joint name="parked_o30_pinky_mcp_pitch" type="fixed">
+    <origin xyz="-0.00475 -0.00059587 0.016238" rpy="0.0 0.0 -0.0" />
+    <parent link="parked_o30_pinky_metacarpals" />
+    <child link="parked_o30_pinky_proximal" />
+    </joint>
+  <link name="parked_o30_pinky_middle">
+    <inertial>
+      <origin xyz="-0.00412829488912096 -4.33935004629793e-05 0.0217078554135159" rpy="0.0 0.0 -0.0" />
+      <mass value="0.00678023141445045" />
+      <inertia ixx="6.77930689052883e-07" ixy="1.00224317995394e-10" ixz="-7.34914443754626e-09" iyy="7.24200290521759e-07" iyz="6.84568635307055e-11" izz="2.9585429874662e-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0 -0.0 0.0" rpy="0.0 0.0 -0.0" />
+      <geometry>
+        <mesh filename="meshes/06fc5704b8ae457bc63115a267aec470a241c74d28c7ea5a7590a6b1d37f3dbb.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <material name="">
+        <color rgba="0.6 0.4 0.2 1.0" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/72ed7f11e658c2381aa5ae190ea005ccde115b4bcb5fcab88372c5f922e821bd.obj" /></geometry><origin xyz="-0.000293141910945335 0 0" /></collision></link>
+  <joint name="parked_o30_pinky_pip" type="fixed">
+    <origin xyz="0.0 -0.0 0.039681" rpy="0.0 0.0 -0.0" />
+    <parent link="parked_o30_pinky_proximal" />
+    <child link="parked_o30_pinky_middle" />
+    </joint>
+  <link name="parked_o30_pinky_distal">
+    <inertial>
+      <origin xyz="-0.00405259886775996 -2.91983586506936e-05 0.0113571520424041" rpy="0.0 0.0 -0.0" />
+      <mass value="0.00330987874289192" />
+      <inertia ixx="1.64002282686245e-07" ixy="-3.40616709379705e-12" ixz="-9.24408880780151e-09" iyy="1.74779075536322e-07" iyz="3.76063308216828e-12" izz="1.14604555086707e-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0 -0.0 0.0" rpy="0.0 0.0 -0.0" />
+      <geometry>
+        <mesh filename="meshes/f6e4f0ea0b86869083102dcb5e66eb322f1f3595297f98086c3fd3d85931f202.stl" scale="1.0 -1.0 1.0" />
+      </geometry>
+      <material name="">
+        <color rgba="0.690196078431373 0.690196078431373 0.690196078431373 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 -0.0 0.0" rpy="0.0 0.0 -0.0" />
+      <geometry>
+        <mesh filename="meshes/38b5241eb5429cfb4bb8e4e6420cd7437dcd08939c8012842a293e8e10138a49.obj" scale="1 1 1" />
+      </geometry>
+    </collision>
+  <collision><geometry><mesh filename="meshes/c111ea313f22d3f842ab19030d36899ad0351306106b5b0afeccab400111df53.obj" /></geometry></collision></link>
+  <joint name="parked_o30_pinky_dip" type="fixed">
+    <origin xyz="0.0 -0.0 0.040244" rpy="0.0 0.0 -0.0" />
+    <parent link="parked_o30_pinky_middle" />
+    <child link="parked_o30_pinky_distal" />
+    </joint>
+<joint name="parked_o30_wrist_mount" type="fixed"><parent link="parked_AR5_5_08L_W4C4A6_tcp" /><child link="parked_o30_hand_base_link" /><origin xyz="0.0 0.0 0.035" rpy="0.0 0.0 0.0" /></joint><joint name="parked_base_mount" type="fixed"><parent link="workstation_link" /><child link="parked_AR5_5_08L_W4C4A6_base" /><origin xyz="0.0637 0.719 1.267" rpy="-1.5707963267948963 1.5707963267948966 0.0" /></joint></robot>

@@ -1,0 +1,39 @@
+{
+  "joint_names": [
+    "AR5_5_08R_W4C4A6_joint_1",
+    "AR5_5_08R_W4C4A6_joint_2",
+    "AR5_5_08R_W4C4A6_joint_3",
+    "AR5_5_08R_W4C4A6_joint_4",
+    "AR5_5_08R_W4C4A6_joint_5",
+    "AR5_5_08R_W4C4A6_joint_6",
+    "AR5_5_08R_W4C4A6_joint_7",
+    "o30_index_mcp_roll",
+    "o30_index_mcp_pitch",
+    "o30_index_pip",
+    "o30_index_dip",
+    "o30_middle_mcp_roll",
+    "o30_middle_mcp_pitch",
+    "o30_middle_pip",
+    "o30_middle_dip",
+    "o30_pinky_mcp_roll",
+    "o30_pinky_mcp_pitch",
+    "o30_pinky_pip",
+    "o30_pinky_dip",
+    "o30_ring_mcp_roll",
+    "o30_ring_mcp_pitch",
+    "o30_ring_pip",
+    "o30_ring_dip",
+    "o30_thumb_cmc_roll",
+    "o30_thumb_cmc_yaw",
+    "o30_thumb_mcp",
+    "o30_thumb_ip"
+  ],
+  "robot": "/home/ubuntu/eval_isolated/stage1_part1_71950_initnoise_0p01_20261208/release/assets/ar5_o30_wrist_contact_patch_06mm/ar5_o30_right.urdf",
+  "table": "/home/ubuntu/eval_isolated/stage1_part1_71950_initnoise_0p01_20261208/release/assets/pad99r4/bench_parked_left.urdf",
+  "assets": {
+    "claw_hammer": "/home/ubuntu/eval_isolated/simtoolreal_ar5_o30_stress_test_1p5cm_20261207/release/assets/urdf/dextoolbench/hammer/claw_hammer/claw_hammer_decomposed.urdf",
+    "sharpie_marker": "/home/ubuntu/eval_isolated/simtoolreal_ar5_o30_stress_test_1p5cm_20261207/release/assets/urdf/dextoolbench/marker/sharpie_marker/sharpie_marker_decomposed.urdf"
+  },
+  "control_hz": 60,
+  "parked_left_actor": "fixed links inside table URDF, zero DOF; no action input"
+}

@@ -1,0 +1,29 @@
+# Local simulation output and caches
+/runs/
+/training_runs/
+/evaluation_runs/
+/outputs/
+/tmp/
+/wandb/
+/.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.log
+
+# Local settings and credentials
+.env
+.env.*
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Download policy weights from GitHub Releases.
+*.pth
+*.pt
+*.ckpt
+/checkpoints/*.pth
+!/checkpoints/SHA256SUMS
+!/checkpoints/checkpoint.json
+!/checkpoints/release_equivalence.json

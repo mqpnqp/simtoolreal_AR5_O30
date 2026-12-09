@@ -1,0 +1,379 @@
+{
+  "side": "right",
+  "joint_names": [
+    "AR5_5_08R_W4C4A6_joint_1",
+    "AR5_5_08R_W4C4A6_joint_2",
+    "AR5_5_08R_W4C4A6_joint_3",
+    "AR5_5_08R_W4C4A6_joint_4",
+    "AR5_5_08R_W4C4A6_joint_5",
+    "AR5_5_08R_W4C4A6_joint_6",
+    "AR5_5_08R_W4C4A6_joint_7",
+    "o30_thumb_cmc_roll",
+    "o30_thumb_cmc_yaw",
+    "o30_thumb_mcp",
+    "o30_thumb_ip",
+    "o30_index_mcp_roll",
+    "o30_index_mcp_pitch",
+    "o30_index_pip",
+    "o30_index_dip",
+    "o30_middle_mcp_roll",
+    "o30_middle_mcp_pitch",
+    "o30_middle_pip",
+    "o30_middle_dip",
+    "o30_ring_mcp_roll",
+    "o30_ring_mcp_pitch",
+    "o30_ring_pip",
+    "o30_ring_dip",
+    "o30_pinky_mcp_roll",
+    "o30_pinky_mcp_pitch",
+    "o30_pinky_pip",
+    "o30_pinky_dip"
+  ],
+  "palm_link": "o30_hand_base_link",
+  "fingertip_links": [
+    "o30_thumb_distal",
+    "o30_index_distal",
+    "o30_middle_distal",
+    "o30_ring_distal",
+    "o30_pinky_distal"
+  ],
+  "mount_xyz_m": [
+    0.0,
+    0.0,
+    0.035
+  ],
+  "mount_rpy_rad": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "mount_status": "temporary_simulation_assumption",
+  "arm_source": "https://github.com/linker-bot/linker-sim-assets",
+  "hand_source": "https://github.com/linker-bot/linkerhand-urdf/tree/main/O30/urdf_0803-right",
+  "note": "No claim of calibrated hardware mounting. Original URDF limits/inertias are preserved.",
+  "base_pos": [
+    0.0637,
+    0.536,
+    1.267
+  ],
+  "base_quat_wxyz": [
+    0.5000000000000001,
+    0.4999999999999999,
+    0.5,
+    -0.5
+  ],
+  "arm_joint_pos": {
+    "AR5_5_08R_W4C4A6_joint_1": 1.1345441074408977,
+    "AR5_5_08R_W4C4A6_joint_2": 0.5080194490077377,
+    "AR5_5_08R_W4C4A6_joint_3": -0.29103904265953395,
+    "AR5_5_08R_W4C4A6_joint_4": 1.564469452091767,
+    "AR5_5_08R_W4C4A6_joint_5": -1.3581806958278875,
+    "AR5_5_08R_W4C4A6_joint_6": -0.5585053606381855,
+    "AR5_5_08R_W4C4A6_joint_7": 0.0
+  },
+  "palm_position": [
+    0.39923499107571075,
+    0.3699250181593992,
+    1.0200000004427132
+  ],
+  "residual_norm": 0.000182222567033809,
+  "initial_pose_method": "Palm-down AR5 IK; native 0.1 reset sampling with initial hand/table penetration rejection",
+  "mesh_center_offsets": {
+    "o30_hand_base_link": [
+      -0.0007783658802509308,
+      6.959401071071625e-05,
+      0.04980231944016
+    ],
+    "o30_thumb_distal": [
+      -5.209771916270256e-05,
+      0.009449051227420568,
+      -0.004182654898613691
+    ],
+    "o30_index_distal": [
+      -0.0041496935300529,
+      2.9559247195720673e-05,
+      0.009525081375613809
+    ],
+    "o30_middle_distal": [
+      -0.0041496935300529,
+      2.9559247195720673e-05,
+      0.009525081375613809
+    ],
+    "o30_ring_distal": [
+      -0.0041496935300529,
+      2.9559247195720673e-05,
+      0.009525081375613809
+    ],
+    "o30_pinky_distal": [
+      -0.0041496935300529,
+      2.9559247195720673e-05,
+      0.009525081375613809
+    ]
+  },
+  "arm_link_positions": {
+    "AR5_5_08R_W4C4A6_base": [
+      0.0637,
+      0.536,
+      1.267
+    ],
+    "AR5_5_08R_W4C4A6_link1": [
+      0.0637,
+      0.536,
+      1.267
+    ],
+    "AR5_5_08R_W4C4A6_link2": [
+      0.06370000000000005,
+      0.36150000000000004,
+      1.267
+    ],
+    "AR5_5_08R_W4C4A6_link3": [
+      0.30698594937343104,
+      0.1363436783178747,
+      1.2854547458406693
+    ],
+    "AR5_5_08R_W4C4A6_link4": [
+      0.31337896661444775,
+      0.1428223755516887,
+      1.2802196897083404
+    ],
+    "AR5_5_08R_W4C4A6_link5": [
+      0.40000191509267546,
+      0.3699761794668254,
+      1.144972271382437
+    ],
+    "AR5_5_08R_W4C4A6_link6": [
+      0.40000191509267546,
+      0.3699761794668254,
+      1.144972271382437
+    ],
+    "AR5_5_08R_W4C4A6_link7": [
+      0.40000191509267546,
+      0.3699761794668254,
+      1.144972271382437
+    ],
+    "AR5_5_08R_W4C4A6_tcp": [
+      0.40000796711756914,
+      0.36998562695718806,
+      1.0549722720817818
+    ]
+  },
+  "palm_frame_in_wrist": [
+    [
+      1.0,
+      5.951585187972872e-21,
+      -4.624106091906028e-21,
+      5.551115123125783e-17
+    ],
+    [
+      3.23640412201798e-21,
+      1.0,
+      -5.8555868810680375e-21,
+      0.0
+    ],
+    [
+      -2.2615555996609397e-21,
+      1.7452768723846383e-20,
+      1.0000000000000002,
+      0.12499999999999999
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "hand_collision_min_z": {
+    "o30_hand_base_link": 0.9203664901687116,
+    "o30_thumb_metacarpals_base1": 0.9867655398885063,
+    "o30_thumb_metacarpals_base2": 0.9847386287019103,
+    "o30_thumb_proximal": 0.9838476120641777,
+    "o30_thumb_distal": 0.9855240556059145,
+    "o30_index_metacarpals": 0.9220733818634128,
+    "o30_index_proximal": 0.8823925414808024,
+    "o30_index_middle": 0.8421476663963777,
+    "o30_index_distal": 0.8251851682203732,
+    "o30_middle_metacarpals": 0.9156475847243677,
+    "o30_middle_proximal": 0.8759667443417574,
+    "o30_middle_middle": 0.8357218692573326,
+    "o30_middle_distal": 0.8187593710813281,
+    "o30_ring_metacarpals": 0.91801777664216,
+    "o30_ring_proximal": 0.8783369362595496,
+    "o30_ring_middle": 0.8380920611751249,
+    "o30_ring_distal": 0.8211295629991204,
+    "o30_pinky_metacarpals": 0.9294767435717342,
+    "o30_pinky_proximal": 0.8897959031891238,
+    "o30_pinky_middle": 0.8495510281046991,
+    "o30_pinky_distal": 0.8325885299286946
+  },
+  "palm_offset": [
+    -0.0007783658802509308,
+    6.959401071071625e-05,
+    0.04980231944016
+  ],
+  "fingertip_offsets": [
+    [
+      -5.209771916270256e-05,
+      0.009449051227420568,
+      -0.004182654898613691
+    ],
+    [
+      -0.0041496935300529,
+      2.9559247195720673e-05,
+      0.009525081375613809
+    ],
+    [
+      -0.0041496935300529,
+      2.9559247195720673e-05,
+      0.009525081375613809
+    ],
+    [
+      -0.0041496935300529,
+      2.9559247195720673e-05,
+      0.009525081375613809
+    ],
+    [
+      -0.0041496935300529,
+      2.9559247195720673e-05,
+      0.009525081375613809
+    ]
+  ],
+  "collision_exclusions": [
+    [
+      "AR5_5_08R_W4C4A6_base",
+      "AR5_5_08R_W4C4A6_link1"
+    ],
+    [
+      "AR5_5_08R_W4C4A6_link1",
+      "AR5_5_08R_W4C4A6_link2"
+    ],
+    [
+      "AR5_5_08R_W4C4A6_link2",
+      "AR5_5_08R_W4C4A6_link3"
+    ],
+    [
+      "AR5_5_08R_W4C4A6_link3",
+      "AR5_5_08R_W4C4A6_link4"
+    ],
+    [
+      "AR5_5_08R_W4C4A6_link4",
+      "AR5_5_08R_W4C4A6_link5"
+    ],
+    [
+      "AR5_5_08R_W4C4A6_link5",
+      "AR5_5_08R_W4C4A6_link6"
+    ],
+    [
+      "AR5_5_08R_W4C4A6_link6",
+      "AR5_5_08R_W4C4A6_link7"
+    ],
+    [
+      "AR5_5_08R_W4C4A6_link7",
+      "AR5_5_08R_W4C4A6_tcp"
+    ],
+    [
+      "o30_hand_base_link",
+      "o30_thumb_metacarpals_base1"
+    ],
+    [
+      "o30_thumb_metacarpals_base1",
+      "o30_thumb_metacarpals_base2"
+    ],
+    [
+      "o30_thumb_metacarpals_base2",
+      "o30_thumb_proximal"
+    ],
+    [
+      "o30_thumb_proximal",
+      "o30_thumb_distal"
+    ],
+    [
+      "o30_hand_base_link",
+      "o30_index_metacarpals"
+    ],
+    [
+      "o30_index_metacarpals",
+      "o30_index_proximal"
+    ],
+    [
+      "o30_index_proximal",
+      "o30_index_middle"
+    ],
+    [
+      "o30_index_middle",
+      "o30_index_distal"
+    ],
+    [
+      "o30_hand_base_link",
+      "o30_middle_metacarpals"
+    ],
+    [
+      "o30_middle_metacarpals",
+      "o30_middle_proximal"
+    ],
+    [
+      "o30_middle_proximal",
+      "o30_middle_middle"
+    ],
+    [
+      "o30_middle_middle",
+      "o30_middle_distal"
+    ],
+    [
+      "o30_hand_base_link",
+      "o30_ring_metacarpals"
+    ],
+    [
+      "o30_ring_metacarpals",
+      "o30_ring_proximal"
+    ],
+    [
+      "o30_ring_proximal",
+      "o30_ring_middle"
+    ],
+    [
+      "o30_ring_middle",
+      "o30_ring_distal"
+    ],
+    [
+      "o30_hand_base_link",
+      "o30_pinky_metacarpals"
+    ],
+    [
+      "o30_pinky_metacarpals",
+      "o30_pinky_proximal"
+    ],
+    [
+      "o30_pinky_proximal",
+      "o30_pinky_middle"
+    ],
+    [
+      "o30_pinky_middle",
+      "o30_pinky_distal"
+    ],
+    [
+      "AR5_5_08R_W4C4A6_tcp",
+      "o30_hand_base_link"
+    ],
+    [
+      "o30_hand_base_link",
+      "o30_index_proximal"
+    ],
+    [
+      "o30_hand_base_link",
+      "o30_middle_proximal"
+    ],
+    [
+      "o30_hand_base_link",
+      "o30_ring_proximal"
+    ],
+    [
+      "o30_hand_base_link",
+      "o30_pinky_proximal"
+    ]
+  ],
+  "parked_side": "All left joints fixed at their documented zero parking pose; visual and collision meshes retained in bench asset.",
+  "actor_dim": 134,
+  "critic_dim": 156,
+  "action_dim": 27
+}

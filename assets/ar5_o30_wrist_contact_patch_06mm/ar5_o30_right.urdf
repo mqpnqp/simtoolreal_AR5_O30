@@ -1,0 +1,1921 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="ar5_08_o30_right"><material name="white">
+    <color rgba="1.0 1.0 1.0 1.0" />
+  </material>
+  <link name="AR5_5_08R_W4C4A6_base">
+    <visual>
+      <geometry>
+        <mesh filename="meshes/4bbc32045fe84b14e460875dfd2741288e3cc7c33257f411d8e6cb7633660a5c.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+      <material name="white" />
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/a694f2f5bc78e1dfc0a7828b118d38de047895113ffca6099fcea75dcabede89.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/bde72147c83e2a82a869949b3bbffdf2b1eb7d2e4a5c06f1c904decc2dcbdc91.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/16d6e291bdac8cd39947c405be1c0b37aed7220841c56d72efca1d255841747f.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/947d22ad1ba419f26123b789379fe79f290d6d7e085d19fcae1929371986bccd.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/011ca1b89ec936026e26bcff18c3c10827fa91798522f0a92509e4f8caf5e2b9.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/c3f68173a873aea20232fd7c2875148a8ed20ad05ffdaeed8cb352761d0d7adb.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/2602011da51887dce3b605d1cfe8edb891df955756ab051d07306672499cd3eb.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/53a43cfa28eff4c010f84dcbe63cb500e2f5a288b4ed4ad242f0097aa3bfabe5.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+    </collision>
+  </link>
+  <link name="AR5_5_08R_W4C4A6_link1">
+    <visual>
+      <geometry>
+        <mesh filename="meshes/87def8c59f505c3c54535aef2f1c7955e8b1166de335a3435b987bc0b94d70b6.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <material name="white" />
+    </visual>
+    <inertial>
+      <mass value="2.166" />
+      <inertia ixx="0.00329374" ixy="0.00000029" ixz="0.00000048" iyy="0.00258807" iyz="0.00001496" izz="0.00314817" />
+      <origin rpy="0 0 0" xyz="0.000186 -0.001543 0.172784" />
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/e9f3db3364ed8ff24ff29b65bbd278305151aac73aa283dc44aa0b85daba4487.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  </link>
+  <link name="AR5_5_08R_W4C4A6_link2">
+    <visual>
+      <geometry>
+        <mesh filename="meshes/4418b25a88f15494f081a3ccd87b14ad2094e32852cf22c4db8679f75dbe9a66.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <material name="white" />
+    </visual>
+    <inertial>
+      <mass value="1.903" />
+      <inertia ixx="0.00779827" ixy="0.00000248" ixz="0.00000226" iyy="0.00674843" iyz="0.00049284" izz="0.00305518" />
+      <origin rpy="0 0 0" xyz="0.000017 -0.001795 0.106691" />
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/d01dc56448556714d32dd1318e1e57063744361020d5a47b2bf26f8bfd4279d3.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/347bb5b3b3623b69d86e6bade56af0b051d1b21990abc447536c86a46aec043c.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/e79d4124e18fd9ee680f7791eae8b2360efbc7b211c34d7feeb84bcf4828b4fb.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/0991fdbba889da5d5b7351e6a8390bd61a9bc33a11feb013f22b806361d6b67b.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/12346dd58ac9ef6efea40b8e37138c2df634d2414ebef24d6484b301f99d7a9d.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/d1018f9b5977213d74c077bf79e42b66b6668b9ab7ab5a85c9e235e131a898f0.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/e30676babd3b8251c25b73ba292bd46d088062345d28f9139175bdbb1d412a79.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/6b65eed4ef0766bc83155f2a156e6e17c3076ec01a8d93bdab9f49050f4175ec.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/445b72cb584a4b5dcdd463c04f4fe288ae91a43308f33e2fe18ff280f403133f.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/1a1fafa6849e2a030bf9da67a5bc9404703833c25d5846137c3da6d516fad08e.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  </link>
+  <link name="AR5_5_08R_W4C4A6_link3">
+    <visual>
+      <geometry>
+        <mesh filename="meshes/63c99f8a08819e17986aed7d1a518d48b3f82abfa85f074959d07513e0883bc9.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <material name="white" />
+    </visual>
+    <inertial>
+      <mass value="1.845" />
+      <inertia ixx="0.00635592" ixy="0.00001599" ixz="0.00029945" iyy="0.00581609" iyz="0.00004683" izz="0.00269115" />
+      <origin rpy="0 0 0" xyz="0.009022 0.0009 -0.019936" />
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/b0311fb1c4af467a1c59fafd20db20c01468b8348208888e6face4e1ec710b2f.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/f0b9c00530063bb173d0bab4b97f590d402e39ac1d496fe58fb30deb374f91b3.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/6eb51afb4ffa4bc9fad373429c72b4f6c974ca69d14a7fd6388eb5c727a7754b.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  </link>
+  <link name="AR5_5_08R_W4C4A6_link4">
+    <visual>
+      <geometry>
+        <mesh filename="meshes/1246afa1fe4e081e30e549c7aeafecc1aa7ef819f5ea5c867b9bc93859705db1.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <material name="white" />
+    </visual>
+    <inertial>
+      <mass value="1.037" />
+      <inertia ixx="0.00294610" ixy="0.00002481" ixz="-0.00011850" iyy="0.00244455" iyz="-0.00022011" izz="0.00140934" />
+      <origin rpy="0 0 0" xyz="-0.009272 0.002169 0.084042" />
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/3097f926173ee7393a0a21fc05085829c087fab45c2955e8911082fc4fa8fd55.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/95ef7cd42f6ccffcddaf8841198410f7c28c758679367047175c31c42b6b1c60.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/758010c1845628fe0426f9defa4797cd853cdee1b86e635eb38a205a62c7a598.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/7376b62096130fcd6ed657ba1c03054e99b0a40b54b49870d873e7531bf64d53.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/09ad870f5a0bd0482ed46c6b391ea45121cf499bdf4c83164c3d8c153e823c5a.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/6c9761c0783035fc2936f1b1b6350f03cadc3a29f28996f754d0056fd995254b.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/35d6748439c4b88c38ab614be1d88f7645a3db4df65cd03ef8a11b2f99f171e3.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/79b63fdc77a766d3699befb93cfd7b65ed1dd3a9a697da1e24839ce5f5c23552.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/04551c2e84bc863e8b40db8ff46aed2d97c9a3fff4d6bfc44ca5094ab52f232d.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/7a94d6730cd005ae7bdb29e91373a3d93aa06948e1dac0b76bfd1452812172a8.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/6891a29aa632aa8ed33f699832169e0e821f351b20d054c4082f7294d9352317.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/d2d688c96a34a0827b385bb52ff53b314dcfda0a75cba9257a4b7f03c4aa16f6.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/129f50b55a39a756f58c50f0355f0fa66ffaf30e7e8235950456726875a5ab8d.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/9a518fb62ef4e0bf353d27cb9279d7fe56e63bba09db03ca1f640b6d2cfbc0cd.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/276414d3fc88f3e71c67fb03b28d0488c6e31000b59414daa6738c3462ee7e8e.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="meshes/32b903b1f5babd8dfd4f7180c63c908baf47110a894b389c8f9c144883e69516.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  </link>
+  <link name="AR5_5_08R_W4C4A6_link5">
+    <visual>
+      <geometry>
+        <mesh filename="meshes/abb885d5bb977d62443aa6a4501d5223debb42d5ec9fdec4e5aab88f2c604f70.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <material name="white" />
+    </visual>
+    <inertial>
+      <mass value="1.279" />
+      <inertia ixx="0.00240951" ixy="0.00004151" ixz="-0.00004311" iyy="0.00200115" iyz="-0.00006491" izz="0.00158266" />
+      <origin rpy="0 0 0" xyz="-0.000776 -0.000804 -0.086734" />
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="link5_convex_000.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_001.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_002.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_003.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_004.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_005.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_006.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_007.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_008.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_009.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_010.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_011.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_012.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_013.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_014.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_015.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_016.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_017.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_018.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_019.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_020.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_021.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_022.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_023.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_024.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_025.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_026.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_027.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_028.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_029.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_030.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_031.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_032.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_033.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_034.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_035.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_036.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_037.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_038.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_039.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_040.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_041.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_042.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_043.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_044.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_045.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_046.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_047.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_048.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_049.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_050.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_051.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_052.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_053.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_054.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_055.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_056.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_057.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_058.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_059.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_060.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_061.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_062.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_convex_063.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link5_local_collision_witness.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  </link>
+  <link name="AR5_5_08R_W4C4A6_link6">
+    <visual>
+      <geometry>
+        <mesh filename="meshes/80a70e99f5a5c40a671af3d57d93503da2b6974fb2d1bae481f82fdd44f7249c.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <material name="white" />
+    </visual>
+    <inertial>
+      <mass value="0.906" />
+      <inertia ixx="0.00061487" ixy="0.00000092" ixz="-0.00000097" iyy="0.00074943" iyz="-0.00000047" izz="0.00076056" />
+      <origin rpy="0 0 0" xyz="-0.005059 -0.00025 -0.000055" />
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/ba295f2ff08ade8116d2d4a285a06710e3013ecc509357850e30bbe4685193aa.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  </link>
+  <link name="AR5_5_08R_W4C4A6_link7">
+    <visual>
+      <geometry>
+        <mesh filename="meshes/430c3461cd039ca4e83b5bc5dfdce6426473e6f1916f9f1c6db6416e6d77e01f.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <material name="white" />
+    </visual>
+    <inertial>
+      <mass value="0.33" />
+      <inertia ixx="0.00046020" ixy="-0.00000266" ixz="0.00004064" iyy="0.00068698" iyz="0.00000424" izz="0.00043963" />
+      <origin rpy="0 0 0" xyz="-0.00122 0.000673 0.053984" />
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="link7_convex_000.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_001.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_002.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_003.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_004.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_005.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_006.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_007.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_008.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_009.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_010.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_012.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_013.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_014.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_015.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_016.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_018.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_019.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_020.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_021.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_022.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_023.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_024.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_025.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_026.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_027.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_028.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_029.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_030.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_031.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_032.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_033.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_034.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_035.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_036.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_037.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_038.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_039.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_040.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_041.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_042.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_043.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_044.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_045.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_046.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_047.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_048.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_049.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_050.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_051.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_052.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_053.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_054.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_055.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_056.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_057.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_058.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_059.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_060.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_061.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_062.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_063.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_064.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_065.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_066.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_067.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_068.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_069.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_070.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_071.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_072.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_073.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_074.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_075.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_076.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_077.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_078.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_079.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_080.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_081.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_082.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_convex_083.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_refit_011_00.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_refit_011_01.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_refit_011_02.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_refit_011_03.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_refit_011_04.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_refit_011_05.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_refit_011_06.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_refit_011_07.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_refit_011_08.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_refit_011_09.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_refit_011_10.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_refit_011_11.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_refit_011_12.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_refit_011_13.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_refit_011_14.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_refit_017_00.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  <collision>
+      <geometry>
+        <mesh filename="link7_refit_017_01.obj" scale="1 1 1" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  </link>
+  <link name="AR5_5_08R_W4C4A6_tcp">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0001 0.0001 0.0001" />
+      </geometry>
+      <material name="white" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.0001 0.0001 0.0001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.0" />
+      <inertia ixx="1e-6" ixy="0" ixz="0" iyy="1e-6" iyz="0" izz="1e-6" />
+    </inertial>
+  </link>
+  <joint name="AR5_5_08R_W4C4A6_joint_1" type="revolute">
+    <parent link="AR5_5_08R_W4C4A6_base" />
+    <child link="AR5_5_08R_W4C4A6_link1" />
+    <limit effort="108" lower="-3.1067" upper="3.1067" velocity="3.0543261909900763" />
+    <axis xyz="0 0 1" />
+    <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+  </joint>
+  <joint name="AR5_5_08R_W4C4A6_joint_2" type="revolute">
+    <parent link="AR5_5_08R_W4C4A6_link1" />
+    <child link="AR5_5_08R_W4C4A6_link2" />
+    <limit effort="108" lower="-2.0944" upper="2.0944" velocity="3.0543261909900763" />
+    <axis xyz="0 1 0" />
+    <origin rpy="0 0 0" xyz="0.0 0.0 0.1745" />
+  </joint>
+  <joint name="AR5_5_08R_W4C4A6_joint_3" type="revolute">
+    <parent link="AR5_5_08R_W4C4A6_link2" />
+    <child link="AR5_5_08R_W4C4A6_link3" />
+    <limit effort="66" lower="-3.1067" upper="3.1067" velocity="4.71238898038469" />
+    <axis xyz="0 0 1" />
+    <origin rpy="0 0 0" xyz="0.0 0.0 0.332" />
+  </joint>
+  <joint name="AR5_5_08R_W4C4A6_joint_4" type="revolute">
+    <parent link="AR5_5_08R_W4C4A6_link3" />
+    <child link="AR5_5_08R_W4C4A6_link4" />
+    <limit effort="66" lower="-1.0472" upper="2.5307" velocity="5.235987755982989" />
+    <axis xyz="0 1 0" />
+    <origin rpy="0 0 0" xyz="0.0105 0.0 0.0" />
+  </joint>
+  <joint name="AR5_5_08R_W4C4A6_joint_5" type="revolute">
+    <parent link="AR5_5_08R_W4C4A6_link4" />
+    <child link="AR5_5_08R_W4C4A6_link5" />
+    <limit effort="19" lower="-3.1067" upper="3.1067" velocity="4.1887902047863905" />
+    <axis xyz="0 0 1" />
+    <origin rpy="0 0 0" xyz="-0.0105 0.0 0.278" />
+  </joint>
+  <joint name="AR5_5_08R_W4C4A6_joint_6" type="revolute">
+    <parent link="AR5_5_08R_W4C4A6_link5" />
+    <child link="AR5_5_08R_W4C4A6_link6" />
+    <limit effort="19" lower="-1.047197551196598" upper="1.047197551196598" velocity="4.1887902047863905" />
+    <axis xyz="0 1 0" />
+    <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+  </joint>
+  <joint name="AR5_5_08R_W4C4A6_joint_7" type="revolute">
+    <parent link="AR5_5_08R_W4C4A6_link6" />
+    <child link="AR5_5_08R_W4C4A6_link7" />
+    <limit effort="19" lower="-1.5707963267948966" upper="1.5707963267948966" velocity="4.1887902047863905" />
+    <axis xyz="1 0 0" />
+    <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+  </joint>
+  <joint name="AR5_5_08R_W4C4A6_tcp_joint" type="fixed">
+    <parent link="AR5_5_08R_W4C4A6_link7" />
+    <child link="AR5_5_08R_W4C4A6_tcp" />
+    <origin rpy="0 0 0" xyz="0.0 0.0 0.09" />
+  </joint>
+<link name="o30_hand_base_link">
+    <inertial>
+      <origin xyz="-0.00146451938108689 -0.00151888155879073 0.0427990524649812" rpy="0 0 0" />
+      <mass value="0.0570701007302751" />
+      <inertia ixx="6.41476396285827E-05" ixy="4.13588892205773E-07" ixz="2.93582919010314E-06" iyy="3.34589534848391E-05" iyz="2.49418020553825E-06" izz="3.60802311069806E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/a3e510145222b290c8f5822e4acc542f1bfe1cadf284da7ddd67d28cd9bb6828.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0 0.6 0 1" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/691124730e5d299c0385bb728f1d714936a19d67048b254a05707239069873cb.obj" /></geometry></collision><collision><geometry><mesh filename="meshes/fdc3cf670e163dbac9ef584c08d526e981b842a502413d5fcd704f8b7055316a.obj" /></geometry></collision><collision><geometry><mesh filename="meshes/b6d6bb0c29f28d687c6c69221efe1dae0e6b67dc9f7ef8dc225df9edca27def0.obj" /></geometry></collision><collision><geometry><mesh filename="meshes/ffc145a81b02352118414a9f88a5a01c5de6119c96900aba28020b6093c59cf0.obj" /></geometry></collision><collision><geometry><mesh filename="meshes/7e275a24dc08c729078c5c8fc1d8e8ffb18cbb97d3c481aab56d2e9942791838.obj" /></geometry></collision><collision><geometry><mesh filename="meshes/ef553a2da35fe2075b718ea5ad943b993ba8d3eaf4befaea0477cb467a1bdda8.obj" /></geometry></collision></link>
+  <link name="o30_thumb_metacarpals_base1">
+    <inertial>
+      <origin xyz="-0.0105118326494666 0.000531037250757874 0.000201233410709316" rpy="0 0 0" />
+      <mass value="0.00628309017011841" />
+      <inertia ixx="4.40315685893602E-07" ixy="-1.47599709046314E-08" ixz="-8.54509113883151E-09" iyy="2.23456411184308E-07" iyz="2.25125857386092E-09" izz="5.23701836165457E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/1252bb6fe45e3a2bc1ea2c31b4c48137a85326b3989bb82a16a91b6ecd13a38b.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.584313725490196 1 0.270588235294118 1" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/317542b78e37903226b8a47532a0c8c38c14d05caf7bf5833bc90e872870fd7e.obj" /></geometry></collision></link>
+  <joint name="o30_thumb_cmc_roll" type="revolute">
+    <origin xyz="0.018722 0.016674 0.024272" rpy="0 0 0" />
+    <parent link="o30_hand_base_link" />
+    <child link="o30_thumb_metacarpals_base1" />
+    <axis xyz="1 0 0" />
+    <limit lower="0.0" upper="0.5731" effort="1.0" velocity="1.0" />
+  </joint>
+  <link name="o30_thumb_metacarpals_base2">
+    <inertial>
+      <origin xyz="3.50793983951991E-05 0.0307325068539125 0.000377698493481092" rpy="0 0 0" />
+      <mass value="0.0124355946309777" />
+      <inertia ixx="1.85557953127413E-06" ixy="-1.34202004276246E-08" ixz="3.40784805164981E-10" iyy="7.3232007789305E-07" iyz="-1.04440143780077E-07" izz="1.79341397866876E-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/a0a15b70b46eaf1c9bc492ed67627f88b89ed0f09cc9b294bdf6b409ea7958ea.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.6 0.4 0.2 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/2897431e37b044abc8a498e455de446e1ed5062543327f37a1631f409610c941.obj" scale="1 1 1" />
+      </geometry>
+    </collision>
+  <collision><geometry><mesh filename="meshes/1dac095682d223b7a1244dfb637646bda6ddb3d6c5f3ee7e92aa4de49b288514.obj" /></geometry></collision><collision><geometry><mesh filename="meshes/ac6a5fa887c83bbd98ca6282042d9c13aae4a1176104b6701e19443168d2be20.obj" /></geometry></collision></link>
+  <joint name="o30_thumb_cmc_yaw" type="revolute">
+    <origin xyz="-0.00475 0.016238 -0.00059587" rpy="0 0 0" />
+    <parent link="o30_thumb_metacarpals_base1" />
+    <child link="o30_thumb_metacarpals_base2" />
+    <axis xyz="0 0 -1" />
+    <limit lower="0.0" upper="1.9268" effort="1.0" velocity="1.0" />
+  </joint>
+  <link name="o30_thumb_proximal">
+    <inertial>
+      <origin xyz="0.000105705672182835 0.0206142627358541 -0.00506839782178824" rpy="0 0 0" />
+      <mass value="0.00973720424636687" />
+      <inertia ixx="1.01074814614493E-06" ixy="2.50764613880781E-09" ixz="-1.74226307591624E-10" iyy="5.24186920744717E-07" iyz="1.68407924898363E-08" izz="1.02072874531995E-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/3dd8a1f9ed184b914d19784883932e238e487c2b60bccaae4bef850d779c3891.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.6 0.4 0.2 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0005 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/896210f91a20c3784bbf9389598b8285e43575a87199ad04fdb1999731866eaa.obj" scale="1 1 1" />
+      </geometry>
+    </collision>
+  <collision><geometry><mesh filename="meshes/d6284d1b9207e804fab09016d70875b14e8d36527a33755294dfa8903d4ac0c1.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision><collision><geometry><mesh filename="meshes/9589dfad41163b226ced80c5ac3fa6bd76af30a296981e6ac711ada380394d87.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision><collision><geometry><mesh filename="meshes/3d09ec32822720e37fa607cc97e14fcb65a3e9e1a4daf173cbe648eb874dd975.obj" /></geometry><origin xyz="-0.0005 0 0" /></collision></link>
+  <joint name="o30_thumb_mcp" type="revolute">
+    <origin xyz="-5.4077E-05 0.052039 0.0059395" rpy="0 0 0" />
+    <parent link="o30_thumb_metacarpals_base2" />
+    <child link="o30_thumb_proximal" />
+    <axis xyz="1 0 0" />
+    <limit lower="0.0" upper="1.5194" effort="1.0" velocity="1.0" />
+  </joint>
+  <link name="o30_thumb_distal">
+    <inertial>
+      <origin xyz="-4.60564973558085E-05 0.0112290094697628 -0.00403269076475772" rpy="0 0 0" />
+      <mass value="0.0033703198194942" />
+      <inertia ixx="1.76894970099447E-07" ixy="-1.29532349747695E-10" ixz="5.66062141751448E-11" iyy="1.15948905078769E-07" iyz="-1.03138565159848E-08" izz="1.66156539801434E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/42135044b720f20d694f3e7093c7c105f848898c3c00ce74ba97795fbb69944e.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.690196078431373 0.690196078431373 0.690196078431373 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/19c4666507964f5c6d486182e93e6d76acd369545729bbf793188cb4afdcbfc2.obj" scale="1 1 1" />
+      </geometry>
+    </collision>
+  <collision><geometry><mesh filename="meshes/b3a2a44b05a4ccc0b16a3a10b34af0f8ec442e9b01cf62e9e816c8a6def30e08.obj" /></geometry></collision></link>
+  <joint name="o30_thumb_ip" type="revolute">
+    <origin xyz="4.8488E-05 0.040032 -0.0005" rpy="0 0 0" />
+    <parent link="o30_thumb_proximal" />
+    <child link="o30_thumb_distal" />
+    <axis xyz="1 0 0" />
+    <limit lower="0.0" upper="1.5910" effort="1.0" velocity="1.0" />
+  </joint>
+  <link name="o30_index_metacarpals">
+    <inertial>
+      <origin xyz="-0.0106040258094052 -5.13953894481882E-05 -0.00136151819442749" rpy="0 0 0" />
+      <mass value="0.00661261244742178" />
+      <inertia ixx="4.53652866123246E-07" ixy="1.66679020586885E-08" ixz="-1.26712149811549E-08" iyy="5.30500427518365E-07" iyz="4.56960905410225E-10" izz="2.56538210441828E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/91a34cf5391c14c570eab72eee027df32eee72e37511931d7e739447fa257e42.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.286274509803922 1 0.196078431372549 1" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/2227e95f03b76b22d70dbed25287e2f144ea6e8375829602fec63b559447114a.obj" /></geometry></collision></link>
+  <joint name="o30_index_mcp_roll" type="revolute">
+    <origin xyz="0.018722 0.029679 0.075158" rpy="0 0 0" />
+    <parent link="o30_hand_base_link" />
+    <child link="o30_index_metacarpals" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.3741" upper="0.03711" effort="1.0" velocity="1.0" />
+  </joint>
+  <link name="o30_index_proximal">
+    <inertial>
+      <origin xyz="-0.0043709621275504 2.16385333159826E-05 0.0216063163265681" rpy="0 0 0" />
+      <mass value="0.00727256326100808" />
+      <inertia ixx="6.59424988535241E-07" ixy="1.15369816881374E-10" ixz="-2.43455022025729E-08" iyy="7.06690330759988E-07" iyz="-1.75709839767273E-10" izz="3.18019337389962E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/431d2fe1d5c4325bb41f013c11cf795a4412a46d6d0f1ea0a91a9c237d20f774.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.690196078431373 0.690196078431373 0.690196078431373 1" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/ad5afe61ae6d7c30fc90c9b28107d818d0cbac21ef7eba9ea267b35cf7a546cf.obj" /></geometry></collision><collision><geometry><mesh filename="meshes/e7b03f859b074310b78364224e235ee4a699dae65b25ef16073a6765d6e61959.obj" /></geometry></collision><collision><geometry><mesh filename="meshes/4d6bb5927affc6dfcb1f5cc0c81ba9f9a28e871b8606bcddffca10a1b598e29e.obj" /></geometry></collision><collision><geometry><mesh filename="meshes/cd785f8bcc70f0a7c4d98c7a3c116266809f85486d61dc092f8055a8224df7ae.obj" /></geometry></collision></link>
+  <joint name="o30_index_mcp_pitch" type="revolute">
+    <origin xyz="-0.00475 0.00059587 0.016238" rpy="0 0 0" />
+    <parent link="o30_index_metacarpals" />
+    <child link="o30_index_proximal" />
+    <axis xyz="0 1 0" />
+    <limit lower="0.0" upper="1.5050" effort="1.0" velocity="1.0" />
+  </joint>
+  <link name="o30_index_middle">
+    <inertial>
+      <origin xyz="-0.00412829489374895 4.33935129848899E-05 0.0217078554898162" rpy="0 0 0" />
+      <mass value="0.00678023137976301" />
+      <inertia ixx="6.77930682969668E-07" ixy="1.0022443161073E-10" ixz="-7.34914379088131E-09" iyy="7.24200285246171E-07" iyz="6.8455968172179E-11" izz="2.95854297824364E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/531fa60b10b4348611bb74fa613ca0b52b51d9f4c8ce30a257f318c0b508030e.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.690196078431373 0.690196078431373 0.690196078431373 1" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/906f13ece4a2cf99c7dd5fee6ea3bd3531d9c7081b2c288e8808e6a20c7e2049.obj" /></geometry></collision></link>
+  <joint name="o30_index_pip" type="revolute">
+    <origin xyz="0 0 0.039681" rpy="0 0 0" />
+    <parent link="o30_index_proximal" />
+    <child link="o30_index_middle" />
+    <axis xyz="0 1 0" />
+    <limit lower="0.0" upper="1.5765" effort="1.0" velocity="1.0" />
+  </joint>
+  <link name="o30_index_distal">
+    <inertial>
+      <origin xyz="-0.00405260592933677 2.92010642392003E-05 0.0113571507781909" rpy="0 0 0" />
+      <mass value="0.0033098791304967" />
+      <inertia ixx="1.64002168413707E-07" ixy="-3.45038659319342E-12" ixz="-9.24432368435003E-09" iyy="1.74779055176355E-07" iyz="3.79661625368079E-12" izz="1.1460476210935E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/ea2a65c9fe21fe8bf02cc0c0c097e625c2c33036af4545846ef04764147b95c9.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.6 0.4 0.2 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/037725f52bd60cf6988d699c78c96582f019bf0ea3cf3a2790e00368503e45ba.obj" scale="1 1 1" />
+      </geometry>
+    </collision>
+  <collision><geometry><mesh filename="meshes/374249e89c275d6b8967a407d33341266529b65965db2019dafc5466713f83d1.obj" /></geometry></collision></link>
+  <joint name="o30_index_dip" type="revolute">
+    <origin xyz="0 0 0.040244" rpy="0 0 0" />
+    <parent link="o30_index_middle" />
+    <child link="o30_index_distal" />
+    <axis xyz="0 1 0" />
+    <limit lower="0.0" upper="1.5016" effort="1.0" velocity="1.0" />
+  </joint>
+  <link name="o30_middle_metacarpals">
+    <inertial>
+      <origin xyz="-0.0106040258093801 -5.13953895135309E-05 -0.00136151819462214" rpy="0 0 0" />
+      <mass value="0.00661261244742176" />
+      <inertia ixx="4.53652866122421E-07" ixy="1.6667902059155E-08" ixz="-1.26712149847738E-08" iyy="5.30500427517202E-07" iyz="4.5696090563867E-10" izz="2.56538210441734E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/62658b6c3cd42c6c90c79f076a4c438de2d707664534b697cc88f7af0da82260.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.4 0.2 0.8 1" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/2227e95f03b76b22d70dbed25287e2f144ea6e8375829602fec63b559447114a.obj" /></geometry></collision></link>
+  <joint name="o30_middle_mcp_roll" type="revolute">
+    <origin xyz="0.018722 0.0086937 0.081586" rpy="0 0 0" />
+    <parent link="o30_hand_base_link" />
+    <child link="o30_middle_metacarpals" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.4906" upper="0.05418" effort="1.0" velocity="1.0" />
+  </joint>
+  <link name="o30_middle_proximal">
+    <inertial>
+      <origin xyz="-0.00437096211453991 2.16385377681651E-05 0.021606316263903" rpy="0 0 0" />
+      <mass value="0.00727256322379252" />
+      <inertia ixx="6.59424984533755E-07" ixy="1.15369786907248E-10" ixz="-2.43455017911397E-08" iyy="7.06690325324724E-07" iyz="-1.75709424177874E-10" izz="3.18019338775399E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/263228548981ce824f0a4d4c10e67933a22b0a1b2347fd445af0561d4c2dd45f.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.690196078431373 0.690196078431373 0.690196078431373 1" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/ad5afe61ae6d7c30fc90c9b28107d818d0cbac21ef7eba9ea267b35cf7a546cf.obj" /></geometry></collision><collision><geometry><mesh filename="meshes/e7b03f859b074310b78364224e235ee4a699dae65b25ef16073a6765d6e61959.obj" /></geometry></collision><collision><geometry><mesh filename="meshes/4d6bb5927affc6dfcb1f5cc0c81ba9f9a28e871b8606bcddffca10a1b598e29e.obj" /></geometry></collision><collision><geometry><mesh filename="meshes/cd785f8bcc70f0a7c4d98c7a3c116266809f85486d61dc092f8055a8224df7ae.obj" /></geometry></collision></link>
+  <joint name="o30_middle_mcp_pitch" type="revolute">
+    <origin xyz="-0.00475 0.00059587 0.016238" rpy="0 0 0" />
+    <parent link="o30_middle_metacarpals" />
+    <child link="o30_middle_proximal" />
+    <axis xyz="0 1 0" />
+    <limit lower="0.0" upper="1.6159" effort="1.0" velocity="1.0" />
+  </joint>
+  <link name="o30_middle_middle">
+    <inertial>
+      <origin xyz="-0.00416491190892752 4.53802720945468E-05 0.0183968023027694" rpy="0 0 0" />
+      <mass value="0.00558395826725584" />
+      <inertia ixx="6.23566979572116E-07" ixy="1.48661311147268E-12" ixz="9.71608105955063E-09" iyy="6.62874748143871E-07" iyz="-1.95417713888735E-11" izz="2.52254263414512E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/c414f9fac1d11f1637b3cf3073f46360c8f61ec8a4dc8449ae1ff20476ec45a5.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.690196078431373 0.690196078431373 0.690196078431373 1" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/906f13ece4a2cf99c7dd5fee6ea3bd3531d9c7081b2c288e8808e6a20c7e2049.obj" /></geometry></collision></link>
+  <joint name="o30_middle_pip" type="revolute">
+    <origin xyz="0 0 0.039681" rpy="0 0 0" />
+    <parent link="o30_middle_proximal" />
+    <child link="o30_middle_middle" />
+    <axis xyz="0 1 0" />
+    <limit lower="0.0" upper="1.5783" effort="1.0" velocity="1.0" />
+  </joint>
+  <link name="o30_middle_distal">
+    <inertial>
+      <origin xyz="-0.0040526080066767 2.92015397774141E-05 0.0113571741521581" rpy="0 0 0" />
+      <mass value="0.00330988759550385" />
+      <inertia ixx="1.64003148791956E-07" ixy="-3.39806839680505E-12" ixz="-9.24426389673421E-09" iyy="1.74779889123667E-07" iyz="3.85472238306036E-12" izz="1.1460470796913E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/622c9ede83a5f7987de063cf9c07296d1bbfa23c66d2789f685aa83c129e2514.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.6 0.4 0.2 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/037725f52bd60cf6988d699c78c96582f019bf0ea3cf3a2790e00368503e45ba.obj" scale="1 1 1" />
+      </geometry>
+    </collision>
+  <collision><geometry><mesh filename="meshes/374249e89c275d6b8967a407d33341266529b65965db2019dafc5466713f83d1.obj" /></geometry></collision></link>
+  <joint name="o30_middle_dip" type="revolute">
+    <origin xyz="0 0 0.040244" rpy="0 0 0" />
+    <parent link="o30_middle_middle" />
+    <child link="o30_middle_distal" />
+    <axis xyz="0 1 0" />
+    <limit lower="0.0" upper="1.5207" effort="1.0" velocity="1.0" />
+  </joint>
+  <link name="o30_ring_metacarpals">
+    <inertial>
+      <origin xyz="-0.0106040258039409 -5.13953875669396E-05 -0.00136151819474453" rpy="0 0 0" />
+      <mass value="0.00661261244414956" />
+      <inertia ixx="4.53652866086209E-07" ixy="1.66679020186835E-08" ixz="-1.26712150849033E-08" iyy="5.30500427139748E-07" iyz="4.56960893200256E-10" izz="2.56538210088551E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/094f2df7a9b48e331bbe161cc7baa8b55b6037720464d3fba532fa57c8a4226a.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.286274509803922 1 0.196078431372549 1" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/2227e95f03b76b22d70dbed25287e2f144ea6e8375829602fec63b559447114a.obj" /></geometry></collision></link>
+  <joint name="o30_ring_mcp_roll" type="revolute">
+    <origin xyz="0.018722 -0.012188 0.079218" rpy="0 0 0" />
+    <parent link="o30_hand_base_link" />
+    <child link="o30_ring_metacarpals" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.1371" upper="0.18823" effort="0.0" velocity="0.0" />
+  </joint>
+  <link name="o30_ring_proximal">
+    <inertial>
+      <origin xyz="-0.00437096212848108 2.16385332126728E-05 0.0216063163327438" rpy="0 0 0" />
+      <mass value="0.00727256326396366" />
+      <inertia ixx="6.5942498771819E-07" ixy="1.15369820837761E-10" ixz="-2.43455022245408E-08" iyy="7.06690331454756E-07" iyz="-1.75709860575411E-10" izz="3.18019335895501E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/96dc048e5dffaace683414d0bb14665d146f37297efffd95db3ae393c5092084.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.690196078431373 0.690196078431373 0.690196078431373 1" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/ad5afe61ae6d7c30fc90c9b28107d818d0cbac21ef7eba9ea267b35cf7a546cf.obj" /></geometry></collision><collision><geometry><mesh filename="meshes/e7b03f859b074310b78364224e235ee4a699dae65b25ef16073a6765d6e61959.obj" /></geometry></collision><collision><geometry><mesh filename="meshes/4d6bb5927affc6dfcb1f5cc0c81ba9f9a28e871b8606bcddffca10a1b598e29e.obj" /></geometry></collision><collision><geometry><mesh filename="meshes/cd785f8bcc70f0a7c4d98c7a3c116266809f85486d61dc092f8055a8224df7ae.obj" /></geometry></collision></link>
+  <joint name="o30_ring_mcp_pitch" type="revolute">
+    <origin xyz="-0.00475 0.00059587 0.016238" rpy="0 0 0" />
+    <parent link="o30_ring_metacarpals" />
+    <child link="o30_ring_proximal" />
+    <axis xyz="0 1 0" />
+    <limit lower="0.0" upper="1.6596" effort="1.0" velocity="1.0" />
+  </joint>
+  <link name="o30_ring_middle">
+    <inertial>
+      <origin xyz="-0.00416491192838481 4.53802663086568E-05 0.0183968024169422" rpy="0 0 0" />
+      <mass value="0.00558395830757745" />
+      <inertia ixx="6.23566985916703E-07" ixy="1.48664397100439E-12" ixz="9.71608067536211E-09" iyy="6.62874753776221E-07" iyz="-1.95421758625405E-11" izz="2.52254264189611E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/21c4e14ba964d7387f447e3fa13033bfbf6816bb2a650650839bd0839054f127.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.690196078431373 0.690196078431373 0.690196078431373 1" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/906f13ece4a2cf99c7dd5fee6ea3bd3531d9c7081b2c288e8808e6a20c7e2049.obj" /></geometry></collision></link>
+  <joint name="o30_ring_pip" type="revolute">
+    <origin xyz="0 0 0.039681" rpy="0 0 0" />
+    <parent link="o30_ring_proximal" />
+    <child link="o30_ring_middle" />
+    <axis xyz="0 1 0" />
+    <limit lower="0.0" upper="1.5009" effort="1.0" velocity="1.0" />
+  </joint>
+  <link name="o30_ring_distal">
+    <inertial>
+      <origin xyz="-0.00405260742568393 2.91984265882485E-05 0.0113571618103905" rpy="0 0 0" />
+      <mass value="0.00330988375961977" />
+      <inertia ixx="1.64002482967217E-07" ixy="-3.51093191735502E-12" ixz="-9.24429621268036E-09" iyy="1.74779331899762E-07" iyz="3.79763524146384E-12" izz="1.14604618112137E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/d48533fb7d6c794a9cabb069cbe6519103134f384180708e3c9daf6e9f25c9e4.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.6 0.4 0.2 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/037725f52bd60cf6988d699c78c96582f019bf0ea3cf3a2790e00368503e45ba.obj" scale="1 1 1" />
+      </geometry>
+    </collision>
+  <collision><geometry><mesh filename="meshes/3ac3cefbc1d0a5229f38a4c9d3d3eb49eddb5627d36ba53ad9e96f24b33e3f1e.obj" /></geometry></collision></link>
+  <joint name="o30_ring_dip" type="revolute">
+    <origin xyz="0 0 0.040244" rpy="0 0 0" />
+    <parent link="o30_ring_middle" />
+    <child link="o30_ring_distal" />
+    <axis xyz="0 1 0" />
+    <limit lower="0.0" upper="1.4986" effort="1.0" velocity="1.0" />
+  </joint>
+  <link name="o30_pinky_metacarpals">
+    <inertial>
+      <origin xyz="-0.0106040258039376 -5.13953875944106E-05 -0.00136151819476814" rpy="0 0 0" />
+      <mass value="0.00661261244414956" />
+      <inertia ixx="4.53652866086213E-07" ixy="1.66679020188784E-08" ixz="-1.26712150853475E-08" iyy="5.30500427140437E-07" iyz="4.56960893204398E-10" izz="2.56538210089087E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/ab30923a3595e31d243f32d510738aedc2646c64a2ba59bc8bf6985e4b1c4b17.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.4 0.2 0.8 1" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/2227e95f03b76b22d70dbed25287e2f144ea6e8375829602fec63b559447114a.obj" /></geometry></collision></link>
+  <joint name="o30_pinky_mcp_roll" type="revolute">
+    <origin xyz="0.018722 -0.030927 0.067761" rpy="0 0 0" />
+    <parent link="o30_hand_base_link" />
+    <child link="o30_pinky_metacarpals" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.1835" upper="0.2810" effort="1.0" velocity="1.0" />
+  </joint>
+  <link name="o30_pinky_proximal">
+    <inertial>
+      <origin xyz="-0.00437096211497169 2.16385374772129E-05 0.0216063162659534" rpy="0 0 0" />
+      <mass value="0.00727256322451616" />
+      <inertia ixx="6.59424984467403E-07" ixy="1.15369789522493E-10" ixz="-2.43455018407703E-08" iyy="7.06690325599736E-07" iyz="-1.75709453609034E-10" izz="3.1801933843565E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/c0e559dc955cbb41c6050462ef24bfa6daba0558433f40881917daeab6ba0fcf.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.690196078431373 0.690196078431373 0.690196078431373 1" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/ad5afe61ae6d7c30fc90c9b28107d818d0cbac21ef7eba9ea267b35cf7a546cf.obj" /></geometry></collision><collision><geometry><mesh filename="meshes/e7b03f859b074310b78364224e235ee4a699dae65b25ef16073a6765d6e61959.obj" /></geometry></collision><collision><geometry><mesh filename="meshes/4d6bb5927affc6dfcb1f5cc0c81ba9f9a28e871b8606bcddffca10a1b598e29e.obj" /></geometry></collision><collision><geometry><mesh filename="meshes/cd785f8bcc70f0a7c4d98c7a3c116266809f85486d61dc092f8055a8224df7ae.obj" /></geometry></collision></link>
+  <joint name="o30_pinky_mcp_pitch" type="revolute">
+    <origin xyz="-0.00475 0.00059587 0.016238" rpy="0 0 0" />
+    <parent link="o30_pinky_metacarpals" />
+    <child link="o30_pinky_proximal" />
+    <axis xyz="0 1 0" />
+    <limit lower="0.0" upper="1.6152" effort="1.0" velocity="1.0" />
+  </joint>
+  <link name="o30_pinky_middle">
+    <inertial>
+      <origin xyz="-0.00412829488912096 4.33935004629793E-05 0.0217078554135159" rpy="0 0 0" />
+      <mass value="0.00678023141445045" />
+      <inertia ixx="6.77930689052883E-07" ixy="1.00224317995394E-10" ixz="-7.34914443754626E-09" iyy="7.24200290521759E-07" iyz="6.84568635307055E-11" izz="2.9585429874662E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/06fc5704b8ae457bc63115a267aec470a241c74d28c7ea5a7590a6b1d37f3dbb.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.6 0.4 0.2 1" />
+      </material>
+    </visual>
+    <collision><geometry><mesh filename="meshes/906f13ece4a2cf99c7dd5fee6ea3bd3531d9c7081b2c288e8808e6a20c7e2049.obj" /></geometry></collision></link>
+  <joint name="o30_pinky_pip" type="revolute">
+    <origin xyz="0 0 0.039681" rpy="0 0 0" />
+    <parent link="o30_pinky_proximal" />
+    <child link="o30_pinky_middle" />
+    <axis xyz="0 1 0" />
+    <limit lower="0.0" upper="1.4858" effort="1.0" velocity="1.0" />
+  </joint>
+  <link name="o30_pinky_distal">
+    <inertial>
+      <origin xyz="-0.00405259886775996 2.91983586506936E-05 0.0113571520424041" rpy="0 0 0" />
+      <mass value="0.00330987874289192" />
+      <inertia ixx="1.64002282686245E-07" ixy="-3.40616709379705E-12" ixz="-9.24408880780151E-09" iyy="1.74779075536322E-07" iyz="3.76063308216828E-12" izz="1.14604555086707E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/f6e4f0ea0b86869083102dcb5e66eb322f1f3595297f98086c3fd3d85931f202.stl" />
+      </geometry>
+      <material name="">
+        <color rgba="0.690196078431373 0.690196078431373 0.690196078431373 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/037725f52bd60cf6988d699c78c96582f019bf0ea3cf3a2790e00368503e45ba.obj" scale="1 1 1" />
+      </geometry>
+    </collision>
+  <collision><geometry><mesh filename="meshes/374249e89c275d6b8967a407d33341266529b65965db2019dafc5466713f83d1.obj" /></geometry></collision></link>
+  <joint name="o30_pinky_dip" type="revolute">
+    <origin xyz="0 0 0.040244" rpy="0 0 0" />
+    <parent link="o30_pinky_middle" />
+    <child link="o30_pinky_distal" />
+    <axis xyz="0 1 0" />
+    <limit lower="0.0" upper="1.5549" effort="1.0" velocity="1.0" />
+  </joint>
+<joint name="o30_wrist_mount" type="fixed"><parent link="AR5_5_08R_W4C4A6_tcp" /><child link="o30_hand_base_link" /><origin xyz="0.0 0.0 0.035" rpy="0.0 0.0 0.0" /></joint></robot>
