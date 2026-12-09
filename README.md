@@ -2,7 +2,7 @@
 
 ## 准备第 71,950 轮权重
 
-权重文件有 211,018,146 字节，超过 GitHub 普通 Git 文件的 100 MB 限制，由 [v1.0 Release](https://github.com/mqpnqp/simtoolreal_AR5_O30/releases/tag/v1.0) 单独托管。克隆仓库后，在仓库根目录任选下面一行。第一行会校验已有权重，哈希一致时跳过下载。第二行适用于尚未放入权重的目录。
+权重文件，由 [v1.0 Release](https://github.com/mqpnqp/simtoolreal_AR5_O30/releases/tag/v1.0) 单独托管。克隆仓库后，在仓库根目录任选下面一行。第一行会校验已有权重，哈希一致时跳过下载。第二行适用于尚未放入权重的目录。
 
 ```bash
 bash scripts/download_checkpoint.sh
