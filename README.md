@@ -1,8 +1,10 @@
-# simtoolreal_AR5_O30
+# SimToolReal Asset Transfer & Reproducibility on Linker AR5 + O30
+An open, reproducible simulation migration and benchmarking effort adapting the SimToolReal object-centric dexterous manipulation framework to the Linker AR5 7-DoF arm and LinkerHand O30 20-DoF dexterous hand on the Linker dual-arm workbench. Designed for researchers and practitioners without prior internal challenge context, this repository establishes a verified baseline checkpoint (epoch 71,950), standardized evaluation and drop-reassessment protocols, kinematics/collision mappings, and replayable rollouts for bimanual-benchmarked, single-arm dexterous tool manipulation and in-hand reorientation.
+
 
 ## 准备第 71,950 轮权重
 
-权重文件，由 [v1.0 Release](https://github.com/mqpnqp/simtoolreal_AR5_O30/releases/tag/v1.0) 单独托管。克隆仓库后，在仓库根目录任选下面一行。第一行会校验已有权重，哈希一致时跳过下载。第二行适用于尚未放入权重的目录。
+权重文件由 [v1.0 Release](https://github.com/mqpnqp/simtoolreal_AR5_O30/releases/tag/v1.0) 单独托管。克隆仓库后，在仓库根目录任选下面一行。第一行会校验已有权重，哈希一致时跳过下载。第二行适用于尚未放入权重的目录。
 
 ```bash
 bash scripts/download_checkpoint.sh
@@ -10,6 +12,9 @@ curl -fL 'https://github.com/mqpnqp/simtoolreal_AR5_O30/releases/download/v1.0/a
 ```
 
 下载脚本支持通过 `CHECKPOINT_URL` 指定镜像，仍使用仓库内冻结的 `checkpoints/SHA256SUMS` 校验。macOS 上脚本可自动使用 `shasum -a 256`。
+
+Continued training with latency and refactored rewards is currently in progress and will be released as v2.0 after evaluation.
+
 
 ## 第一部分 项目总览、环境与评估
 
@@ -169,7 +174,7 @@ curl -fL 'https://github.com/mqpnqp/simtoolreal_AR5_O30/releases/download/v1.0/a
 | 10 | 每条正式任务至少 10 次独立评估的原始数据与汇总 | 三任务 30 回合（[stage1_formal_30_rollouts.csv](evaluation/manifests/stage1_formal_30_rollouts.csv)）及第 5 项原始日志 | 每条任务包含 10 个独立未使用种子，汇总指标与逐回合原始日志均可逐条追溯。 |
 | 11 | 同一通用策略最终 checkpoint，以及测试对象与轨迹未用于训练的证明清单 | 权重锁定与 SHA-256（[checkpoint.json](checkpoints/checkpoint.json)）、训练与选品范围（[stage1_training_scope.json](evaluation/manifests/stage1_training_scope.json)）、任务与资产注册（[stage1_asset_registry.csv](evaluation/manifests/stage1_asset_registry.csv)）、程序化训练资产清单（[procedural_asset_manifest.json](evaluation/manifests/procedural_asset_manifest.json)） | 三项任务共用同一第 71,950 轮权重；训练资产清单与测试对象、注册轨迹独立留存，可核验训练阶段使用程序化工具与在线目标。 |
 | 12 | 至少两个工具类别各 10 次手内专项，记录掌内平移、转角、手指关节参与和 TCP 位移 | 手内几何证据（[inhand_summary.json](evaluation/summary/inhand_summary.json)）、手内种子（[smoke_and_inhand_seeds.csv](evaluation/manifests/smoke_and_inhand_seeds.csv)）、[包内手内专项状态](evaluation/raw_logs/marker_inhand/inhand_state_initnoise_0p01.npz)与 `B/batch_inhand_0_40_initnoise_0p01/inhand_state_initnoise_0p01.npz` 服务器补充归档 | 锤子和马克笔各有 10 次手内专项记录，包含工具相对手掌平移、转角、参与手指关节及 TCP 位移运动学数据。 |
-| 13 | 至少一项 45° 或 3 cm 大幅手内重定向的完整日志及双视角视频 | 手内几何记录（[inhand_summary.json](evaluation/summary/inhand_summary.json)）、[全景与近景复现索引](docs/media_reproduction.md#马克笔重定向视频复现)、[专项真值](evaluation/raw_logs/marker_inhand/truth_trace.npz) | 马克笔种子 `120873963` 的第 131–191 帧记录到相对转角 `77.00°`、TCP 最大位移 `2.25 cm`，并有同种子的全景及近景素材，正式独立成片待制作。 |
+| 13 | 至少一项 45° 或 3 cm 大幅手内重定向的完整日志及双视角视频 | 手内几何记录（[inhand_summary.json](evaluation/summary/inhand_summary.json)）、[全景与近景复现索引](docs/media_reproduction.md#马克笔重定向视频复现)、[专项真值](evaluation/raw_logs/marker_inhand/truth_trace.npz) | 马克笔种子 `120873963` 的第 131–191 帧记录到相对转角 `77.00°`、TCP 最大位移 `2.25 cm`，并有同种子的全景及近景素材。 |
 | 14 | 各任务成功率、平均 Task Progress、完整轨迹率与失败原因统计 | 本页三项结果表、逐回合结果（[stage1_formal_30_rollouts.csv](evaluation/manifests/stage1_formal_30_rollouts.csv)）、[首次掉手重评](evaluation/summary/drop_reassessment/reassessment.md) | 三任务已给出 `1.50 cm` 几何口径下的整轨率、平均进度与超时/滑脱失败统计。六类首次掉手统计见重评报告。 |
 | 15 | 12 个 DexToolBench 组合的启动截图或自动冒烟日志 | 120 条自动冒烟记录（[stage1_smoke_120.csv](evaluation/manifests/stage1_smoke_120.csv)）、`C/part1_08_smoke_12pairs_initnoise_0p01.log` 与 `B/part1_08_smoke_12pairs_initnoise_0p01.log` | 12 个组合每组 10 次、共 120 条启动冒烟记录，全部为 `PASS` 并在独立日志中留存。 |
 
